@@ -1,43 +1,41 @@
 EDVA-Bench
 Copyright 2026 WANG Hui, ZHAO Zhicheng, ZHANG Cuilian
 
-本产品包含由以下人员开发的软件与数据：
-This product includes software and data developed by the above authors.
+本产品包含由以下人员开发的软件与数据 / This product includes software and data
+developed by the authors above.
 
 ================================================================
-请引用论文 / Please cite the paper
+想追根究底？论文在这里 / Want the reasoning behind the numbers?
 ================================================================
 
-本仓库的判据、推导与边界均来自下面这篇论文。**在论文中被引用的每一条数字，
-都可以在本仓库中找到对应的脚本与产物**（对照表见 docs/复现指南.md）。
+这个仓库负责「怎么量」；「为什么这样量、量到哪儿就不准了」写在论文里。
 
    王晖, 赵志成, 张翠莲. 工程图矢量化验收 Benchmark：评价器标定与检出下限.
-   Zenodo, 2026. DOI: 10.5281/zenodo.25172915
-   （概念 DOI：10.5281/zenodo.25158355）
+   Zenodo, 2026. DOI: 10.5281/zenodo.25172915（概念 DOI 10.5281/zenodo.25158355）
 
-   English full text: paper/EDVA-Bench_paper_EN.pdf
-   中文全文：paper/EDVA-Bench_paper_CN.pdf
+   论文（中/英全文）在：https://doi.org/10.5281/zenodo.25172915
+   一页导读（推导链索引 + 七条边界）：docs/论文要点与边界.md
 
-数据集 / Dataset:
-   EDVA-Bench v1.0/v1.1, Science Data Bank (ScienceDB)
-   DOI: 10.57760/sciencedb.01dtj ｜ CSTR: 31253.11.sciencedb.01dtj
+论文里有三条东西是代码本身表达不出来的：
 
-引用格式见 CITATION.cff（GitHub 仓库页右侧的 "Cite this repository" 会自动读取）。
+   1. 一个闭式的检出不限：δ(N) = Σ 2πr·2·min(s,w)，ΔIoU ≈ δ/(L·w)，
+      以及临界边数 N*(δ_thr, w) —— 告诉你像素指标从哪个尺度开始"看不见"；
+   2. 一条可操作的稀释律：同一退化从孤立页 30.4% 被稀释到工业图量级 0.108%，
+      临界页墨 L* ≈ 76 510 mm；
+   3. 一个安慰剂校准：把圆换成 360 边形（几何上等于没改），像素口径读出 1.24%，
+      而真实退化 arc2line 只有 0.18% —— 该退化在像素口径下与"零改动"无法区分。
+
+引用与否完全由你决定，与使用本仓库无关。
+Whether you cite the paper is entirely your call — using this code does not depend on it.
+（数据部分采用 CC BY 4.0，署名要求是该许可自身的条款；代码部分采用 Apache-2.0。）
 
 ================================================================
 许可摘要 / Licence summary
 ================================================================
 
 · 代码（scripts/、tests/）：Apache License 2.0（全文见 LICENSE）
-  —— 含明示专利授权；修改过的文件须注明已修改；须保留本 NOTICE 的内容。
-· 数据与文档（data/、docs/、paper/、figures/、README 等）：CC BY 4.0
-  —— 允许复制、传播、改编与商用，**条件是注明出处与作者**。
-· 客户图纸 13 张（工业图 A–E、H–J、K–O）**未随本仓库发布**（商业授权限制）；
-  仅提供匿名聚合统计 data/A_aggregates.json，使用者不得据此反推原始图纸。
-
-================================================================
-一句话 / In one sentence
-================================================================
-
-**如果你用它做了验收或评测，请把结论所依据的那篇论文一起引上——**
-**因为本仓库只提供"怎么量"，"为什么这样量、量到哪里就失效"写在论文里。**
+  —— 含明示专利授权；修改过的文件请注明已修改；分发时请保留本 NOTICE 的内容。
+· 数据与文档（data/、docs/、figures/、README 等）：CC BY 4.0
+  —— 允许复制、传播、改编与商用；该许可要求注明出处与作者。
+· 客户图纸 13 张（工业图 A–E、H–J、K–O）未随本仓库发布（商业授权限制）；
+  仅提供匿名聚合统计 data/A_aggregates.json，请勿据此反推原始图纸。

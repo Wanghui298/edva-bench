@@ -1,11 +1,12 @@
 # EDVA-Bench · 工程图矢量化验收基准 / Engineering-Drawing Vectorization Acceptance Benchmark
 
-> **📄 先读论文，再看代码。**
-> 本仓库只负责「怎么量」；「为什么这样量、量到哪里就失效」写在论文里，含完整推导与边界。
-> 中文全文 [paper/EDVA-Bench_paper_CN.pdf](paper/EDVA-Bench_paper_CN.pdf) ｜
-> 英文全文 [paper/EDVA-Bench_paper_EN.pdf](paper/EDVA-Bench_paper_EN.pdf) ｜
-> 一页导读 [docs/论文要点与边界.md](docs/论文要点与边界.md)（含推导链索引与七条边界）
-> 预印本 DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)
+> **📄 想追根究底的话，论文在这里。**
+> 本仓库负责「怎么量」；「为什么这样量、量到哪儿就不准了」写在论文里，含完整推导与边界。
+> **引用与否完全由你决定，与使用本仓库无关。**
+>
+> 论文 / Preprint：**DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)**
+> （概念 DOI [10.5281/zenodo.25158355](https://doi.org/10.5281/zenodo.25158355)，中/英全文都在该记录下）
+> 一页导读：[docs/论文要点与边界.md](docs/论文要点与边界.md)（推导链索引 + 七条边界）
 
 > 本仓库是与论文《工程图矢量化验收 Benchmark：评价器标定与检出下限》配套的**评价器标定工具 + 测试集 + 全部可复算脚本**。
 > This repository ships the **evaluator-calibration tooling, the test set, and every recomputable script** behind the paper
@@ -57,6 +58,18 @@
 > 想越过它，只有两条路：换到对象级指标，或换分辨率并如实标注检出下限。
 
 ---
+
+## 论文里有什么（30 秒版）
+
+代码告诉你「跑出来是多少」，论文告诉你「这个数从哪儿来、什么时候失效」：
+
+| 论文给的 | 一句话 |
+|---|---|
+| **闭式检出不限** | `δ(N)=Σ2πr·2·min(s,w)`、`ΔIoU≈δ/(L·w)`、`N*=max{N:ΔIoU≥δ_thr}` —— 像素指标从哪个尺度开始看不见，可以算出来 |
+| **稀释律** | 同一退化：孤立页 30.44% → 合成真值页 2.47% → 工业图量级 **0.108%**；临界页墨 **L\* ≈ 76 510 mm** |
+| **安慰剂校准** | 圆改成 360 边形（几何上等于没改）读数 **1.24%**，真实退化 `arc2line` 只有 **0.18%** —— 该退化与「零改动」无法区分 |
+| **五步协议** | S1 列清单 / S2 断言线宽 / S3 拆到底 / S4 先量已知答案 / S5 报敏感度，每步都有可判定的通过条件 |
+| **诚实的自评** | 用这套协议查自己：**四个实现没有一个五步全过**（本文渲染器 6 px/mm 下 S1、S2 就不过） |
 
 ## 这个仓库能干什么
 
@@ -110,7 +123,6 @@ edva-bench/
 ├── NOTICE                    # 引用要求（Apache-2.0 §4(d)：随副本保留）
 ├── CITATION.cff              # 引用元数据
 ├── requirements.txt
-├── paper/                    # ★ 论文原文（中/英两份 PDF）
 ├── data/
 │   ├── e1_pages/             # 合成真值集 25 个 DXF + 4 个 text_drop 补充变体
 │   ├── fixture.dxf           # 40 实例横评 fixture（5 类图元 × 5 + 3 档线宽 × 5）
@@ -135,13 +147,13 @@ edva-bench/
 
 ---
 
-## 引用（请论文与数据集一起引）
+## 论文与引用（**引用完全自愿**）
 
-论文全文已随仓库提供：`paper/EDVA-Bench_paper_CN.pdf`、`paper/EDVA-Bench_paper_EN.pdf`；
-`NOTICE` 文件里同样写了引用要求——按 Apache-2.0 第 4(d) 条，**分发本仓库时必须保留 NOTICE 内容**，
-所以「请引用论文」这句话会随代码一起传播。
+论文全文见 **DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)**（中/英文两份 PDF 都在该记录下）。
+`docs/论文要点与边界.md` 是**一页导读**，把每个公式对到论文节号与对应脚本——不下载论文也能先看结构。
 
-## 引用
+**引不引、怎么引，由你自己判断，与使用本仓库无关。**
+如果你愿意引，格式如下（`CITATION.cff` 已备好，GitHub 页面右侧有 “Cite this repository” 按钮）：
 
 ```bibtex
 @misc{wang2026edva,
@@ -153,6 +165,9 @@ edva-bench/
   note   = {Preprint; dataset: 10.57760/sciencedb.01dtj}
 }
 ```
+
+> 许可方面只有两条是**条款本身**的要求（不是我们的额外条件）：
+> 数据用 CC BY 4.0，署名是该许可的条款；代码用 Apache-2.0，分发时保留 `NOTICE` 即可。
 
 ## 已知限制（照论文 4.12 节原样列出）
 
