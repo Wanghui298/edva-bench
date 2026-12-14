@@ -8,8 +8,8 @@
 | Check | Method | Result |
 |---|---|---|
 | Client organisation names, drawing numbers, part names | full-text scan (.py/.md/.json/.txt/.cff/.yml) | **0 hits** (originally 348 occurrences in 97 files, replaced by `ANON_A`…`ANON_H`, `ANON_ORG`, `ANON_P1`…`ANON_P5`) |
-| Local absolute paths (`C:\Users\…`, `E:\…`) | same scan + regex cleanup | **0 hits** |
-| The "red-line" directory | same scan | **0 hits** |
+| Local absolute paths (user home, drive-letter paths) | same scan + regex cleanup | **0 hits** |
+| The red-line directory (never written into the repository) | same scan | **0 hits** |
 | Client-drawing DXFs | full `*.dxf` inventory | **100 files, all synthetic**: `page*_ext`×45, anonymised copies `S#`×25, variants (gt/arc2line/drop/poly36/poly_half/text_drop)×25, `fixture.dxf`×1 |
 | Public library names (LibreCAD / QCAD) | kept | these are **public** part libraries used for the external re-check; kept so the numbers can be traced |
 

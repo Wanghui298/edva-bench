@@ -16,10 +16,26 @@
 | **数据/口径疑问**（某个数字出自哪节、口径为何这么定） | Issue | 具体是哪张表哪一行 |
 | **勘误** | Issue 或邮件 | 论文节号/仓库文件路径 + 你的判断依据 |
 
-### 不接受什么
+### 想帮我们扩充数据？（三条路，都不需要你交出图纸）
 
-**不要发送**客户图纸、涉密数据、任何含客户单位名称或图号的截图与文件。
-本仓库刻意不含这些内容；**外传属于法律与授权事故**，不是我们能"帮忙看看"的事。
+| 路 | 你要做的 | 我们能得到 | 原始图纸是否离开你的电脑 |
+|---|---|---|---|
+| **A（推荐）** | 在你本机跑 `python scripts/contribute_aggregates.py --dxf 你的图.dxf --out agg.json`，把 **JSON** 发我们 | 页墨长度、圆半径多重集、实体/圆/弧计数 → 可扩充 κ、N\*、阈值稳健性分析 | **不离开** |
+| **B** | 把你**自有版权或可公开**的数据集发布到 Zenodo / figshare / GitHub，把 **DOI 或链接** 给我们 | 我们在 README 挂一个「社区数据集」条目，**只挂链接、不转存** | 不经过我们 |
+| **C** | 若图纸是你自己的作品或来自公开图库（如 LibreCAD/QCAD 那类） | 可直接作为测试集贡献，需你书面确认版权 | 会（但你有权分享） |
+
+`contribute_aggregates.py` 输出的 JSON **只含聚合量**：实体计数、圆/弧的半径多重集与分档、`L_ideal`/`L_eval`、未计入长度的类型。
+**不含**坐标、图层名、块名、文字内容、文件路径、时间戳。
+
+### 绝对不接收什么（硬条款）
+
+1. **客户图纸**（无论是否已获你的口头许可——你通常无权转授）；
+2. **涉密数据**（"涉密"在我国是法定概念；**接收涉密载体本身即违规**，不是"承诺不外传"能解决的）；
+3. 含**个人信息**（姓名、电话、身份证、住址等）的图面内容；
+4. 任何含客户单位名称、**图号**的截图或文件。
+
+原因不是不信任你，而是**我们无权持有**：论文、Zenodo 记录与本仓库都已公开声明
+「客户图纸受授权限制不公开，仅提供匿名聚合统计」。这条承诺不能自相矛盾。
 
 ### 我们不承诺什么
 
@@ -48,11 +64,28 @@
 | **Question on data or conventions** | issue | which table and which row |
 | **Errata** | issue or email | paper section / repository path + your evidence |
 
-### What we will not accept
+### Want to help expand the dataset? (three routes, none of which hands over a drawing)
 
-**Do not send** client drawings, confidential data, or any screenshot or file containing a client
-organisation name or drawing number. This repository deliberately contains none of it;
-circulating such material is a legal and licensing incident, not something we can "take a look at".
+| Route | What you do | What we get | Does the raw drawing leave your machine? |
+|---|---|---|---|
+| **A (recommended)** | run `python scripts/contribute_aggregates.py --dxf your.dxf --out agg.json` locally and send us the **JSON** | page-ink length, multiset of circle radii, entity/circle/arc counts → extends κ, N\* and threshold-robustness analyses | **no** |
+| **B** | publish a dataset you **own or may share** on Zenodo / figshare / GitHub and give us the **DOI or URL** | we list it as a "community dataset" in the README — **link only, no re-hosting** | not through us |
+| **C** | if the drawing is your own work or comes from a public library (LibreCAD/QCAD-style) | it can be contributed as test data, with your written confirmation of rights | yes (but you may share it) |
+
+The JSON emitted by `contribute_aggregates.py` contains **aggregates only**: entity counts, the multiset and
+bands of circle/arc radii, `L_ideal`/`L_eval`, and the classes not counted in length.
+It contains **no** coordinates, layer names, block names, text content, file paths or timestamps.
+
+### What we will never accept (hard rule)
+
+1. **Client drawings** (you usually have no right to re-license them);
+2. **Classified / state-secret material** — "classified" is a statutory concept; **receiving such material is itself a violation**, and no promise of non-disclosure fixes that;
+3. Drawings containing **personal information** (names, phone numbers, ID numbers, addresses);
+4. Any screenshot or file containing a client organisation name or a **client drawing number**.
+
+Not because we distrust you, but because **we have no right to hold it**: the paper, the Zenodo record and this
+repository all state publicly that "client drawings are not released; only anonymised aggregates are provided".
+That commitment must not become self-contradictory.
 
 ### What we do not promise
 

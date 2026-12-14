@@ -35,11 +35,23 @@ The other 38 MANUAL entries **can** be re-run with the shipped data — only the
 ## 3. Hard constraints (author-side commitments)
 
 1. No drawing image, drawing name or coordinate of a client drawing appears in this repository, its logs, docs or figures;
-2. No client organisation name or drawing number (e.g. `SHW01`, `E170003585`) appears — they were replaced by
-   `ANON_A` … `ANON_H`, `ANON_ORG`, `ANON_P1` … `ANON_P5` before publication;
+2. No client organisation name or client drawing number appears — such identifiers were replaced by the
+   anonymous tokens `ANON_A` … `ANON_H`, `ANON_ORG`, `ANON_P1` … `ANON_P5` before publication;
 3. The commit history contains none of the above (a full-tree scan was performed before release;
    see `release-checklist-en.md`);
 4. Users **must not** attempt to reconstruct the original drawings from `A_aggregates.json`.
+
+## 5. Contributing data
+
+**You do not need to hand over the drawing.** Run locally:
+
+```bash
+python scripts/contribute_aggregates.py --dxf your.dxf --out agg.json
+```
+
+Send us the resulting JSON (aggregates only: entity counts, multiset of radii, `L_ideal`/`L_eval`).
+Alternatively publish a dataset you own on Zenodo and give us the DOI; we only link it.
+**Client drawings and classified material are not accepted through any channel** — we have no right to hold them.
 
 ## 4. Citation and acknowledgement
 

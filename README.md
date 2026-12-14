@@ -94,6 +94,21 @@ python scripts/e_s4_M.py --dir data/e1_pages --out out/s4.json
 
 > 一句话：**能给的都给，不能给的说清楚为什么不能给。**
 
+### 想帮我们扩充数据？**不需要交出图纸**
+
+```bash
+# 在你自己的机器上跑，只输出聚合量（不含坐标/图层/文字/路径）
+python scripts/contribute_aggregates.py --dxf 你的图纸.dxf --out agg.json
+```
+
+把生成的 **JSON** 发我们就行（Issue 附件或邮件）。文件里只有：实体计数、圆/弧半径多重集与分档、
+`L_ideal` / `L_eval`、未计入长度的类型——**没有坐标、没有图层名、没有文字**。
+
+也可以把你**自有版权或可公开**的数据集发到 Zenodo/figshare/GitHub，把 DOI 给我们，我们只挂链接、不转存。
+
+**客户图纸与涉密数据，任何渠道都不接收**——不是不信任，是我们无权持有（详见 `CONTRIBUTING.md`）。
+
+
 ---
 
 ## 目录结构
@@ -114,6 +129,7 @@ edva-bench/
 ├── scripts/
 │   ├── s5_calibrate.py       # ★ 五步协议标定驱动（详见 docs/五步协议.md）
 │   ├── render_reference.py   # 参考渲染器（ezdxf+matplotlib），让标定开箱即用
+│   ├── contribute_aggregates.py  # 贡献数据：本地算聚合量，只输出 JSON
 │   ├── verify_facts.py       # 491 条账本逐条复算
 │   └── …（共 97 个脚本）
 ├── docs/
@@ -253,6 +269,23 @@ python tests/smoke.py                 # one-command self-check
 | 13 client drawings (industrial A–E, H–J, K–O) | commercial licence; only **anonymised aggregates** (`data/A_aggregates.json`) are provided — no images, no names, no coordinates |
 | Bitmap PDFs and the oversized drawing (5 m page width) | outside the scope of the method |
 | 300-page and 40-page extension sets (~86 MB) | too large; rebuilt by scripts with fixed random seeds |
+
+### Want to help expand the dataset? **You do not need to hand over the drawing**
+
+```bash
+# run locally; emits aggregates only (no coordinates, layers, text or paths)
+python scripts/contribute_aggregates.py --dxf your.dxf --out agg.json
+```
+
+Send us the resulting **JSON** (issue attachment or email). It contains only: entity counts, the multiset and
+bands of circle/arc radii, `L_ideal` / `L_eval`, and the classes not counted in length — **no coordinates,
+no layer names, no text**.
+
+You may also publish a dataset you own on Zenodo/figshare/GitHub and give us the DOI; we list it as a link
+and never re-host it.
+
+**Client drawings and classified material are not accepted through any channel** — not out of distrust,
+but because we have no right to hold them (see `CONTRIBUTING.md`).
 
 Everything derived from **aggregate quantities** is therefore recomputable in a public environment;
 only 13 ledger entries that read client-drawing pixels cannot be reproduced by public users

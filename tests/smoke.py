@@ -55,6 +55,22 @@ def main():
         tail = [l for l in out.splitlines() if l.strip()][-3:]
         print("     " + " / ".join(tail))
 
+    print("5) 贡献脚本（聚合量）")
+    import json
+    import tempfile
+    tmp = os.path.join(tempfile.gettempdir(), "edva_agg_smoke.json")
+    r = subprocess.run([PY, os.path.join(ROOT, "scripts", "contribute_aggregates.py"),
+                        "--dxf", os.path.join(ROOT, "data", "e1_pages", "page0_gt.dxf"),
+                        "--out", tmp], capture_output=True, text=True, encoding="utf-8")
+    ok &= check(r.returncode == 0, "contribute_aggregates.py 退出码 0")
+    if os.path.exists(tmp):
+        agg = json.load(open(tmp, encoding="utf-8"))
+        L = agg["ink_length_mm"]["L_ideal"]
+        ok &= check(abs(L - 15457.19) < 0.1, "page0 的 L_ideal ≈ 15 457.19 mm", "实际 %.2f" % L)
+        ok &= check(all(v is False for v in agg["privacy"].values()),
+                    "JSON 声明不含坐标/图层/文字")
+        ok &= check(agg["circles"]["n"] == 40 and agg["arcs"]["n"] == 10, "page0 为 40 圆 10 弧")
+
     print()
     print("总判定：", "OK" if ok else "有问题，见上面 FAIL 项")
     return 0 if ok else 1
