@@ -1,35 +1,3 @@
-EDVA-Bench — 许可与数据使用条款 / Licensing
-============================================
-
-本仓库采用**按内容类型分界**的授权方式：
-This repository is licensed **by content type**:
-
-1. 代码（`scripts/`、`tests/`，以及任何 `.py`、`.yml`、`.cfg` 文件）
-   许可：**Apache License 2.0**（全文见本文件下半部分）
-   - 允许：商用、修改、再分发、闭源集成；
-   - 要求：保留版权与许可声明；**修改过的文件须注明已修改**；
-   - 专利：贡献者**明示授予**其必要专利许可；使用者不得以专利诉讼反制。
-   Code is licensed under the **Apache License, Version 2.0** (full text below).
-
-2. 数据与文档（`data/`、`docs/`、`figures/`、`README.md` 及其他 `.md` 文件）
-   许可：**Creative Commons Attribution 4.0 International (CC BY 4.0)**
-   - 允许：复制、传播、改编、商用；条件是**注明出处与作者**。
-   Data and documentation are licensed under **CC BY 4.0**.
-
-3. 明确**不包含**的内容 / Explicitly excluded
-   - 客户图纸 13 张（工业图 A–E、H–J、K–O）：受商业授权限制，**未随本仓库发布**；
-     仅提供匿名聚合统计 `data/A_aggregates.json`。
-   - 任何客户单位名称、图号、图面内容与坐标；位图 PDF 与超大图（页面 5 m 宽）。
-   使用者不得尝试从聚合统计反推原始图纸。
-   The 13 client drawings are **not** distributed; only anonymised aggregates are provided.
-   Users must not attempt to reconstruct the original drawings from the aggregates.
-
-4. 引用 / Citation
-   使用本仓库产生成果时，请同时引用：
-   - 预印本 DOI 10.5281/zenodo.25172915（概念 DOI 10.5281/zenodo.25158355）
-   - 数据集 DOI 10.57760/sciencedb.01dtj ／ CSTR 31253.11.sciencedb.01dtj
-
-================================================================
 Apache License
 Version 2.0, January 2004
 http://www.apache.org/licenses/

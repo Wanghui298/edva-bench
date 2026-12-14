@@ -56,7 +56,7 @@ Whether you cite the paper is entirely your call — using this code does not de
 许可摘要 / Licence summary
 ================================================================
 
-· 代码（scripts/、tests/）：Apache License 2.0（全文见 LICENSE）
+· 代码（scripts/、tests/）：Apache License 2.0（全文见 LICENSE，分界见 LICENSING.md）
   —— 含明示专利授权；修改过的文件请注明已修改；分发时请保留本 NOTICE 的内容。
   Code (scripts/, tests/): Apache License 2.0 — explicit patent grant; please state your
   changes in modified files; keep this NOTICE when redistributing.

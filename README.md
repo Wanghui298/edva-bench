@@ -118,7 +118,8 @@ python scripts/contribute_aggregates.py --dxf 你的图纸.dxf --out agg.json
 ```
 edva-bench/
 ├── README.md                 # 本文件（中英）
-├── LICENSE                   # 代码 Apache-2.0 + 数据 CC BY 4.0
+├── LICENSE                   # Apache-2.0 全文（代码）
+├── LICENSING.md              # 双许可说明：代码 Apache-2.0 / 数据 CC BY 4.0
 ├── NOTICE                    # 版权与"想追根究底？论文在此"的说明（随副本保留）
 ├── CITATION.cff              # 引用元数据（GitHub 右侧 "Cite this repository"）
 ├── CONTRIBUTING.md           # 参与与反馈（邮箱、Issue 规范、拒收内容）
