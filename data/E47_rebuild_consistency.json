@@ -1,0 +1,48 @@
+{
+ "json": {
+  "E37_synth_scale.json": {
+   "identical": true,
+   "diffs": [],
+   "n_diffs": 0
+  },
+  "E41_scale_pixel.json": {
+   "identical": true,
+   "diffs": [],
+   "n_diffs": 0
+  },
+  "E43_blind_scale.json": {
+   "identical": true,
+   "diffs": [],
+   "n_diffs": 0
+  }
+ },
+ "dirs": {
+  "e1_pages_scale": {
+   "before": {
+    "n": 1500,
+    "bytes": 75299468,
+    "names_hash": -8782123064806146088
+   },
+   "after": {
+    "n": 1500,
+    "bytes": 75299106,
+    "names_hash": -8782123064806146088
+   },
+   "identical": false
+  },
+  "e1_pages_blind_scale": {
+   "before": {
+    "n": 80,
+    "bytes": 11024821,
+    "names_hash": -2538081722107484803
+   },
+   "after": {
+    "n": 80,
+    "bytes": 11024965,
+    "names_hash": -2538081722107484803
+   },
+   "identical": false
+  }
+ },
+ "all_identical": false
+}

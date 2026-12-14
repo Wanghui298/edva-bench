@@ -1,0 +1,439 @@
+{
+ "note": "v1.3 新增数字（E35–E43）的登记表，供 verify_supplement.py 对账",
+ "items": [
+  {
+   "id": "E37.pages",
+   "pattern": "300 页",
+   "min_n": 2,
+   "max_n": 99,
+   "note": "300 页扩展集"
+  },
+  {
+   "id": "E37.objects",
+   "pattern": "16 420",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "对象总数"
+  },
+  {
+   "id": "E37.poly36_cov",
+   "pattern": "0%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "poly36 覆盖 0%"
+  },
+  {
+   "id": "E37.poly_half_cov",
+   "pattern": "49.4%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "poly_half 覆盖均值"
+  },
+  {
+   "id": "E43.pages",
+   "pattern": "40 页",
+   "min_n": 2,
+   "max_n": 99,
+   "note": "40 页大图幅集"
+  },
+  {
+   "id": "E43.L_median",
+   "pattern": "324 974",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "大图幅页墨长度中位"
+  },
+  {
+   "id": "E43.dIoU_N37w50",
+   "pattern": "0.190%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "N=37,w=0.50 中位 ΔIoU"
+  },
+  {
+   "id": "E43.dIoU_N37w25",
+   "pattern": "0.380%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "N=37,w=0.25 中位 ΔIoU"
+  },
+  {
+   "id": "E43.below",
+   "pattern": "40/40",
+   "min_n": 0,
+   "max_n": 99,
+   "note": "40/40 页低于阈值（可写为「全部」）"
+  },
+  {
+   "id": "E35.files",
+   "pattern": "125",
+   "min_n": 2,
+   "max_n": 99,
+   "note": "外部含圆文件数"
+  },
+  {
+   "id": "E35.groups",
+   "pattern": "750",
+   "min_n": 2,
+   "max_n": 99,
+   "note": "外部比值组数"
+  },
+  {
+   "id": "E35.median",
+   "pattern": "0.745",
+   "min_n": 2,
+   "max_n": 99,
+   "note": "外部中位"
+  },
+  {
+   "id": "E35.ci_lo",
+   "pattern": "0.741",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "整群 CI 下界"
+  },
+  {
+   "id": "E35.ci_hi",
+   "pattern": "0.758",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "整群 CI 上界"
+  },
+  {
+   "id": "E35.N12",
+   "pattern": "0.678",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "N=12 层中位"
+  },
+  {
+   "id": "E35.N20",
+   "pattern": "0.773",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "N=20 层中位"
+  },
+  {
+   "id": "E35.N37",
+   "pattern": "0.927",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "N=37 层中位"
+  },
+  {
+   "id": "E38.corpus",
+   "pattern": "0.798",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "换语料同网格"
+  },
+  {
+   "id": "E38.share_corpus",
+   "pattern": "62%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "换语料贡献"
+  },
+  {
+   "id": "E38.share_grid",
+   "pattern": "41%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "换网格贡献"
+  },
+  {
+   "id": "E35.r_recursive",
+   "pattern": "607",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "递归取全文件数"
+  },
+  {
+   "id": "E35.r_readable",
+   "pattern": "555",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "可读文件数"
+  },
+  {
+   "id": "E42.ratio_med",
+   "pattern": "0.831",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "实测/解析比值中位"
+  },
+  {
+   "id": "E42.ratio_max",
+   "pattern": "1.738",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "比值上限"
+  },
+  {
+   "id": "E39.cov_lo",
+   "pattern": "0.925",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "覆盖率下限"
+  },
+  {
+   "id": "E39.cov_hi",
+   "pattern": "0.972",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "覆盖率上限"
+  },
+  {
+   "id": "E40.text_share",
+   "pattern": "0.50%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "文字漏计占比"
+  },
+  {
+   "id": "E39.corr",
+   "pattern": "0.088",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "覆盖率-比值相关"
+  },
+  {
+   "id": "E28b.page",
+   "pattern": "2.582%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "合成页整页实测"
+  },
+  {
+   "id": "E28b.fold",
+   "pattern": "2.752%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "合成页折算值"
+  },
+  {
+   "id": "E30.mpl",
+   "pattern": "0.620",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "matplotlib 路径中位"
+  },
+  {
+   "id": "E34.mupdf_lo",
+   "pattern": "0.740",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "MuPDF 路径下界"
+  },
+  {
+   "id": "E34.mupdf_hi",
+   "pattern": "0.749",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "MuPDF 路径上界"
+  },
+  {
+   "id": "E25.naive_w",
+   "pattern": "0.085",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "图级 112 组 naive CI 宽度"
+  },
+  {
+   "id": "E25.cluster_w",
+   "pattern": "0.068",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "图级 112 组整群 CI 宽度"
+  },
+  {
+   "id": "E33.grid",
+   "pattern": "5 组",
+   "min_n": 0,
+   "max_n": 99,
+   "note": "阈值网格组数（可写为汉字）"
+  },
+  {
+   "id": "E44.kappa_law",
+   "pattern": "0.667",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "κ 闭式预测 2/3"
+  },
+  {
+   "id": "E44.mid_meas",
+   "pattern": "0.700",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "u∈[0.35,0.50) 实测"
+  },
+  {
+   "id": "E45.blind_meas",
+   "pattern": "0.195%",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "盲区页整页实测中位"
+  },
+  {
+   "id": "E45.blind_ratio",
+   "pattern": "1.03",
+   "min_n": 1,
+   "max_n": 99,
+   "note": "实测/解析比值"
+  },
+  {
+   "id": "E46.table",
+   "pattern": "实测与解析并排",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "七图实测/解析 N* 表"
+  },
+  {
+   "id": "E46.shift",
+   "pattern": "小一档",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "实测比解析小一档的结论"
+  },
+  {
+   "id": "E46.nosolution",
+   "pattern": "实测 ΔIoU 全部低于该阈值",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "表 16 中「—」的定义（原「无解」已改为「—」）"
+  },
+  {
+   "id": "E47.identical",
+   "pattern": "逐字段完全一致",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "重建读数一致"
+  },
+  {
+   "id": "E47.geom",
+   "pattern": "几何指纹",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "几何指纹一致"
+  },
+  {
+   "id": "E47.bytes",
+   "pattern": "753",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "字节差异文件数"
+  },
+  {
+   "id": "E49.p7_lost",
+   "pattern": "本文渲染器（旧版与修复版）",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "S2 两种读法：本文实现忽略 DXF 属性"
+  },
+  {
+   "id": "E49.mpl_ok",
+   "pattern": "0.083 / 0.083 / 0.167",
+   "min_n": 2,
+   "max_n": 9,
+   "note": "S2 两种读法：matplotlib 只有两级"
+  },
+  {
+   "id": "E50.pass",
+   "pattern": "440",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "公开环境可复算条数"
+  },
+  {
+   "id": "E51.poly_p7",
+   "pattern": "3.19%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "本文修复版 poly36 ΔIoU（E53，6 px/mm）"
+  },
+  {
+   "id": "E51.poly_mpl",
+   "pattern": "4.70%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "matplotlib poly36 ΔIoU（E53，6 px/mm）"
+  },
+  {
+   "id": "E51.poly_mu",
+   "pattern": "4.44%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "PyMuPDF poly36 ΔIoU（E53，6 px/mm）"
+  },
+  {
+   "id": "E51.ratio",
+   "pattern": "1.56",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "三实现最大差 1.56 倍"
+  },
+  {
+   "id": "E51.fluct",
+   "pattern": "75.8%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "分辨率波动最大者"
+  },
+  {
+   "id": "E52.s2_tiers",
+   "pattern": "2档",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "S2 三档只分两档（表 30 写法）"
+  },
+  {
+   "id": "E52.s3_zero",
+   "pattern": "0 墨迹",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "S3 嵌套块零墨迹"
+  },
+  {
+   "id": "E52.arc_all",
+   "pattern": "0.18%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "arc2line 在 6 px/mm 下四实现均未检出"
+  },
+  {
+   "id": "E52.poly_mpl",
+   "pattern": "4.70%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "matplotlib poly36 ΔIoU（同上）"
+  },
+  {
+   "id": "E54.iso36",
+   "pattern": "30.44%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "孤立页 36 边形 ΔIoU"
+  },
+  {
+   "id": "E54.ind36",
+   "pattern": "0.108%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "工业图量级下 36 边形 ΔIoU"
+  },
+  {
+   "id": "E54.n48ind",
+   "pattern": "0.061%",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "48 边形在工业图量级下 ΔIoU"
+  },
+  {
+   "id": "E54.ratio",
+   "pattern": "280 倍",
+   "min_n": 1,
+   "max_n": 9,
+   "note": "稀释前后读数比"
+  }
+ ]
+}

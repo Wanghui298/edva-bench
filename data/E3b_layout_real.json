@@ -1,0 +1,15 @@
+{
+ "uniform": {
+  "n": 37,
+  "ioU": 0.97107,
+  "dIoU_pct": 2.8927,
+  "ink_src": 159149
+ },
+ "random": {
+  "n": 37,
+  "ioU": 0.96852,
+  "dIoU_pct": 3.1475,
+  "ink_src": 159340
+ },
+ "layout_gap_pp": 0.2548
+}

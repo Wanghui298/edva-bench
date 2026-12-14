@@ -1,0 +1,25 @@
+{
+ "B1_block": {
+  "inserts": 0,
+  "exploded_entities": 0,
+  "ink_original": 143870,
+  "ink_exploded": 143870,
+  "ink_gain_pct": 0.0,
+  "pixels": [
+   3571,
+   2527
+  ],
+  "ppm": 1.0
+ },
+ "B2_linewidth": {
+  "lw_0.13_ink": 79606,
+  "lw_0.25_ink": 143870,
+  "lw_0.50_ink": 245156
+ },
+ "B3_entities": {
+  "dropped": 707,
+  "ink_with": 143870,
+  "ink_without": 143870,
+  "ink_loss_pct": 0.0
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "counters": {
+  "clamp": 26596,
+  "nonmono_N": 0,
+  "nonmono_r": 0,
+  "taylor_exceed": 0,
+  "nstar_fail": 0,
+  "neg": 0
+ },
+ "n_triples": 100000,
+ "n": 112,
+ "min": 0.66,
+ "p5": 0.685,
+ "median": 0.8374999999999999,
+ "p95": 1.18635,
+ "max": 2.432,
+ "mean": 0.8834107142857143
+}

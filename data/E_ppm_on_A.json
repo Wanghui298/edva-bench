@@ -1,0 +1,28 @@
+{
+ "L_ideal": 354231.9,
+ "w": 0.25,
+ "N": 20,
+ "rows": [
+  {
+   "ppm": 3,
+   "delta_measured": 799.0,
+   "delta_analytic": 816.6,
+   "ratio": 0.978,
+   "dIoU_pct": 0.9022
+  },
+  {
+   "ppm": 6,
+   "delta_measured": 706.8,
+   "delta_analytic": 816.6,
+   "ratio": 0.866,
+   "dIoU_pct": 0.7981
+  },
+  {
+   "ppm": 12,
+   "delta_measured": 669.8,
+   "delta_analytic": 816.6,
+   "ratio": 0.82,
+   "dIoU_pct": 0.7563
+  }
+ ]
+}

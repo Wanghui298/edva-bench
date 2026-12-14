@@ -1,0 +1,44 @@
+{
+ "dxf": "M4_DIN7991_t.dxf",
+ "n_circles": 1,
+ "ppm": 6.0,
+ "L_page_mm": 33.8,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 2.0,
+   "delta_analytic": 2.5,
+   "ratio": 0.819,
+   "dIoU_measured_pct": 24.0023,
+   "dIoU_analytic_pct": 29.3008
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 1.2,
+   "delta_analytic": 0.7,
+   "ratio": 1.611,
+   "dIoU_measured_pct": 13.8096,
+   "dIoU_analytic_pct": 8.5737
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 1.8,
+   "delta_analytic": 2.5,
+   "ratio": 0.729,
+   "dIoU_measured_pct": 10.686,
+   "dIoU_analytic_pct": 14.6504
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 1.1,
+   "delta_analytic": 0.7,
+   "ratio": 1.534,
+   "dIoU_measured_pct": 6.576,
+   "dIoU_analytic_pct": 4.2869
+  }
+ ]
+}

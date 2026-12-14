@@ -1,0 +1,12 @@
+{
+ "dxf": "ANON_A_L4.dxf",
+ "N": 37,
+ "n_circles": 32,
+ "r_min": 4.5,
+ "r_max": 45.01,
+ "sagitta_min_mm": 0.0162,
+ "sagitta_max_mm": 0.1621,
+ "sagitta_at_6ppm_min_px": 0.1,
+ "sagitta_at_6ppm_max_px": 0.97,
+ "formula": "s = r (1 - cos(pi/N))"
+}

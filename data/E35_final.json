@@ -1,0 +1,1022 @@
+{
+ "files": 125,
+ "groups": 750,
+ "median": 0.745,
+ "iqr": [
+  0.669,
+  0.901
+ ],
+ "p5": 0.596,
+ "p95": 1.398,
+ "ci_naive": [
+  0.732,
+  0.769
+ ],
+ "ci_cluster": [
+  0.741,
+  0.758
+ ],
+ "unique_values": 121,
+ "per_file": {
+  "librecad__support__library__algoritm__alg30": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__algoritm__alg34": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__audio-iso__Signal": [
+   0.732,
+   0.659,
+   0.729,
+   0.618,
+   0.769,
+   0.882
+  ],
+  "librecad__support__library__elektro__audio__mik1": [
+   0.669,
+   0.819,
+   1.611,
+   0.596,
+   0.741,
+   1.534
+  ],
+  "librecad__support__library__elektro__audio__mik2": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__diode-iso__Diode-Varact": [
+   0.935,
+   0.718,
+   0.8,
+   0.691,
+   0.712,
+   0.746
+  ],
+  "librecad__support__library__elektro__diode__vd11": [
+   0.654,
+   0.718,
+   1.091,
+   0.682,
+   0.798,
+   1.454
+  ],
+  "librecad__support__library__elektro__diode__vd2": [
+   0.654,
+   0.718,
+   1.091,
+   0.682,
+   0.798,
+   1.454
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd10": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd11": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd15": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd16": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd17": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd1": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd20": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd21": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd24": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd25": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd27": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd29": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd2": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd30": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd31": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd32": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd33": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd34": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd3": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd4": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd5": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd6": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd7": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__electro-vacuum__evd9": [
+   0.643,
+   0.901,
+   0.826,
+   0.67,
+   0.883,
+   0.927
+  ],
+  "librecad__support__library__elektro__fuse__fv10": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__fuse__fv11": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__fuse__fv12": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__fuse__fv13": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__elektro__fuse__fv14": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__fuse__fv9": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__grounding__gnd5": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp-iso__Lamp": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__elektro__lamp-iso__Neon-lamp": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__elektro__lamp-iso__Neon": [
+   0.732,
+   0.659,
+   0.729,
+   0.618,
+   0.769,
+   0.882
+  ],
+  "librecad__support__library__elektro__lamp__hl_1": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__hl_27": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__hl_2": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__hl_3": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__hl_4": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__l1": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__ln1": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__elektro__lamp__nl": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__lamp__sg": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__meter-iso__Meter": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__elektro__motor-iso__Motor-DC": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__elektro__motor__gen1": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__motor__gen2": [
+   0.993,
+   0.696,
+   0.821,
+   0.621,
+   0.634,
+   0.755
+  ],
+  "librecad__support__library__elektro__motor__gen3": [
+   0.993,
+   0.696,
+   0.821,
+   0.621,
+   0.634,
+   0.755
+  ],
+  "librecad__support__library__elektro__motor__m1": [
+   0.69,
+   0.837,
+   1.145,
+   0.696,
+   0.923,
+   1.348
+  ],
+  "librecad__support__library__elektro__motor__m2": [
+   0.654,
+   0.718,
+   1.091,
+   0.682,
+   0.798,
+   1.454
+  ],
+  "librecad__support__library__elektro__motor__m3": [
+   0.69,
+   0.837,
+   1.145,
+   0.696,
+   0.923,
+   1.348
+  ],
+  "librecad__support__library__elektro__power-iso__2wt-1": [
+   0.678,
+   0.559,
+   1.227,
+   0.605,
+   0.838,
+   2.045
+  ],
+  "librecad__support__library__elektro__power-iso__3wt-1": [
+   0.678,
+   0.559,
+   1.227,
+   0.605,
+   0.838,
+   2.045
+  ],
+  "librecad__support__library__elektro__power-iso__CT-2": [
+   0.654,
+   0.718,
+   1.091,
+   0.682,
+   0.798,
+   1.454
+  ],
+  "librecad__support__library__elektro__power-iso__Gen": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__elektro__power-iso__Mot": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__elektro__power-iso__PT-1": [
+   0.687,
+   0.74,
+   1.057,
+   0.673,
+   0.917,
+   1.359
+  ],
+  "librecad__support__library__elektro__power__pe1": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__power__pe21": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__power__pe23": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__power__pe7": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__elektro__power__pe8": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__kinetics__kin100": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__kinetics__kin103": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin104": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin105": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin106": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin11": [
+   0.665,
+   0.808,
+   1.156,
+   0.7,
+   0.836,
+   1.418
+  ],
+  "librecad__support__library__kinetics__kin122": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__kinetics__kin124": [
+   0.837,
+   0.618,
+   0.916,
+   0.654,
+   0.626,
+   1.099
+  ],
+  "librecad__support__library__kinetics__kin130": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin131": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin132": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin133": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__kinetics__kin45": [
+   0.644,
+   0.581,
+   0.965,
+   0.708,
+   0.744,
+   1.151
+  ],
+  "librecad__support__library__kinetics__kin47": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__kinetics__kin48": [
+   0.665,
+   0.819,
+   1.611,
+   0.596,
+   0.729,
+   1.534
+  ],
+  "librecad__support__library__kinetics__kin49": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__kinetics__kin51": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__kinetics__kin53": [
+   0.672,
+   0.858,
+   1.193,
+   0.71,
+   0.858,
+   1.398
+  ],
+  "librecad__support__library__kinetics__kin71": [
+   0.592,
+   0.742,
+   0.811,
+   0.663,
+   0.837,
+   1.298
+  ],
+  "librecad__support__library__kinetics__kin73": [
+   0.592,
+   0.742,
+   0.811,
+   0.663,
+   0.837,
+   1.298
+  ],
+  "librecad__support__library__kinetics__kin74": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__kinetics__kin76": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__kinetics__kin81": [
+   0.69,
+   0.837,
+   1.145,
+   0.696,
+   0.923,
+   1.348
+  ],
+  "librecad__support__library__kinetics__kin82": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__kinetics__kin96": [
+   0.741,
+   0.777,
+   1.002,
+   0.657,
+   1.114,
+   1.202
+  ],
+  "librecad__support__library__power_station__ed102": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed103": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed104": [
+   1.132,
+   0.663,
+   0.663,
+   0.849,
+   0.632,
+   0.687
+  ],
+  "librecad__support__library__power_station__ed114": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed116": [
+   0.701,
+   0.652,
+   1.107,
+   0.687,
+   0.652,
+   1.347
+  ],
+  "librecad__support__library__power_station__ed117": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__power_station__ed118": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed119": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed120": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed121": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed122": [
+   0.913,
+   0.596,
+   0.749,
+   0.671,
+   0.571,
+   0.859
+  ],
+  "librecad__support__library__power_station__ed123": [
+   1.132,
+   0.663,
+   0.663,
+   0.849,
+   0.632,
+   0.687
+  ],
+  "librecad__support__library__power_station__ed124": [
+   0.93,
+   0.698,
+   0.754,
+   0.669,
+   0.703,
+   0.82
+  ],
+  "librecad__support__library__power_station__ed125": [
+   0.943,
+   0.768,
+   0.758,
+   0.667,
+   0.795,
+   0.793
+  ],
+  "librecad__support__library__power_station__ed129": [
+   0.93,
+   0.698,
+   0.754,
+   0.669,
+   0.703,
+   0.82
+  ],
+  "librecad__support__library__power_station__ed139": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed13": [
+   0.678,
+   0.559,
+   1.227,
+   0.605,
+   0.838,
+   2.045
+  ],
+  "librecad__support__library__power_station__ed1": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed42": [
+   0.732,
+   0.659,
+   0.729,
+   0.618,
+   0.769,
+   0.882
+  ],
+  "librecad__support__library__power_station__ed46": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed48": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed59": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__power_station__ed60": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__power_station__ed62": [
+   0.669,
+   0.725,
+   1.473,
+   0.599,
+   0.768,
+   1.718
+  ],
+  "librecad__support__library__power_station__ed63": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed69": [
+   0.712,
+   0.549,
+   0.902,
+   0.708,
+   0.665,
+   1.444
+  ],
+  "librecad__support__library__power_station__ed70": [
+   0.709,
+   0.817,
+   0.655,
+   0.708,
+   0.613,
+   0.698
+  ],
+  "librecad__support__library__power_station__ed83": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed84": [
+   0.724,
+   0.546,
+   0.785,
+   0.745,
+   0.603,
+   1.227
+  ],
+  "librecad__support__library__power_station__ed9": [
+   0.678,
+   0.559,
+   1.227,
+   0.605,
+   0.838,
+   2.045
+  ]
+ }
+}

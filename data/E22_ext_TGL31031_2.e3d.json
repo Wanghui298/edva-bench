@@ -1,0 +1,44 @@
+{
+ "dxf": "TGL31031_2.dxf",
+ "n_circles": 97,
+ "ppm": 6.0,
+ "L_page_mm": 124931.5,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 1171.0,
+   "delta_analytic": 1725.4,
+   "ratio": 0.679,
+   "dIoU_measured_pct": 3.7493,
+   "dIoU_analytic_pct": 5.5242
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 384.0,
+   "delta_analytic": 504.9,
+   "ratio": 0.761,
+   "dIoU_measured_pct": 1.2295,
+   "dIoU_analytic_pct": 1.6164
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 1107.1,
+   "delta_analytic": 1725.4,
+   "ratio": 0.642,
+   "dIoU_measured_pct": 1.7723,
+   "dIoU_analytic_pct": 2.7621
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 391.1,
+   "delta_analytic": 504.9,
+   "ratio": 0.775,
+   "dIoU_measured_pct": 0.6261,
+   "dIoU_analytic_pct": 0.8082
+  }
+ ]
+}

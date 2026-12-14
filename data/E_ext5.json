@@ -1,0 +1,52 @@
+[
+ {
+  "entities": 24896,
+  "circles": 139,
+  "arcs": 0,
+  "lines": 17648,
+  "pl": 7109,
+  "text": 0,
+  "code": "K",
+  "source_mb": 0.52
+ },
+ {
+  "entities": 24629,
+  "circles": 106,
+  "arcs": 0,
+  "lines": 17674,
+  "pl": 6849,
+  "text": 0,
+  "code": "L",
+  "source_mb": 0.52
+ },
+ {
+  "entities": 18963,
+  "circles": 109,
+  "arcs": 0,
+  "lines": 12145,
+  "pl": 6709,
+  "text": 0,
+  "code": "M",
+  "source_mb": 0.39
+ },
+ {
+  "entities": 18894,
+  "circles": 117,
+  "arcs": 0,
+  "lines": 12023,
+  "pl": 6754,
+  "text": 0,
+  "code": "N",
+  "source_mb": 0.4
+ },
+ {
+  "entities": 21474,
+  "circles": 158,
+  "arcs": 0,
+  "lines": 13883,
+  "pl": 7433,
+  "text": 0,
+  "code": "O",
+  "source_mb": 0.45
+ }
+]

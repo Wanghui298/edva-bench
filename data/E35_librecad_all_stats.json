@@ -1,0 +1,5552 @@
+[
+ {
+  "file": "librecad/support/library/algoritm/alg1.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg10.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg11.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg12.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg13.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 6,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg14.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg15.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg16.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg17.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg18.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg19.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg2.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg20.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg21.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg22.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg23.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg24.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg25.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg26.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg27.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg28.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg29.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg3.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg30.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg31.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg32.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg33.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg34.dxf",
+  "entities": 1,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg35.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg4.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg5.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg6.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg7.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg8.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/algoritm/alg9.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/blk1.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block10.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block11.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block12.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block13.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block14.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block15.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block16.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block17.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block18.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block19.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block2.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block20.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block21.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block22.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block23.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block24.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block25.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block26.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block27.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block28.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block3.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block4.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block5.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block6.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block7.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block8.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/block/block9.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna-iso/Aerial-dipole.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna-iso/Aerial-loop.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna-iso/Aerial.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant1.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant10.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant11.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant12.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant13.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant14.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant17.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant18.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant19.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant2.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant3.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant4.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant5.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant6.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant7.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant8.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/antenna/ant9.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Bell.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Earphone.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Headphone.dxf",
+  "entities": 8,
+  "CIRCLE": 4,
+  "ARC": 2,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 4,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Microphone.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Record-pickup-crys.dxf",
+  "entities": 16,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 16,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Signal.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Speaker.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio-iso/Tape-head.dxf",
+  "entities": 18,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 16,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/buzzer.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/mg1.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/mg2.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/mg3.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/mg4.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/mik1.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/mik2.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/s1.dxf",
+  "entities": 0,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/s2.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/speak1.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/speak2.dxf",
+  "entities": 0,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/audio/speak_phone.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/gb1.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/gb2.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/sb1.dxf",
+  "entities": 17,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 15,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/sb2.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/tp1.dxf",
+  "entities": 10,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/tp2.dxf",
+  "entities": 13,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/battery/tp3.dxf",
+  "entities": 13,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor-iso/Cap-FeedThro.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor-iso/Cap-polar.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor-iso/Cap-preset.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor-iso/Cap-variable.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor-iso/Crystal.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/Crystal.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap1.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap2.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap3.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap4.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap5.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap6.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cap7.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cappol1.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cappol2.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/cappol21.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/capvar1.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/capvar12.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/capvar2.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/capacitor/capvar21.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil-iso/Coil-air.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil-iso/Coil-coupled.dxf",
+  "entities": 30,
+  "CIRCLE": 0,
+  "ARC": 10,
+  "LINE": 20,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil-iso/Coil-ferrite.dxf",
+  "entities": 21,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 16,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil-iso/Coil-iron-vert.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil-iso/Coil-tuned.dxf",
+  "entities": 23,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L1.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L11.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L2.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L21.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L31.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L4.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L41.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L5.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L6.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L7.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L8.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L81.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L9.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/L91.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/trr_1.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/coil/trr_2.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Jack+contact.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Jack-relay.dxf",
+  "entities": 35,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 33,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Jack-socket.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Jack-stereo-cont.dxf",
+  "entities": 21,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 21,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Jack-stereo-sw.dxf",
+  "entities": 25,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 23,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Jack-stereo.dxf",
+  "entities": 15,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 15,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-cross1.dxf",
+  "entities": 7,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-cross2.dxf",
+  "entities": 7,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-double1.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-double2.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-down1.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-down2.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-left1.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-left2.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-multi1.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-right1.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-right2.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-up1.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Junction-up2.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Socket-2pin.dxf",
+  "entities": 8,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector-iso/Socket-Co-Ax.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c1.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c10.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c11.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c13.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c14.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c15.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c16.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c17.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c2.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c3.dxf",
+  "entities": 13,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c4.dxf",
+  "entities": 38,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 26,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c5.dxf",
+  "entities": 16,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c6.dxf",
+  "entities": 22,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c7.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/connector/c9.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev1.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev10.dxf",
+  "entities": 14,
+  "CIRCLE": 0,
+  "ARC": 6,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev11.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev12.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 6,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev14.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev15.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 5,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev16.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev17.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev18.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 3,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev19.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev2.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 2,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev20.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev21.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 5,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev22.dxf",
+  "entities": 15,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 4,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev23.dxf",
+  "entities": 18,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 14,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev25.dxf",
+  "entities": 20,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 20,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev26.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev27.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev28.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev29.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev30.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev31.dxf",
+  "entities": 21,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 21,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev32.dxf",
+  "entities": 19,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 19,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev33.dxf",
+  "entities": 20,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 16,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev34.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev35.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev36.dxf",
+  "entities": 14,
+  "CIRCLE": 0,
+  "ARC": 6,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev37.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev38.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev39.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev40.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev5.dxf",
+  "entities": 18,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 14,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev6.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev7.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev8.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/dev/dev9.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Bridge.dxf",
+  "entities": 35,
+  "CIRCLE": 4,
+  "ARC": 4,
+  "LINE": 27,
+  "LWPOLYLINE": 0,
+  "n_circles": 4,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Diac.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Gunn.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-LED.dxf",
+  "entities": 21,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 21,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-PIN.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Photo-Horiz.dxf",
+  "entities": 17,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 17,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Photo.dxf",
+  "entities": 17,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 17,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Power.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-SCS.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Schottky.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Thy-SCR.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Triac.dxf",
+  "entities": 14,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 14,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Tunnel.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Varactor(USA).dxf",
+  "entities": 14,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Varactor-Varicap.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Varicap.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode-iso/Diode-Zener.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/1vd1.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/2vd1.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd1.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd10.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd11.dxf",
+  "entities": 15,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd2.dxf",
+  "entities": 12,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd3.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd31.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd32.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd33.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd5.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd6.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd8.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/diode/vd9.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk1.dxf",
+  "entities": 51,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 51,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk10.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk11.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk12.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk13.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk14.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk15.dxf",
+  "entities": 3,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk16.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk17.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk18.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk19.dxf",
+  "entities": 22,
+  "CIRCLE": 20,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk2.dxf",
+  "entities": 3,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk20.dxf",
+  "entities": 23,
+  "CIRCLE": 20,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk21.dxf",
+  "entities": 24,
+  "CIRCLE": 20,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk22.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk23.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk24.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk25.dxf",
+  "entities": 24,
+  "CIRCLE": 20,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk26.dxf",
+  "entities": 26,
+  "CIRCLE": 20,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk27.dxf",
+  "entities": 28,
+  "CIRCLE": 20,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk28.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk3.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk31.dxf",
+  "entities": 12,
+  "CIRCLE": 5,
+  "ARC": 1,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 5,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk32.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk33.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk34.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk35.dxf",
+  "entities": 13,
+  "CIRCLE": 5,
+  "ARC": 1,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 5,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk36.dxf",
+  "entities": 82,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 81,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk37.dxf",
+  "entities": 84,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 83,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk38.dxf",
+  "entities": 90,
+  "CIRCLE": 5,
+  "ARC": 1,
+  "LINE": 84,
+  "LWPOLYLINE": 0,
+  "n_circles": 5,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk39.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk4.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk40.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk41.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk42.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk43.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk44.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk45.dxf",
+  "entities": 3,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk46.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk47.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk48.dxf",
+  "entities": 140,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 140,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk5.dxf",
+  "entities": 24,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 24,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk50.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk53.dxf",
+  "entities": 45,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 45,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk54.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk55.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk56.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk57.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk58.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk59.dxf",
+  "entities": 85,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 84,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk6.dxf",
+  "entities": 33,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 33,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk60.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk62.dxf",
+  "entities": 6,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk63.dxf",
+  "entities": 8,
+  "CIRCLE": 4,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 4,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk64.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk65.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk66.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk67.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk68.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk69.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk7.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/elk9.dxf",
+  "entities": 3,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electric_appliances/lamp1.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-BT-horiz.dxf",
+  "entities": 37,
+  "CIRCLE": 1,
+  "ARC": 5,
+  "LINE": 31,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Barretter.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-BeamTet.dxf",
+  "entities": 37,
+  "CIRCLE": 1,
+  "ARC": 5,
+  "LINE": 31,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Diode.dxf",
+  "entities": 16,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-ECF80.dxf",
+  "entities": 88,
+  "CIRCLE": 10,
+  "ARC": 10,
+  "LINE": 48,
+  "LWPOLYLINE": 0,
+  "n_circles": 10,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-ECL86.dxf",
+  "entities": 88,
+  "CIRCLE": 10,
+  "ARC": 10,
+  "LINE": 48,
+  "LWPOLYLINE": 0,
+  "n_circles": 10,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Indicator.dxf",
+  "entities": 73,
+  "CIRCLE": 2,
+  "ARC": 10,
+  "LINE": 61,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Pentode.dxf",
+  "entities": 39,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 34,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Rectifier.dxf",
+  "entities": 40,
+  "CIRCLE": 0,
+  "ARC": 21,
+  "LINE": 19,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Stabiliser.dxf",
+  "entities": 12,
+  "CIRCLE": 2,
+  "ARC": 2,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Tetrode.dxf",
+  "entities": 32,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 27,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Tri-HalfDoub.dxf",
+  "entities": 25,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 20,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Tri-double.dxf",
+  "entities": 44,
+  "CIRCLE": 0,
+  "ARC": 10,
+  "LINE": 34,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum-iso/Valve-Triode.dxf",
+  "entities": 23,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd1.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd10.dxf",
+  "entities": 22,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 15,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd11.dxf",
+  "entities": 24,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 19,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd12.dxf",
+  "entities": 20,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 14,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd13.dxf",
+  "entities": 27,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 19,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd14.dxf",
+  "entities": 28,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 19,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd15.dxf",
+  "entities": 7,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd16.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd17.dxf",
+  "entities": 7,
+  "CIRCLE": 3,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd18.dxf",
+  "entities": 33,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 27,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd19.dxf",
+  "entities": 30,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 21,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd2.dxf",
+  "entities": 10,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd20.dxf",
+  "entities": 9,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd21.dxf",
+  "entities": 11,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd23.dxf",
+  "entities": 16,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd24.dxf",
+  "entities": 11,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd25.dxf",
+  "entities": 7,
+  "CIRCLE": 2,
+  "ARC": 1,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd27.dxf",
+  "entities": 12,
+  "CIRCLE": 3,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd29.dxf",
+  "entities": 9,
+  "CIRCLE": 3,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd3.dxf",
+  "entities": 13,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd30.dxf",
+  "entities": 7,
+  "CIRCLE": 3,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd31.dxf",
+  "entities": 9,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd32.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd33.dxf",
+  "entities": 5,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd34.dxf",
+  "entities": 11,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 1,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd35.dxf",
+  "entities": 47,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 32,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd36.dxf",
+  "entities": 27,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 20,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd37.dxf",
+  "entities": 20,
+  "CIRCLE": 5,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 5,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd4.dxf",
+  "entities": 11,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd5.dxf",
+  "entities": 14,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd6.dxf",
+  "entities": 17,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd7.dxf",
+  "entities": 10,
+  "CIRCLE": 3,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd8.dxf",
+  "entities": 19,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electro-vacuum/evd9.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-AND-IEC.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-AND.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-NAND-IEC.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-NAND.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-NOR.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 3,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-NOT-IEC.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-NOT.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-OR-IEC.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-OR.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-XNOR-IEC.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-XNOR.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 4,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-XOR.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Logic-buffer.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics-iso/Op-amp.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/OY_1.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/lm_29.dxf",
+  "entities": 73,
+  "CIRCLE": 0,
+  "ARC": 20,
+  "LINE": 53,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk12.dxf",
+  "entities": 22,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 20,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk13.dxf",
+  "entities": 22,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 22,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk14.dxf",
+  "entities": 13,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk2.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk4.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk5.dxf",
+  "entities": 13,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk7.dxf",
+  "entities": 13,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 11,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk8.dxf",
+  "entities": 11,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/mk9.dxf",
+  "entities": 10,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/s.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/electronics/trig.dxf",
+  "entities": 39,
+  "CIRCLE": 3,
+  "ARC": 4,
+  "LINE": 28,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/filter-iso/Delay-Chroma.dxf",
+  "entities": 25,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 25,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/filter-iso/Delay.dxf",
+  "entities": 10,
+  "CIRCLE": 1,
+  "ARC": 5,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/filter-iso/Filter-IF.dxf",
+  "entities": 23,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 23,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/filter-iso/Filter-SWAF.dxf",
+  "entities": 21,
+  "CIRCLE": 5,
+  "ARC": 0,
+  "LINE": 16,
+  "LWPOLYLINE": 0,
+  "n_circles": 5,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/filter-iso/Filter-ceramic.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse-iso/Fuse.dxf",
+  "entities": 5,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse-iso/Spark-gap.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu1.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu10.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu11.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu12.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu13.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu14.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu15.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu2.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu3.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu5.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu6.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu7.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fu8.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv1.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv10.dxf",
+  "entities": 13,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv11.dxf",
+  "entities": 11,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv12.dxf",
+  "entities": 14,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv13.dxf",
+  "entities": 14,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv14.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv15.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv2.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv3.dxf",
+  "entities": 13,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv4.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv5.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv6.dxf",
+  "entities": 6,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv7.dxf",
+  "entities": 9,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv8.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/fuse/fv9.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding-iso/Terminal-Chassis.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding-iso/Terminal-Earth.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding-iso/Terminal-in.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding-iso/Terminal-out.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/arr.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/arr1.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/arr2.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/arr3.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd11.dxf",
+  "entities": 2,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd12.dxf",
+  "entities": 2,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd13.dxf",
+  "entities": 2,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd2.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd3.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd4.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd5.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gnd6.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gr1.dxf",
+  "entities": 2,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gr3.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gr4.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/gr6.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/grounding/point.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp-iso/Lamp.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 5,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp-iso/Neon-lamp.dxf",
+  "entities": 6,
+  "CIRCLE": 3,
+  "ARC": 1,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp-iso/Neon.dxf",
+  "entities": 6,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_1.dxf",
+  "entities": 5,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_10.dxf",
+  "entities": 15,
+  "CIRCLE": 2,
+  "ARC": 2,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_11.dxf",
+  "entities": 14,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_12.dxf",
+  "entities": 18,
+  "CIRCLE": 3,
+  "ARC": 2,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_13.dxf",
+  "entities": 30,
+  "CIRCLE": 3,
+  "ARC": 8,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_15.dxf",
+  "entities": 17,
+  "CIRCLE": 3,
+  "ARC": 2,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_18.dxf",
+  "entities": 23,
+  "CIRCLE": 5,
+  "ARC": 2,
+  "LINE": 12,
+  "LWPOLYLINE": 1,
+  "n_circles": 5,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_19.dxf",
+  "entities": 23,
+  "CIRCLE": 2,
+  "ARC": 2,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_2.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_20.dxf",
+  "entities": 32,
+  "CIRCLE": 4,
+  "ARC": 8,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 4,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_22.dxf",
+  "entities": 21,
+  "CIRCLE": 3,
+  "ARC": 4,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_23.dxf",
+  "entities": 14,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 9,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_24.dxf",
+  "entities": 25,
+  "CIRCLE": 4,
+  "ARC": 2,
+  "LINE": 16,
+  "LWPOLYLINE": 1,
+  "n_circles": 4,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_25.dxf",
+  "entities": 20,
+  "CIRCLE": 2,
+  "ARC": 2,
+  "LINE": 14,
+  "LWPOLYLINE": 1,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_26.dxf",
+  "entities": 15,
+  "CIRCLE": 2,
+  "ARC": 2,
+  "LINE": 10,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_27.dxf",
+  "entities": 6,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_29.dxf",
+  "entities": 23,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 22,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_3.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_4.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_5.dxf",
+  "entities": 10,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_6.dxf",
+  "entities": 12,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_7.dxf",
+  "entities": 12,
+  "CIRCLE": 1,
+  "ARC": 2,
+  "LINE": 7,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/hl_8.dxf",
+  "entities": 23,
+  "CIRCLE": 2,
+  "ARC": 2,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/l1.dxf",
+  "entities": 8,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/ln1.dxf",
+  "entities": 7,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/nl.dxf",
+  "entities": 11,
+  "CIRCLE": 4,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 4,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/lamp/sg.dxf",
+  "entities": 8,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/meter-iso/Meter.dxf",
+  "entities": 9,
+  "CIRCLE": 1,
+  "ARC": 1,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/meter-iso/Tube-CRT-RGB.dxf",
+  "entities": 126,
+  "CIRCLE": 7,
+  "ARC": 15,
+  "LINE": 103,
+  "LWPOLYLINE": 0,
+  "n_circles": 7,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/motor-iso/Motor-DC.dxf",
+  "entities": 13,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/motor/gen1.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/motor/gen2.dxf",
+  "entities": 67,
+  "CIRCLE": 10,
+  "ARC": 18,
+  "LINE": 39,
+  "LWPOLYLINE": 0,
+  "n_circles": 10,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/motor/gen3.dxf",
+  "entities": 28,
+  "CIRCLE": 7,
+  "ARC": 9,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 7,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/motor/m1.dxf",
+  "entities": 10,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/motor/m2.dxf",
+  "entities": 11,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/motor/m3.dxf",
+  "entities": 2,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/opto-iso/Optocouple-trans.dxf",
+  "entities": 37,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 33,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto-iso/Optocouple-triac.dxf",
+  "entities": 33,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 29,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve1.dxf",
+  "entities": 24,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 18,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve10.dxf",
+  "entities": 18,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 15,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve11.dxf",
+  "entities": 18,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 15,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve12.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve13.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve14.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve15.dxf",
+  "entities": 24,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 22,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve16.dxf",
+  "entities": 1,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve2.dxf",
+  "entities": 25,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 19,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve3.dxf",
+  "entities": 27,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 21,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve4.dxf",
+  "entities": 25,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 19,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve5.dxf",
+  "entities": 26,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 20,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve6.dxf",
+  "entities": 26,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 20,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve7.dxf",
+  "entities": 16,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 13,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/opto/ve9.dxf",
+  "entities": 19,
+  "CIRCLE": 0,
+  "ARC": 1,
+  "LINE": 16,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/2wt-1.dxf",
+  "entities": 4,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/2wt-2.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 8,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/3wt-1.dxf",
+  "entities": 6,
+  "CIRCLE": 3,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 3,
+  "n_band": 3
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/3wt-2.dxf",
+  "entities": 15,
+  "CIRCLE": 0,
+  "ARC": 12,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/ACB-1.dxf",
+  "entities": 8,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/ACB-2.dxf",
+  "entities": 5,
+  "CIRCLE": 2,
+  "ARC": 1,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/C.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/CB-1.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/CB-2.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/CB-3.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/CT-1.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/CT-2.dxf",
+  "entities": 4,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/ES.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/Fuse.dxf",
+  "entities": 7,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/GOS.dxf",
+  "entities": 3,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/Gen.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/Gnd.dxf",
+  "entities": 4,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 4,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/L.dxf",
+  "entities": 6,
+  "CIRCLE": 0,
+  "ARC": 4,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/LA-1.dxf",
+  "entities": 12,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 12,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/LA-2.dxf",
+  "entities": 8,
+  "CIRCLE": 0,
+  "ARC": 2,
+  "LINE": 5,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/LTCB.dxf",
+  "entities": 9,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/MCCB.dxf",
+  "entities": 5,
+  "CIRCLE": 2,
+  "ARC": 1,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/Mot.dxf",
+  "entities": 2,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 0,
+  "LWPOLYLINE": 0,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/PT-1.dxf",
+  "entities": 4,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 2,
+  "LWPOLYLINE": 0,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/PT-2.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 5,
+  "LINE": 6,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/R.dxf",
+  "entities": 9,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 9,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power-iso/WaveTrap.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 3,
+  "LINE": 8,
+  "LWPOLYLINE": 0,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe1.dxf",
+  "entities": 12,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 2,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe10.dxf",
+  "entities": 39,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 26,
+  "LWPOLYLINE": 7,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe12.dxf",
+  "entities": 5,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 2,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe13.dxf",
+  "entities": 23,
+  "CIRCLE": 6,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 3,
+  "n_circles": 6,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe14.dxf",
+  "entities": 23,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 15,
+  "LWPOLYLINE": 2,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe15.dxf",
+  "entities": 22,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 14,
+  "LWPOLYLINE": 3,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe16.dxf",
+  "entities": 15,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 3,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe17.dxf",
+  "entities": 14,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 3,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe18.dxf",
+  "entities": 19,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 8,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe19.dxf",
+  "entities": 56,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 34,
+  "LWPOLYLINE": 10,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe2.dxf",
+  "entities": 11,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 10,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe20.dxf",
+  "entities": 40,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 21,
+  "LWPOLYLINE": 12,
+  "n_circles": 1,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe21.dxf",
+  "entities": 19,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 14,
+  "LWPOLYLINE": 3,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe22.dxf",
+  "entities": 36,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 26,
+  "LWPOLYLINE": 5,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe23.dxf",
+  "entities": 28,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 20,
+  "LWPOLYLINE": 2,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe24.dxf",
+  "entities": 37,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 33,
+  "LWPOLYLINE": 1,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe25.dxf",
+  "entities": 229,
+  "CIRCLE": 20,
+  "ARC": 6,
+  "LINE": 131,
+  "LWPOLYLINE": 16,
+  "n_circles": 20,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe3.dxf",
+  "entities": 10,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 8,
+  "LWPOLYLINE": 2,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe5.dxf",
+  "entities": 25,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 22,
+  "LWPOLYLINE": 2,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe6.dxf",
+  "entities": 18,
+  "CIRCLE": 0,
+  "ARC": 0,
+  "LINE": 7,
+  "LWPOLYLINE": 8,
+  "n_circles": 0,
+  "n_band": 0
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe7.dxf",
+  "entities": 6,
+  "CIRCLE": 2,
+  "ARC": 0,
+  "LINE": 1,
+  "LWPOLYLINE": 3,
+  "n_circles": 2,
+  "n_band": 2
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe8.dxf",
+  "entities": 6,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 3,
+  "LWPOLYLINE": 1,
+  "n_circles": 1,
+  "n_band": 1
+ },
+ {
+  "file": "librecad/support/library/elektro/power/pe9.dxf",
+  "entities": 39,
+  "CIRCLE": 1,
+  "ARC": 0,
+  "LINE": 26,
+  "LWPOLYLINE": 7,
+  "n_circles": 1,
+  "n_band": 0
+ }
+]

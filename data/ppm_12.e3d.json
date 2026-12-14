@@ -1,0 +1,17 @@
+{
+ "dxf": "ANON_A_L4.dxf",
+ "n_circles": 32,
+ "ppm": 12.0,
+ "L_page_mm": 351167.1,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 669.8,
+   "delta_analytic": 816.6,
+   "ratio": 0.82,
+   "dIoU_measured_pct": 0.7629,
+   "dIoU_analytic_pct": 0.9301
+  }
+ ]
+}

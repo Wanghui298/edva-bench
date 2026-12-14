@@ -1,0 +1,37 @@
+{
+ "sagitta_mm": 0.03805,
+ "delta_mm2": 95.6,
+ "L_star_mm": 76510.0,
+ "rows": [
+  {
+   "L_real": 1997.0,
+   "analytic": 19.1598,
+   "measured": 82.6813,
+   "ratio": 4.315
+  },
+  {
+   "L_real": 7997.0,
+   "analytic": 4.7839,
+   "measured": 45.9529,
+   "ratio": 9.606
+  },
+  {
+   "L_real": 29997.0,
+   "analytic": 1.2753,
+   "measured": 17.4806,
+   "ratio": 13.707
+  },
+  {
+   "L_real": 76507.0,
+   "analytic": 0.5,
+   "measured": 7.5675,
+   "ratio": 15.134
+  },
+  {
+   "L_real": 149997.0,
+   "analytic": 0.255,
+   "measured": 3.9913,
+   "ratio": 15.65
+  }
+ ]
+}

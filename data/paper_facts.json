@@ -1,0 +1,3934 @@
+{
+ "generated_by": "gen_facts.py",
+ "n_facts": 491,
+ "facts": [
+  {
+   "id": "E3d.L_ideal",
+   "value": 354231.9,
+   "unit": "mm",
+   "formula": "全部实体展平后中心线总长（含 SPLINE/ELLIPSE）",
+   "source": "E3d_analytic_vs_measured.json#L_page_definitions.ideal_all_entities",
+   "note": ""
+  },
+  {
+   "id": "E3d.L_eval",
+   "value": 334602.4,
+   "unit": "mm",
+   "formula": "仅渲染器支持的实体类型（LINE/LWPOLYLINE/CIRCLE/ARC）",
+   "source": "E3d_analytic_vs_measured.json#L_page_definitions.evaluator_supported",
+   "note": ""
+  },
+  {
+   "id": "E3d.n_circles",
+   "value": 32,
+   "unit": "个",
+   "formula": "3≤r≤50mm 的 CIRCLE 计数",
+   "source": "E3d_analytic_vs_measured.json#n_circles",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N8.delta_measured",
+   "value": 1358.1,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,8].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N8.delta_analytic",
+   "value": 1155.1,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,8].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N8.dIoU_ideal",
+   "value": 1.5336,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,8].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N8.dIoU_eval",
+   "value": 1.6235,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,8].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N8.dIoU_analytic",
+   "value": 1.3043,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,8].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N8.ratio",
+   "value": 1.176,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,8].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N12.delta_measured",
+   "value": 1098.2,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,12].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N12.delta_analytic",
+   "value": 1076.3,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,12].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N12.dIoU_ideal",
+   "value": 1.2401,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,12].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N12.dIoU_eval",
+   "value": 1.3128,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,12].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N12.dIoU_analytic",
+   "value": 1.2154,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,12].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N12.ratio",
+   "value": 1.02,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,12].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N20.delta_measured",
+   "value": 706.8,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,20].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N20.delta_analytic",
+   "value": 816.6,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,20].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N20.dIoU_ideal",
+   "value": 0.7981,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,20].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N20.dIoU_eval",
+   "value": 0.8449,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,20].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N20.dIoU_analytic",
+   "value": 0.9221,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,20].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N20.ratio",
+   "value": 0.866,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N37.delta_measured",
+   "value": 259.2,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,37].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N37.delta_analytic",
+   "value": 359.6,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,37].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N37.dIoU_ideal",
+   "value": 0.2927,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,37].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N37.dIoU_eval",
+   "value": 0.3099,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,37].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N37.dIoU_analytic",
+   "value": 0.4061,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,37].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N37.ratio",
+   "value": 0.721,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N48.delta_measured",
+   "value": 168.4,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,48].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N48.delta_analytic",
+   "value": 213.7,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,48].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N48.dIoU_ideal",
+   "value": 0.1902,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,48].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N48.dIoU_eval",
+   "value": 0.2013,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,48].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N48.dIoU_analytic",
+   "value": 0.2413,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,48].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.25.N48.ratio",
+   "value": 0.788,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.25,48].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N8.delta_measured",
+   "value": 2102.2,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,8].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N8.delta_analytic",
+   "value": 2196.7,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,8].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N8.dIoU_ideal",
+   "value": 1.1869,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,8].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N8.dIoU_eval",
+   "value": 1.2565,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,8].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N8.dIoU_analytic",
+   "value": 1.2403,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,8].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N8.ratio",
+   "value": 0.957,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,8].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N12.delta_measured",
+   "value": 1566.3,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,12].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N12.delta_analytic",
+   "value": 1797.9,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,12].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N12.dIoU_ideal",
+   "value": 0.8843,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,12].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N12.dIoU_eval",
+   "value": 0.9362,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,12].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N12.dIoU_analytic",
+   "value": 1.0151,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,12].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N12.ratio",
+   "value": 0.871,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,12].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N20.delta_measured",
+   "value": 828.1,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,20].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N20.delta_analytic",
+   "value": 1181.2,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,20].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N20.dIoU_ideal",
+   "value": 0.4675,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,20].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N20.dIoU_eval",
+   "value": 0.495,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,20].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N20.dIoU_analytic",
+   "value": 0.6669,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,20].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N20.ratio",
+   "value": 0.701,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N37.delta_measured",
+   "value": 275.0,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,37].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N37.delta_analytic",
+   "value": 359.6,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,37].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N37.dIoU_ideal",
+   "value": 0.1553,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,37].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N37.dIoU_eval",
+   "value": 0.1644,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,37].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N37.dIoU_analytic",
+   "value": 0.203,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,37].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N37.ratio",
+   "value": 0.765,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N48.delta_measured",
+   "value": 179.2,
+   "unit": "mm²",
+   "formula": "圆多边形化后渲染，比较真圆与 N 边形的 XOR 面积",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,48].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N48.delta_analytic",
+   "value": 213.7,
+   "unit": "mm²",
+   "formula": "Σ 2πr·2·min(r(1−cos(π/N)), w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,48].delta_analytic",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N48.dIoU_ideal",
+   "value": 0.1012,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,48].dIoU_measured_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N48.dIoU_eval",
+   "value": 0.1071,
+   "unit": "%",
+   "formula": "100·δ_measured/(L_eval·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,48].dIoU_measured_pct_eval",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N48.dIoU_analytic",
+   "value": 0.1207,
+   "unit": "%",
+   "formula": "100·δ_analytic/(L_ideal·w)",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,48].dIoU_analytic_pct_ideal",
+   "note": ""
+  },
+  {
+   "id": "E3d.w0.5.N48.ratio",
+   "value": 0.839,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_analytic_vs_measured.json#rows[0.5,48].ratio",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.25.thr0.1",
+   "value": 48,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.25].Nstar[0.1]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.25.thr0.2",
+   "value": 37,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.25].Nstar[0.2]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.25.thr0.5",
+   "value": 20,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.25].Nstar[0.5]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.25.thr1.0",
+   "value": 12,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.25].Nstar[1.0]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.5.thr0.1",
+   "value": 48,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.5].Nstar[0.1]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.5.thr0.2",
+   "value": 20,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.5].Nstar[0.2]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.5.thr0.5",
+   "value": 12,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.5].Nstar[0.5]",
+   "note": ""
+  },
+  {
+   "id": "E8.Nstar.w0.5.thr1.0",
+   "value": 8,
+   "unit": "边",
+   "formula": "max{N : ΔIoU(N;w) ≥ thr}",
+   "source": "E8_detection_curve.json#by_width[0.5].Nstar[1.0]",
+   "note": ""
+  },
+  {
+   "id": "E6.visible_pipeline",
+   "value": 43,
+   "unit": "个",
+   "formula": "交付件中 r≥1mm 的 CIRCLE 数",
+   "source": "E6_baseline.json#visible_circles_pipeline",
+   "note": ""
+  },
+  {
+   "id": "E6.visible_naive",
+   "value": 0,
+   "unit": "个",
+   "formula": "把所有 CIRCLE/ARC 拆成 36 段折线后的 CIRCLE 数",
+   "source": "E6_baseline.json#visible_circles_naive",
+   "note": ""
+  },
+  {
+   "id": "E1.poly36.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "5 页可见圆覆盖率均值",
+   "source": "E1_synthetic.json#aggregate.poly36.visible_cov_pct_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.poly36.poly",
+   "value": 40.0,
+   "unit": "个",
+   "formula": "5 页多边形圆计数均值",
+   "source": "E1_synthetic.json#aggregate.poly36.polygonal_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.poly_half.cov",
+   "value": 50.0,
+   "unit": "%",
+   "formula": "5 页可见圆覆盖率均值",
+   "source": "E1_synthetic.json#aggregate.poly_half.visible_cov_pct_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.poly_half.poly",
+   "value": 20.0,
+   "unit": "个",
+   "formula": "5 页多边形圆计数均值",
+   "source": "E1_synthetic.json#aggregate.poly_half.polygonal_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.drop.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "5 页可见圆覆盖率均值",
+   "source": "E1_synthetic.json#aggregate.drop.visible_cov_pct_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.drop.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "5 页多边形圆计数均值",
+   "source": "E1_synthetic.json#aggregate.drop.polygonal_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.arc2line.cov",
+   "value": 100.0,
+   "unit": "%",
+   "formula": "5 页可见圆覆盖率均值",
+   "source": "E1_synthetic.json#aggregate.arc2line.visible_cov_pct_mean",
+   "note": ""
+  },
+  {
+   "id": "E1.arc2line.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "5 页多边形圆计数均值",
+   "source": "E1_synthetic.json#aggregate.arc2line.polygonal_mean",
+   "note": ""
+  },
+  {
+   "id": "E2.lw_0.13_ink",
+   "value": 79606,
+   "unit": "px",
+   "formula": "同一 DXF 以该笔宽渲染后的墨迹像素数",
+   "source": "E2_three_biases.json#B2_linewidth.lw_0.13_ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw_0.25_ink",
+   "value": 143870,
+   "unit": "px",
+   "formula": "同一 DXF 以该笔宽渲染后的墨迹像素数",
+   "source": "E2_three_biases.json#B2_linewidth.lw_0.25_ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw_0.50_ink",
+   "value": 245156,
+   "unit": "px",
+   "formula": "同一 DXF 以该笔宽渲染后的墨迹像素数",
+   "source": "E2_three_biases.json#B2_linewidth.lw_0.50_ink",
+   "note": ""
+  },
+  {
+   "id": "E2.dropped_entities",
+   "value": 707,
+   "unit": "个",
+   "formula": "SPLINE+ELLIPSE+HATCH 实体数",
+   "source": "E2_three_biases.json#B3_entities.dropped",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.spline",
+   "value": 0.125,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#custom.spline",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.ellipse",
+   "value": 0.1,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#custom.ellipse",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.hatch",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#custom.hatch",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.nested_block",
+   "value": 0.333,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#custom.nested_block",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.mtext",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#custom.mtext",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.w013_px",
+   "value": 2.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#custom.w013_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.w025_px",
+   "value": 3.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#custom.w025_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.custom.w050_px",
+   "value": 6.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#custom.w050_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.spline",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.spline",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.ellipse",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.ellipse",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.hatch",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.hatch",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.nested_block",
+   "value": 0.639,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.nested_block",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.mtext",
+   "value": 0.033,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.mtext",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.w013_px",
+   "value": 1.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.w013_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.w025_px",
+   "value": 1.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.w025_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-matplotlib.w050_px",
+   "value": 2.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ezdxf-matplotlib.w050_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.spline",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.spline",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.ellipse",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.ellipse",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.hatch",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.hatch",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.nested_block",
+   "value": 0.639,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.nested_block",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.mtext",
+   "value": 0.033,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.mtext",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.w013_px",
+   "value": 4.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.w013_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.w025_px",
+   "value": 8.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.w025_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ezdxf-pymupdf.w050_px",
+   "value": 17.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ezdxf-pymupdf.w050_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.spline",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ours.spline",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.ellipse",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ours.ellipse",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.hatch",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ours.hatch",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.nested_block",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ours.nested_block",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.mtext",
+   "value": 0.06,
+   "unit": "命中率",
+   "formula": "沿预期几何采样，1.5px 内有墨的比例",
+   "source": "E0b3_five_implementations.json#ours.mtext",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.w013_px",
+   "value": 3.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ours.w013_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.w025_px",
+   "value": 3.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ours.w025_px",
+   "note": ""
+  },
+  {
+   "id": "E0b.ours.w050_px",
+   "value": 3.0,
+   "unit": "px",
+   "formula": "该列最长连续墨迹像素（中位）",
+   "source": "E0b3_five_implementations.json#ours.w050_px",
+   "note": ""
+  },
+  {
+   "id": "E3b.uniform.dIoU",
+   "value": 2.8927,
+   "unit": "%",
+   "formula": "整页渲染 1−IoU",
+   "source": "E3b_layout_real.json#uniform.dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "E3b.random.dIoU",
+   "value": 3.1475,
+   "unit": "%",
+   "formula": "整页渲染 1−IoU",
+   "source": "E3b_layout_real.json#random.dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "E3b.layout_gap",
+   "value": 0.2548,
+   "unit": "pp",
+   "formula": "|uniform−random|",
+   "source": "E3b_layout_real.json#layout_gap_pp",
+   "note": ""
+  },
+  {
+   "id": "E3b2.corr_min",
+   "value": 0.917,
+   "unit": "比例",
+   "formula": "重叠实测修正系数最小值",
+   "source": "E3b2_overlap_measured.json#[*].corr_measured",
+   "note": ""
+  },
+  {
+   "id": "E3b2.corr_max",
+   "value": 1.0,
+   "unit": "比例",
+   "formula": "重叠实测修正系数最大值",
+   "source": "E3b2_overlap_measured.json#[*].corr_measured",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N8.w0.25.f",
+   "value": 2.9019,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=8,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N8.w0.25.dIoU",
+   "value": 0.8587,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=8,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N10.w0.25.f",
+   "value": 1.7295,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=10,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N10.w0.25.dIoU",
+   "value": 0.596,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=10,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N12.w0.25.f",
+   "value": 1.4801,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=12,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N12.w0.25.dIoU",
+   "value": 0.5536,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=12,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N14.w0.25.f",
+   "value": 1.1459,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=14,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N14.w0.25.dIoU",
+   "value": 0.4655,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=14,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N16.w0.25.f",
+   "value": 0.9443,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=16,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N16.w0.25.dIoU",
+   "value": 0.3973,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=16,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N20.w0.25.f",
+   "value": 0.4032,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=20,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N20.w0.25.dIoU",
+   "value": 0.1845,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=20,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N24.w0.25.f",
+   "value": 0.5517,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=24,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N24.w0.25.dIoU",
+   "value": 0.2494,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=24,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N30.w0.25.f",
+   "value": 0.1751,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=30,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N30.w0.25.dIoU",
+   "value": 0.0882,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=30,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N36.w0.25.f",
+   "value": 0.1592,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=36,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N36.w0.25.dIoU",
+   "value": 0.0798,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=36,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N48.w0.25.f",
+   "value": 0.2069,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=48,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N48.w0.25.dIoU",
+   "value": 0.1029,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=48,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N8.w0.5.f",
+   "value": 3.1937,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=8,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N8.w0.5.dIoU",
+   "value": 0.631,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=8,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N10.w0.5.f",
+   "value": 1.8886,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=10,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N10.w0.5.dIoU",
+   "value": 0.4347,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=10,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N12.w0.5.f",
+   "value": 1.5226,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=12,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N12.w0.5.dIoU",
+   "value": 0.3624,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=12,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N14.w0.5.f",
+   "value": 1.1353,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=14,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N14.w0.5.dIoU",
+   "value": 0.2794,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=14,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N16.w0.5.f",
+   "value": 1.1141,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=16,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N16.w0.5.dIoU",
+   "value": 0.2807,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=16,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N20.w0.5.f",
+   "value": 0.4456,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=20,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N20.w0.5.dIoU",
+   "value": 0.1228,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=20,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N24.w0.5.f",
+   "value": 0.557,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=24,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N24.w0.5.dIoU",
+   "value": 0.1483,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=24,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N30.w0.5.f",
+   "value": 0.2812,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=30,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N30.w0.5.dIoU",
+   "value": 0.0779,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=30,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N36.w0.5.f",
+   "value": 0.3342,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=36,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N36.w0.5.dIoU",
+   "value": 0.0926,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=36,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N48.w0.5.f",
+   "value": 0.3767,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=5,N=48,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r5.N48.w0.5.dIoU",
+   "value": 0.1027,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=5,N=48,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N8.w0.25.f",
+   "value": 3.5567,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=8,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N8.w0.25.dIoU",
+   "value": 0.9509,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=8,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N10.w0.25.f",
+   "value": 3.3997,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=10,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N10.w0.25.dIoU",
+   "value": 0.9276,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=10,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N12.w0.25.f",
+   "value": 2.8294,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=12,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N12.w0.25.dIoU",
+   "value": 0.8602,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=12,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N14.w0.25.f",
+   "value": 2.5222,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=14,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N14.w0.25.dIoU",
+   "value": 0.7826,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=14,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N16.w0.25.f",
+   "value": 1.7794,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=16,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N16.w0.25.dIoU",
+   "value": 0.6274,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=16,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N20.w0.25.f",
+   "value": 1.3617,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=20,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N20.w0.25.dIoU",
+   "value": 0.5251,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=20,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N24.w0.25.f",
+   "value": 0.7891,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=24,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N24.w0.25.dIoU",
+   "value": 0.3343,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=24,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N30.w0.25.f",
+   "value": 0.5836,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=30,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N30.w0.25.dIoU",
+   "value": 0.2541,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=30,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N36.w0.25.f",
+   "value": 0.389,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=36,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N36.w0.25.dIoU",
+   "value": 0.182,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=36,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N48.w0.25.f",
+   "value": 0.2056,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=48,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N48.w0.25.dIoU",
+   "value": 0.1,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=48,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N8.w0.5.f",
+   "value": 5.7384,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=8,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N8.w0.5.dIoU",
+   "value": 0.9023,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=8,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N10.w0.5.f",
+   "value": 4.9006,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=10,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N10.w0.5.dIoU",
+   "value": 0.8226,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=10,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N12.w0.5.f",
+   "value": 3.2715,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=12,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N12.w0.5.dIoU",
+   "value": 0.6503,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=12,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N14.w0.5.f",
+   "value": 2.3917,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=14,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N14.w0.5.dIoU",
+   "value": 0.5089,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=14,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N16.w0.5.f",
+   "value": 1.848,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=16,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N16.w0.5.dIoU",
+   "value": 0.4246,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=16,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N20.w0.5.f",
+   "value": 1.4103,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=20,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N20.w0.5.dIoU",
+   "value": 0.3445,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=20,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N24.w0.5.f",
+   "value": 0.8488,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=24,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N24.w0.5.dIoU",
+   "value": 0.2161,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=24,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N30.w0.5.f",
+   "value": 0.5946,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=30,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N30.w0.5.dIoU",
+   "value": 0.1589,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=30,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N36.w0.5.f",
+   "value": 0.4266,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=36,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N36.w0.5.dIoU",
+   "value": 0.117,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=36,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N48.w0.5.f",
+   "value": 0.2498,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=12,N=48,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r12.N48.w0.5.dIoU",
+   "value": 0.0702,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=12,N=48,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N8.w0.25.f",
+   "value": 3.7136,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=8,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N8.w0.25.dIoU",
+   "value": 0.9726,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=8,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N10.w0.25.f",
+   "value": 3.5279,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=10,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N10.w0.25.dIoU",
+   "value": 0.9527,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=10,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N12.w0.25.f",
+   "value": 3.3966,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=12,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N12.w0.25.dIoU",
+   "value": 0.9296,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=12,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N14.w0.25.f",
+   "value": 3.1804,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=14,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N14.w0.25.dIoU",
+   "value": 0.8985,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=14,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N16.w0.25.f",
+   "value": 2.8794,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=16,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N16.w0.25.dIoU",
+   "value": 0.8497,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=16,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N20.w0.25.f",
+   "value": 1.9576,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=20,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N20.w0.25.dIoU",
+   "value": 0.6761,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=20,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N24.w0.25.f",
+   "value": 1.4059,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=24,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N24.w0.25.dIoU",
+   "value": 0.5308,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=24,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N30.w0.25.f",
+   "value": 0.8581,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=30,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N30.w0.25.dIoU",
+   "value": 0.361,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=30,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N36.w0.25.f",
+   "value": 0.6353,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=36,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N36.w0.25.dIoU",
+   "value": 0.2764,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=36,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N48.w0.25.f",
+   "value": 0.4244,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=48,w=0.25].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N48.w0.25.dIoU",
+   "value": 0.1961,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=48,w=0.25].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N8.w0.5.f",
+   "value": 6.2681,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=8,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N8.w0.5.dIoU",
+   "value": 0.945,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=8,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N10.w0.5.f",
+   "value": 5.8078,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=10,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N10.w0.5.dIoU",
+   "value": 0.9033,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=10,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N12.w0.5.f",
+   "value": 5.093,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=12,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N12.w0.5.dIoU",
+   "value": 0.8447,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=12,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N14.w0.5.f",
+   "value": 3.898,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=14,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N14.w0.5.dIoU",
+   "value": 0.7132,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=14,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N16.w0.5.f",
+   "value": 3.0571,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=16,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N16.w0.5.dIoU",
+   "value": 0.6147,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=16,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N20.w0.5.f",
+   "value": 1.8661,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=20,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N20.w0.5.dIoU",
+   "value": 0.4242,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=20,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N24.w0.5.f",
+   "value": 1.4085,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=24,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N24.w0.5.dIoU",
+   "value": 0.3344,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=24,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N30.w0.5.f",
+   "value": 0.9059,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=30,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N30.w0.5.dIoU",
+   "value": 0.23,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=30,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N36.w0.5.f",
+   "value": 0.6287,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=36,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N36.w0.5.dIoU",
+   "value": 0.1653,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=36,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N48.w0.5.f",
+   "value": 0.4642,
+   "unit": "翻转率",
+   "formula": "δ_sym / L_px，L_px = 2πr·ppm",
+   "source": "E3a_flip_rate.json#[r=20,N=48,w=0.5].f",
+   "note": ""
+  },
+  {
+   "id": "E3a.r20.N48.w0.5.dIoU",
+   "value": 0.1258,
+   "unit": "%",
+   "formula": "1 − IoU（单圆局部）",
+   "source": "E3a_flip_rate.json#[r=20,N=48,w=0.5].dIoU",
+   "note": ""
+  },
+  {
+   "id": "E3c.ppm3.dIoU",
+   "value": 0.7989,
+   "unit": "%",
+   "formula": "整页模型 ΔIoU = Σδ/(L_page·w)",
+   "source": "E3b_E3C_layout_ppm.json#[ppm=3].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "E3c.ppm6.dIoU",
+   "value": 1.265,
+   "unit": "%",
+   "formula": "整页模型 ΔIoU = Σδ/(L_page·w)",
+   "source": "E3b_E3C_layout_ppm.json#[ppm=6].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "E3c.ppm12.dIoU",
+   "value": 1.3232,
+   "unit": "%",
+   "formula": "整页模型 ΔIoU = Σδ/(L_page·w)",
+   "source": "E3b_E3C_layout_ppm.json#[ppm=12].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "E3c.ppm24.dIoU",
+   "value": 1.4657,
+   "unit": "%",
+   "formula": "整页模型 ΔIoU = Σδ/(L_page·w)",
+   "source": "E3b_E3C_layout_ppm.json#[ppm=24].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "E3d.L_ratio_pct",
+   "value": 5.541426393275139,
+   "unit": "%",
+   "formula": "100·(L_ideal−L_eval)/L_ideal",
+   "source": "verify_data.py 输出",
+   "note": ""
+  },
+  {
+   "id": "E2b.ioU",
+   "value": 0.0169,
+   "unit": "比例",
+   "formula": "两台渲染器同图 IoU（对齐失败）",
+   "source": "out_check/e2/e2b.json#ioU_between_evaluators",
+   "note": ""
+  },
+  {
+   "id": "E2.ink_ratio_025_013",
+   "value": 1.807,
+   "unit": "倍",
+   "formula": "墨量(0.25mm)/墨量(0.13mm)",
+   "source": "E2_three_biases.json#B2_linewidth 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm2.w0.13.ink",
+   "value": 455,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=2,lw=0.13].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm2.w0.25.ink",
+   "value": 3415,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=2,lw=0.25].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm2.w0.5.ink",
+   "value": 5095,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=2,lw=0.5].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm6.w0.13.ink",
+   "value": 17269,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=6,lw=0.13].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm6.w0.25.ink",
+   "value": 17289,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=6,lw=0.25].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm6.w0.5.ink",
+   "value": 31245,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=6,lw=0.5].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm12.w0.13.ink",
+   "value": 40430,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=12,lw=0.13].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm12.w0.25.ink",
+   "value": 68306,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=12,lw=0.25].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ppm12.w0.5.ink",
+   "value": 96250,
+   "unit": "px",
+   "formula": "该分辨率/笔宽下渲染后的墨迹像素数",
+   "source": "E2_linewidth_resolution.json#rows[ppm=12,lw=0.5].ink",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm2.w0.13",
+   "value": 0.26,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=2,lw=0.13]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm2.w0.25",
+   "value": 0.5,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=2,lw=0.25]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm2.w0.5",
+   "value": 1.0,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=2,lw=0.5]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm6.w0.13",
+   "value": 0.78,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=6,lw=0.13]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm6.w0.25",
+   "value": 1.5,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=6,lw=0.25]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm6.w0.5",
+   "value": 3.0,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=6,lw=0.5]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm12.w0.13",
+   "value": 1.56,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=12,lw=0.13]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm12.w0.25",
+   "value": 3.0,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=12,lw=0.25]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.exp_px.ppm12.w0.5",
+   "value": 6.0,
+   "unit": "px",
+   "formula": "lw(mm) × ppm",
+   "source": "E2_linewidth_resolution.json#rows[ppm=12,lw=0.5]",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ratio.ppm2.w025",
+   "value": 7.51,
+   "unit": "倍",
+   "formula": "墨量(0.25)/墨量(0.13)",
+   "source": "E2_linewidth_resolution.json 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ratio.ppm2.w050",
+   "value": 11.2,
+   "unit": "倍",
+   "formula": "墨量(0.50)/墨量(0.13)",
+   "source": "E2_linewidth_resolution.json 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ratio.ppm6.w025",
+   "value": 1.0,
+   "unit": "倍",
+   "formula": "墨量(0.25)/墨量(0.13)",
+   "source": "E2_linewidth_resolution.json 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ratio.ppm6.w050",
+   "value": 1.81,
+   "unit": "倍",
+   "formula": "墨量(0.50)/墨量(0.13)",
+   "source": "E2_linewidth_resolution.json 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ratio.ppm12.w025",
+   "value": 1.69,
+   "unit": "倍",
+   "formula": "墨量(0.25)/墨量(0.13)",
+   "source": "E2_linewidth_resolution.json 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.ratio.ppm12.w050",
+   "value": 2.38,
+   "unit": "倍",
+   "formula": "墨量(0.50)/墨量(0.13)",
+   "source": "E2_linewidth_resolution.json 派生",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.theory_ratio.w025",
+   "value": 1.92,
+   "unit": "倍",
+   "formula": "0.25/0.13",
+   "source": "恒等换算",
+   "note": ""
+  },
+  {
+   "id": "E2.lw.theory_ratio.w050",
+   "value": 3.85,
+   "unit": "倍",
+   "formula": "0.50/0.13",
+   "source": "恒等换算",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.poly36.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.poly36.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.poly36.poly",
+   "value": 40.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.poly36.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.poly_half.cov",
+   "value": 50.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.poly_half.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.poly_half.poly",
+   "value": 20.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.poly_half.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.drop.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.drop.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.drop.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.drop.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.arc2line.cov",
+   "value": 100.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.arc2line.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.strict.arc2line.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.strict.arc2line.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.poly36.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.poly36.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.poly36.poly",
+   "value": 40.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.poly36.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.poly_half.cov",
+   "value": 50.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.poly_half.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.poly_half.poly",
+   "value": 20.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.poly_half.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.drop.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.drop.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.drop.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.drop.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.arc2line.cov",
+   "value": 100.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.arc2line.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.medium.arc2line.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.medium.arc2line.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.poly36.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.poly36.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.poly36.poly",
+   "value": 40.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.poly36.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.poly_half.cov",
+   "value": 50.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.poly_half.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.poly_half.poly",
+   "value": 20.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.poly_half.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.drop.cov",
+   "value": 0.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.drop.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.drop.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.drop.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.arc2line.cov",
+   "value": 100.0,
+   "unit": "%",
+   "formula": "该阈值组下的可见圆覆盖均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.arc2line.cov",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.loose.arc2line.poly",
+   "value": 0.0,
+   "unit": "个",
+   "formula": "该阈值组下的多边形圆均值",
+   "source": "E1_threshold_sensitivity.json#results.loose.arc2line.poly",
+   "note": ""
+  },
+  {
+   "id": "E1.sens.proposition_stable",
+   "value": 1,
+   "unit": "布尔",
+   "formula": "三组阈值下 poly36 与 drop 是否可区分",
+   "source": "E1_threshold_sensitivity.json#proposition_stable",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.spline",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#custom.spline.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.ellipse",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#custom.ellipse.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.hatch",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#custom.hatch.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.block",
+   "value": 0.821,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.012）",
+   "source": "E0b4_five_instances.json#custom.block.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.line13",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#custom.line13.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.line25",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#custom.line25.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.custom.line50",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#custom.line50.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.spline",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.spline.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.ellipse",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.ellipse.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.hatch",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.hatch.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.block",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.block.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.line13",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.line13.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.line25",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.line25.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-matplotlib.line50",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-matplotlib.line50.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.spline",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.spline.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.ellipse",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.ellipse.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.hatch",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.hatch.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.block",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.block.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.line13",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.line13.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.line25",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.line25.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ezdxf-pymupdf.line50",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ezdxf-pymupdf.line50.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.spline",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.spline.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.ellipse",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.ellipse.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.hatch",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.hatch.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.block",
+   "value": 0.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.block.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.line13",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.line13.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.line25",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.line25.mean",
+   "note": ""
+  },
+  {
+   "id": "E0b4.ours.line50",
+   "value": 1.0,
+   "unit": "命中率",
+   "formula": "5 个实例的命中率均值（±0.0）",
+   "source": "E0b4_five_instances.json#ours.line50.mean",
+   "note": ""
+  },
+  {
+   "id": "REAL.ANON_A_L4.entities",
+   "value": 16751,
+   "unit": "个",
+   "formula": "DXF 实体总数",
+   "source": "E_real_drawings.json#[ANON_A_L4.dxf].entities",
+   "note": ""
+  },
+  {
+   "id": "REAL.ANON_A_L4.circles",
+   "value": 43,
+   "unit": "个",
+   "formula": "CIRCLE 数量",
+   "source": "E_real_drawings.json#[ANON_A_L4.dxf].circles",
+   "note": ""
+  },
+  {
+   "id": "REAL.ANON_A_L4.arcs",
+   "value": 124,
+   "unit": "个",
+   "formula": "ARC 数量",
+   "source": "E_real_drawings.json#[ANON_A_L4.dxf].arcs",
+   "note": ""
+  },
+  {
+   "id": "REAL.ANON_A_L4.L_ideal",
+   "value": 354231.9,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings.json#[ANON_A_L4.dxf].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P4_2_w.entities",
+   "value": 6925,
+   "unit": "个",
+   "formula": "DXF 实体总数",
+   "source": "E_real_drawings.json#[A0ANON_P4(2)_w.dxf].entities",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P4_2_w.circles",
+   "value": 35,
+   "unit": "个",
+   "formula": "CIRCLE 数量",
+   "source": "E_real_drawings.json#[A0ANON_P4(2)_w.dxf].circles",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P4_2_w.arcs",
+   "value": 107,
+   "unit": "个",
+   "formula": "ARC 数量",
+   "source": "E_real_drawings.json#[A0ANON_P4(2)_w.dxf].arcs",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P4_2_w.L_ideal",
+   "value": 53288.1,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings.json#[A0ANON_P4(2)_w.dxf].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P5_1_w.entities",
+   "value": 4294,
+   "unit": "个",
+   "formula": "DXF 实体总数",
+   "source": "E_real_drawings.json#[A0ANON_P5(1)_w.dxf].entities",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P5_1_w.circles",
+   "value": 8,
+   "unit": "个",
+   "formula": "CIRCLE 数量",
+   "source": "E_real_drawings.json#[A0ANON_P5(1)_w.dxf].circles",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P5_1_w.arcs",
+   "value": 28,
+   "unit": "个",
+   "formula": "ARC 数量",
+   "source": "E_real_drawings.json#[A0ANON_P5(1)_w.dxf].arcs",
+   "note": ""
+  },
+  {
+   "id": "REAL.A0ANON_P5_1_w.L_ideal",
+   "value": 40838.0,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings.json#[A0ANON_P5(1)_w.dxf].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.entities",
+   "value": 6925,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.entities",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.circle",
+   "value": 35,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.circle",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.arc",
+   "value": 107,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.arc",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.insert",
+   "value": 1,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.insert",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.circles_r_ge_1mm",
+   "value": 33,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.circles_r_ge_1mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.polygonal_circles",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.polygonal_circles",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.ours.L_page_mm",
+   "value": 53288.1,
+   "unit": "mm",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].ours.L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.entities",
+   "value": 6417,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.entities",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.circle",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.circle",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.arc",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.arc",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.insert",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.insert",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.circles_r_ge_1mm",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.circles_r_ge_1mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.polygonal_circles",
+   "value": 21,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.polygonal_circles",
+   "note": ""
+  },
+  {
+   "id": "E6b.0.pdf2dxf.L_page_mm",
+   "value": 54749.6,
+   "unit": "mm",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[0].pdf2dxf.L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.entities",
+   "value": 4294,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.entities",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.circle",
+   "value": 8,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.circle",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.arc",
+   "value": 28,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.arc",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.insert",
+   "value": 1,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.insert",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.circles_r_ge_1mm",
+   "value": 8,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.circles_r_ge_1mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.polygonal_circles",
+   "value": 1,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.polygonal_circles",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.ours.L_page_mm",
+   "value": 40838.0,
+   "unit": "mm",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].ours.L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.entities",
+   "value": 4087,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.entities",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.circle",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.circle",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.arc",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.arc",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.insert",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.insert",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.circles_r_ge_1mm",
+   "value": 0,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.circles_r_ge_1mm",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.polygonal_circles",
+   "value": 30,
+   "unit": "个",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.polygonal_circles",
+   "note": ""
+  },
+  {
+   "id": "E6b.1.pdf2dxf.L_page_mm",
+   "value": 43160.9,
+   "unit": "mm",
+   "formula": "同一 PDF 的 DXF 实体统计",
+   "source": "E6b_vs_pdf2dxf.json#[1].pdf2dxf.L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.entities",
+   "value": 16751,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.circles",
+   "value": 43,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.arcs",
+   "value": 124,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.splines",
+   "value": 653,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.ellipses",
+   "value": 54,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.hatches",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.inserts",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图A].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图A.L_ideal",
+   "value": 354231.9,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[工业图A].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.entities",
+   "value": 10823,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.circles",
+   "value": 64,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.arcs",
+   "value": 270,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.splines",
+   "value": 47,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.hatches",
+   "value": 307,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.inserts",
+   "value": 1,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图B].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图B.L_ideal",
+   "value": 33372.9,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[工业图B].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.entities",
+   "value": 10413,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.circles",
+   "value": 200,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.arcs",
+   "value": 302,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.splines",
+   "value": 4,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.hatches",
+   "value": 1774,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.inserts",
+   "value": 1,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图C].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图C.L_ideal",
+   "value": 69049.5,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[工业图C].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.entities",
+   "value": 25291,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.circles",
+   "value": 192,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.arcs",
+   "value": 471,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.splines",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.ellipses",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.hatches",
+   "value": 2012,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.inserts",
+   "value": 1,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图D].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图D.L_ideal",
+   "value": 85156.1,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[工业图D].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.entities",
+   "value": 5816,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.circles",
+   "value": 16,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.arcs",
+   "value": 159,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.splines",
+   "value": 155,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.hatches",
+   "value": 578,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.inserts",
+   "value": 1,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[工业图E].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.工业图E.L_ideal",
+   "value": 19281.9,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[工业图E].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.entities",
+   "value": 6925,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.circles",
+   "value": 35,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.arcs",
+   "value": 107,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.splines",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.ellipses",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.hatches",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.inserts",
+   "value": 1,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图F].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图F.L_ideal",
+   "value": 53288.1,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[练习图F].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.entities",
+   "value": 4294,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].entities",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.circles",
+   "value": 8,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].circles",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.arcs",
+   "value": 28,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].arcs",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.splines",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].splines",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.ellipses",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].ellipses",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.hatches",
+   "value": 0,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].hatches",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.inserts",
+   "value": 1,
+   "unit": "个",
+   "formula": "该图的实体统计",
+   "source": "E_real_drawings_multi.json#[练习图G].inserts",
+   "note": ""
+  },
+  {
+   "id": "MULTI.练习图G.L_ideal",
+   "value": 40838.0,
+   "unit": "mm",
+   "formula": "全部实体中心线总长",
+   "source": "E_real_drawings_multi.json#[练习图G].L_ideal_mm",
+   "note": ""
+  },
+  {
+   "id": "SEC3.chord_r19.72_N37",
+   "value": 0.071,
+   "unit": "mm",
+   "formula": "r(1−cos(π/N))，r=19.72mm、N=37",
+   "source": "恒等换算（math）",
+   "note": ""
+  },
+  {
+   "id": "X.B.n_circles",
+   "value": 11,
+   "unit": "个",
+   "formula": "3≤r≤50mm 圆数",
+   "source": "E3d_xdraw_B.json#n_circles",
+   "note": ""
+  },
+  {
+   "id": "X.B.L_page",
+   "value": 33353.3,
+   "unit": "mm",
+   "formula": "页墨中心线总长",
+   "source": "E3d_xdraw_B.json#L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.25.N20.ratio",
+   "value": 0.848,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_B.json#rows[0.25,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.25.N20.dIoU",
+   "value": 5.641,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_B.json#rows[0.25,20].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.25.N37.ratio",
+   "value": 0.699,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_B.json#rows[0.25,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.25.N37.dIoU",
+   "value": 1.755,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_B.json#rows[0.25,37].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.5.N20.ratio",
+   "value": 0.678,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_B.json#rows[0.5,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.5.N20.dIoU",
+   "value": 2.9091,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_B.json#rows[0.5,20].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.5.N37.ratio",
+   "value": 0.732,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_B.json#rows[0.5,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.B.w0.5.N37.dIoU",
+   "value": 0.9183,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_B.json#rows[0.5,37].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.C.n_circles",
+   "value": 23,
+   "unit": "个",
+   "formula": "3≤r≤50mm 圆数",
+   "source": "E3d_xdraw_C.json#n_circles",
+   "note": ""
+  },
+  {
+   "id": "X.C.L_page",
+   "value": 68998.9,
+   "unit": "mm",
+   "formula": "页墨中心线总长",
+   "source": "E3d_xdraw_C.json#L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.25.N20.ratio",
+   "value": 0.884,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_C.json#rows[0.25,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.25.N20.dIoU",
+   "value": 2.9041,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_C.json#rows[0.25,20].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.25.N37.ratio",
+   "value": 0.721,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_C.json#rows[0.25,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.25.N37.dIoU",
+   "value": 1.0016,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_C.json#rows[0.25,37].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.5.N20.ratio",
+   "value": 0.699,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_C.json#rows[0.5,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.5.N20.dIoU",
+   "value": 1.6594,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_C.json#rows[0.5,20].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.5.N37.ratio",
+   "value": 0.766,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_C.json#rows[0.5,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.C.w0.5.N37.dIoU",
+   "value": 0.532,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_C.json#rows[0.5,37].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.F.n_circles",
+   "value": 11,
+   "unit": "个",
+   "formula": "3≤r≤50mm 圆数",
+   "source": "E3d_xdraw_F.json#n_circles",
+   "note": ""
+  },
+  {
+   "id": "X.F.L_page",
+   "value": 53288.1,
+   "unit": "mm",
+   "formula": "页墨中心线总长",
+   "source": "E3d_xdraw_F.json#L_page_mm",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.25.N20.ratio",
+   "value": 0.797,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_F.json#rows[0.25,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.25.N20.dIoU",
+   "value": 1.5859,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_F.json#rows[0.25,20].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.25.N37.ratio",
+   "value": 0.736,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_F.json#rows[0.25,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.25.N37.dIoU",
+   "value": 0.5261,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_F.json#rows[0.25,37].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.5.N20.ratio",
+   "value": 0.681,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_F.json#rows[0.5,20].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.5.N20.dIoU",
+   "value": 0.8321,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_F.json#rows[0.5,20].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.5.N37.ratio",
+   "value": 0.779,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E3d_xdraw_F.json#rows[0.5,37].ratio",
+   "note": ""
+  },
+  {
+   "id": "X.F.w0.5.N37.dIoU",
+   "value": 0.2784,
+   "unit": "%",
+   "formula": "100·δ/(L·w)",
+   "source": "E3d_xdraw_F.json#rows[0.5,37].dIoU_measured_pct",
+   "note": ""
+  },
+  {
+   "id": "PPM.p3.delta",
+   "value": 799.0,
+   "unit": "mm²",
+   "formula": "该分辨率下的实测对称差",
+   "source": "E_ppm_on_A.json#rows[ppm=3].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "PPM.p3.dIoU",
+   "value": 0.9022,
+   "unit": "%",
+   "formula": "100·δ/(L_ideal·w)",
+   "source": "E_ppm_on_A.json#rows[ppm=3].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "PPM.p3.ratio",
+   "value": 0.978,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E_ppm_on_A.json#rows[ppm=3].ratio",
+   "note": ""
+  },
+  {
+   "id": "PPM.p6.delta",
+   "value": 706.8,
+   "unit": "mm²",
+   "formula": "该分辨率下的实测对称差",
+   "source": "E_ppm_on_A.json#rows[ppm=6].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "PPM.p6.dIoU",
+   "value": 0.7981,
+   "unit": "%",
+   "formula": "100·δ/(L_ideal·w)",
+   "source": "E_ppm_on_A.json#rows[ppm=6].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "PPM.p6.ratio",
+   "value": 0.866,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E_ppm_on_A.json#rows[ppm=6].ratio",
+   "note": ""
+  },
+  {
+   "id": "PPM.p12.delta",
+   "value": 669.8,
+   "unit": "mm²",
+   "formula": "该分辨率下的实测对称差",
+   "source": "E_ppm_on_A.json#rows[ppm=12].delta_measured",
+   "note": ""
+  },
+  {
+   "id": "PPM.p12.dIoU",
+   "value": 0.7563,
+   "unit": "%",
+   "formula": "100·δ/(L_ideal·w)",
+   "source": "E_ppm_on_A.json#rows[ppm=12].dIoU_pct",
+   "note": ""
+  },
+  {
+   "id": "PPM.p12.ratio",
+   "value": 0.82,
+   "unit": "比例",
+   "formula": "δ_measured/δ_analytic",
+   "source": "E_ppm_on_A.json#rows[ppm=12].ratio",
+   "note": ""
+  },
+  {
+   "id": "S4.arc2line.M",
+   "value": 0.8,
+   "unit": "比例",
+   "formula": "判对对象数/对象总数",
+   "source": "E_s4_M.json#aggregate.arc2line.M",
+   "note": ""
+  },
+  {
+   "id": "S4.arc2line.precision",
+   "value": 1.0,
+   "unit": "比例",
+   "formula": "判对数/检出数",
+   "source": "E_s4_M.json#aggregate.arc2line.precision",
+   "note": ""
+  },
+  {
+   "id": "S4.drop.M",
+   "value": 0.2,
+   "unit": "比例",
+   "formula": "判对对象数/对象总数",
+   "source": "E_s4_M.json#aggregate.drop.M",
+   "note": ""
+  },
+  {
+   "id": "S4.drop.precision",
+   "value": 1.0,
+   "unit": "比例",
+   "formula": "判对数/检出数",
+   "source": "E_s4_M.json#aggregate.drop.precision",
+   "note": ""
+  },
+  {
+   "id": "S4.poly36.M",
+   "value": 0.2,
+   "unit": "比例",
+   "formula": "判对对象数/对象总数",
+   "source": "E_s4_M.json#aggregate.poly36.M",
+   "note": ""
+  },
+  {
+   "id": "S4.poly36.precision",
+   "value": 1.0,
+   "unit": "比例",
+   "formula": "判对数/检出数",
+   "source": "E_s4_M.json#aggregate.poly36.precision",
+   "note": ""
+  },
+  {
+   "id": "S4.poly_half.M",
+   "value": 0.6,
+   "unit": "比例",
+   "formula": "判对对象数/对象总数",
+   "source": "E_s4_M.json#aggregate.poly_half.M",
+   "note": ""
+  },
+  {
+   "id": "S4.poly_half.precision",
+   "value": 1.0,
+   "unit": "比例",
+   "formula": "判对数/检出数",
+   "source": "E_s4_M.json#aggregate.poly_half.precision",
+   "note": ""
+  },
+  {
+   "id": "SEC3.sagitta_min_mm",
+   "value": 0.0162,
+   "unit": "mm",
+   "formula": "s = r(1-cos(pi/N))，N=37，r 取 3-50mm 的 32 个圆",
+   "source": "E_sagitta.json#sagitta_min_mm",
+   "note": ""
+  },
+  {
+   "id": "SEC3.sagitta_max_mm",
+   "value": 0.1621,
+   "unit": "mm",
+   "formula": "s = r(1-cos(pi/N))，N=37，r 取 3-50mm 的 32 个圆",
+   "source": "E_sagitta.json#sagitta_max_mm",
+   "note": ""
+  },
+  {
+   "id": "SEC3.sagitta_at_6ppm_min_px",
+   "value": 0.1,
+   "unit": "px",
+   "formula": "s = r(1-cos(pi/N))，N=37，r 取 3-50mm 的 32 个圆",
+   "source": "E_sagitta.json#sagitta_at_6ppm_min_px",
+   "note": ""
+  },
+  {
+   "id": "SEC3.sagitta_at_6ppm_max_px",
+   "value": 0.97,
+   "unit": "px",
+   "formula": "s = r(1-cos(pi/N))，N=37，r 取 3-50mm 的 32 个圆",
+   "source": "E_sagitta.json#sagitta_at_6ppm_max_px",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.工业图A",
+   "value": 707,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#工业图A.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.工业图B",
+   "value": 50,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#工业图B.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.工业图C",
+   "value": 9,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#工业图C.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.工业图D",
+   "value": 0,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#工业图D.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.工业图E",
+   "value": 161,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#工业图E.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.练习图F",
+   "value": 0,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#练习图F.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "TD.lost.练习图G",
+   "value": 0,
+   "unit": "个",
+   "formula": "splines + ellipses（渲染器不支持的实体）",
+   "source": "E_real_drawings_multi.json#练习图G.splines+ellipses",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.25.thr1.0",
+   "value": 12,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.25].nstar[1.0]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.25.thr0.5",
+   "value": 20,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.25].nstar[0.5]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.25.thr0.2",
+   "value": 48,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.25].nstar[0.2]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.25.thr0.1",
+   "value": 48,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.25].nstar[0.1]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.50.thr1.0",
+   "value": 12,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.50].nstar[1.0]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.50.thr0.5",
+   "value": 20,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.50].nstar[0.5]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.50.thr0.2",
+   "value": 37,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.50].nstar[0.2]",
+   "note": ""
+  },
+  {
+   "id": "E8.analytic.Nstar.w0.50.thr0.1",
+   "value": 48,
+   "unit": "边",
+   "formula": "解析 ΔIoU 达到阈值 δ_thr 的最大 N",
+   "source": "E_nstar_analytic.json#result[0.50].nstar[0.1]",
+   "note": ""
+  }
+ ]
+}

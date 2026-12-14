@@ -1,0 +1,27 @@
+[
+ {
+  "name": "表 9 十张交付件的实体/圆/弧全部一致",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "A 图 SPLINE+ELLIPSE = 707",
+  "ok": true,
+  "detail": "实测 707（SPLINE 653 + ELLIPSE 54）"
+ },
+ {
+  "name": "E 图 SPLINE+ELLIPSE = 161",
+  "ok": true,
+  "detail": "实测 161（SPLINE 155 + ELLIPSE 6）"
+ },
+ {
+  "name": "L_ideal=354231.9, L_eval=334602.4, 差 5.54%",
+  "ok": true,
+  "detail": "实测 5.54%（354231.9 vs 334602.4）"
+ },
+ {
+  "name": "满足前提的图比值 ≤1.21（K 为例外且已文档化）",
+  "ok": true,
+  "detail": "实际 0.66–2.43（含 K）"
+ }
+]

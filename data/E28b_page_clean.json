@@ -1,0 +1,22 @@
+{
+ "ppm": 6.0,
+ "w_mm": 0.5,
+ "rows": [
+  {
+   "case": "A图",
+   "n_circles": 32,
+   "L_mm": 336382.5,
+   "dIoU_page_pct": 0.2718,
+   "dIoU_folded_pct": 0.2138,
+   "ratio": 1.271
+  },
+  {
+   "case": "合成页0",
+   "n_circles": 37,
+   "L_mm": 15457.2,
+   "dIoU_page_pct": 2.5824,
+   "dIoU_folded_pct": 2.7522,
+   "ratio": 0.938
+  }
+ ]
+}

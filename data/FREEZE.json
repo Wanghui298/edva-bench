@@ -1,0 +1,135 @@
+{
+ "frozen_at": "2026-12-08 13:28:32",
+ "n_files": 32,
+ "n_facts": 491,
+ "files": {
+  "E0b2_coverage_matrix.json": {
+   "sha256": "63051babb704ff064e6081d4e7615854a1df554b3918038cd42121afce472f92",
+   "size": 824
+  },
+  "E0b3_five_implementations.json": {
+   "sha256": "79bd76b7bdc13a1279ee28fb2fac87210d1b2e20b825b7ce11a16e33a373fe5c",
+   "size": 1092
+  },
+  "E0b4_five_instances.json": {
+   "sha256": "781c46c7b23ac2a8bfd4228327eaa1334bc35948748a39cf321a69eaa4260600",
+   "size": 2146
+  },
+  "E0b_survey.json": {
+   "sha256": "791f5a6291314a52503cb5fcbd96e2248056f3afc910b8c0e290d36a1fad5f52",
+   "size": 674
+  },
+  "E1_synthetic.json": {
+   "sha256": "ebf50d55a6f60e1a12294d370618461a3da97573b03255c8d370c8d0c81ccd7c",
+   "size": 4434
+  },
+  "E1_threshold_sensitivity.json": {
+   "sha256": "3081775d5d4a0c39422d3def1b8e988bcfabeb692593de4e588693ac64808ba3",
+   "size": 1108
+  },
+  "E2_linewidth_resolution.json": {
+   "sha256": "5b782ac53d70ccb6b04cbc99d5ba5160847a4fbbbd8418a1dc5550b4019a2dbb",
+   "size": 1188
+  },
+  "E2_three_biases.json": {
+   "sha256": "3c21364ad157dcd506e776af1d7285541308ef626e0482280177ff7001466073",
+   "size": 416
+  },
+  "E3a_flip_rate.json": {
+   "sha256": "e0008dfee9114dba5c8aa23ed2be180d4698237e46e3bc10db60234f02bae7c1",
+   "size": 12079
+  },
+  "E3b2_overlap_measured.json": {
+   "sha256": "1537f518920875ce5d3e6d8e0d6302aa515de1fe14a55bae7ab0bff1079ae64c",
+   "size": 2955
+  },
+  "E3b_E3c_layout_ppm.json": {
+   "sha256": "ce26dfb89ae714535e8fd458e58be65bd497d51736f5b0da86e85922b79da020",
+   "size": 4125
+  },
+  "E3b_layout_real.json": {
+   "sha256": "c6557aa8d8cb5eb6082b2f1e3a254ac42cf52520927ca7b8b7714babd0cc035c",
+   "size": 219
+  },
+  "E3d_analytic_vs_measured.json": {
+   "sha256": "12cd281d64ecd404cefad963a56b61233dc4f3345cd1292e744e434e1050a1f6",
+   "size": 3314
+  },
+  "E3d_ppm12.json": {
+   "sha256": "28cf46c827831707c1e0550850fb5453959914e4fb560839f92599ad0a886954",
+   "size": 284
+  },
+  "E3d_ppm3.json": {
+   "sha256": "4ed9b7b939be356476e18622fdfa1cfae9ed65c59a511ab5738e688e46dba715",
+   "size": 284
+  },
+  "E3d_xdraw_B.json": {
+   "sha256": "9f033c82eb98d5d3da7b3692f325a2259361657fc0ecd2161752a9eb733de446",
+   "size": 833
+  },
+  "E3d_xdraw_C.json": {
+   "sha256": "0bb70584386452210e115a3ff79b4f280364f35c5e1e4e7c7e4462520e88f911",
+   "size": 854
+  },
+  "E3d_xdraw_F.json": {
+   "sha256": "9f57db51d57f46f23fc222610b3a8cfa5a0d45582a4064766259f11a053a6de8",
+   "size": 828
+  },
+  "E6_baseline.json": {
+   "sha256": "61c4a7b4a3b010d859b77044965d672c54a8f3aabbcd6857d6a6ff367d9816f4",
+   "size": 125
+  },
+  "E6b_vs_pdf2dxf.json": {
+   "sha256": "14f9f5a00d2b17f138984231b82f84c591880be89b1d311e89752568ebe36d70",
+   "size": 1071
+  },
+  "E8_detection_curve.json": {
+   "sha256": "5bcc5d7614cdbc4a41b36c940716d7d52c01221df9fee0ed4c4e175911795b23",
+   "size": 707
+  },
+  "E_drawing_map.json": {
+   "sha256": "f8f632d908581ce1b7529f37a246ee5dfa429b7f3dedaff62a00fe2924cc3c70",
+   "size": 1062
+  },
+  "E_nstar_analytic.json": {
+   "sha256": "8b66f3c69c5822e016b99709e1b28051c03b8e101bae8c7baf4223effecffd82",
+   "size": 725
+  },
+  "E_page_iou.json": {
+   "sha256": "ab5adccec74eb200fab90f1254350bd67c9219c5dd0961df6fbf8f6dc537d1b4",
+   "size": 174
+  },
+  "E_page_iou2.json": {
+   "sha256": "f27037bdcf0ec6509b18f61a6067407712c002d2fc1a58d56369756f2885155e",
+   "size": 152
+  },
+  "E_per_drawing.json": {
+   "sha256": "390e320072e6aaeccccab2eb42eac33d6e4706a5f5ef548866e75d4ac316c4f9",
+   "size": 2048
+  },
+  "E_ppm_on_A.json": {
+   "sha256": "b5aec72c3a8a02250b1ebb13755ef38df556b36978b0cd481b212e269e22e730",
+   "size": 444
+  },
+  "E_real_drawings.json": {
+   "sha256": "a212f8fab0cb8baf8f2f22de99fcaca87eca4290d566af50a1bbc39e8195238f",
+   "size": 803
+  },
+  "E_real_drawings_multi.json": {
+   "sha256": "7b848c730a9a7354aaa7ee348758c2fd8f83400fe4def74adc6e3ae00eb3636a",
+   "size": 2217
+  },
+  "E_s4_M.json": {
+   "sha256": "261a5ffecb6824d450c0e96094451c3ff14b7da707d20a3cdabe00edefb51458",
+   "size": 3985
+  },
+  "E_sagitta.json": {
+   "sha256": "61326be05a0b51a3c8868b39690bec4bd775d014d9f6b5f927cfdd3f0b169dd4",
+   "size": 253
+  },
+  "paper_facts.json": {
+   "sha256": "9e90c77a4e6615c74634994a8a41314dc85b4f9eda2bf86aa03710f1b9e7ecfb",
+   "size": 105375
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "ppm": 6.0,
+ "rows": {
+  "poly36": {
+   "dIoU_median": 3.193,
+   "chamfer_median_px": 0.0162,
+   "f1_median": 1.0,
+   "per_page_dIoU": [
+    2.942,
+    3.193,
+    4.23,
+    3.3,
+    2.845
+   ],
+   "per_page_chamfer": [
+    0.015,
+    0.016,
+    0.022,
+    0.017,
+    0.014
+   ]
+  },
+  "poly_half": {
+   "dIoU_median": 1.5339,
+   "chamfer_median_px": 0.0077,
+   "f1_median": 1.0,
+   "per_page_dIoU": [
+    1.534,
+    1.35,
+    1.974,
+    1.591,
+    1.49
+   ],
+   "per_page_chamfer": [
+    0.008,
+    0.007,
+    0.01,
+    0.008,
+    0.008
+   ]
+  },
+  "drop": {
+   "dIoU_median": 16.4098,
+   "chamfer_median_px": 1.6349,
+   "f1_median": 0.914,
+   "per_page_dIoU": [
+    16.119,
+    16.41,
+    19.412,
+    16.41,
+    15.44
+   ],
+   "per_page_chamfer": [
+    1.635,
+    1.61,
+    1.928,
+    1.687,
+    1.571
+   ]
+  },
+  "arc2line": {
+   "dIoU_median": 0.1824,
+   "chamfer_median_px": 0.0009,
+   "f1_median": 1.0,
+   "per_page_dIoU": [
+    0.182,
+    0.141,
+    0.137,
+    0.206,
+    0.188
+   ],
+   "per_page_chamfer": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ]
+  }
+ }
+}

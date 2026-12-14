@@ -1,0 +1,3095 @@
+{
+ "pages": [
+  {
+   "page": 6,
+   "circles": 30,
+   "arcs": 10,
+   "ellipses": 6,
+   "splines": 4,
+   "blocks": 0,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 53
+  },
+  {
+   "page": 7,
+   "circles": 36,
+   "arcs": 12,
+   "ellipses": 4,
+   "splines": 6,
+   "blocks": 0,
+   "texts": 2,
+   "linewidth_mm": 0.5,
+   "objects": 60
+  },
+  {
+   "page": 8,
+   "circles": 24,
+   "arcs": 8,
+   "ellipses": 8,
+   "splines": 2,
+   "blocks": 0,
+   "texts": 4,
+   "linewidth_mm": 0.13,
+   "objects": 46
+  },
+  {
+   "page": 9,
+   "circles": 40,
+   "arcs": 6,
+   "ellipses": 3,
+   "splines": 3,
+   "blocks": 2,
+   "texts": 2,
+   "linewidth_mm": 0.25,
+   "objects": 56
+  },
+  {
+   "page": 10,
+   "circles": 18,
+   "arcs": 6,
+   "ellipses": 3,
+   "splines": 2,
+   "blocks": 10,
+   "texts": 4,
+   "linewidth_mm": 0.25,
+   "objects": 43
+  },
+  {
+   "page": 11,
+   "circles": 22,
+   "arcs": 4,
+   "ellipses": 2,
+   "splines": 1,
+   "blocks": 12,
+   "texts": 5,
+   "linewidth_mm": 0.5,
+   "objects": 46
+  },
+  {
+   "page": 12,
+   "circles": 16,
+   "arcs": 8,
+   "ellipses": 5,
+   "splines": 4,
+   "blocks": 6,
+   "texts": 3,
+   "linewidth_mm": 0.13,
+   "objects": 42
+  },
+  {
+   "page": 13,
+   "circles": 28,
+   "arcs": 8,
+   "ellipses": 4,
+   "splines": 3,
+   "blocks": 4,
+   "texts": 3,
+   "linewidth_mm": 0.13,
+   "objects": 50
+  },
+  {
+   "page": 14,
+   "circles": 26,
+   "arcs": 10,
+   "ellipses": 6,
+   "splines": 5,
+   "blocks": 3,
+   "texts": 2,
+   "linewidth_mm": 0.5,
+   "objects": 52
+  },
+  {
+   "page": 15,
+   "circles": 32,
+   "arcs": 6,
+   "ellipses": 2,
+   "splines": 8,
+   "blocks": 1,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 52
+  },
+  {
+   "page": 16,
+   "circles": 34,
+   "arcs": 5,
+   "ellipses": 3,
+   "splines": 6,
+   "blocks": 4,
+   "texts": 5,
+   "linewidth_mm": 0.13,
+   "objects": 57
+  },
+  {
+   "page": 17,
+   "circles": 37,
+   "arcs": 7,
+   "ellipses": 3,
+   "splines": 1,
+   "blocks": 8,
+   "texts": 2,
+   "linewidth_mm": 0.13,
+   "objects": 58
+  },
+  {
+   "page": 18,
+   "circles": 34,
+   "arcs": 9,
+   "ellipses": 6,
+   "splines": 1,
+   "blocks": 0,
+   "texts": 2,
+   "linewidth_mm": 0.5,
+   "objects": 52
+  },
+  {
+   "page": 19,
+   "circles": 16,
+   "arcs": 11,
+   "ellipses": 7,
+   "splines": 3,
+   "blocks": 3,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 41
+  },
+  {
+   "page": 20,
+   "circles": 14,
+   "arcs": 12,
+   "ellipses": 1,
+   "splines": 2,
+   "blocks": 2,
+   "texts": 5,
+   "linewidth_mm": 0.5,
+   "objects": 36
+  },
+  {
+   "page": 21,
+   "circles": 29,
+   "arcs": 10,
+   "ellipses": 7,
+   "splines": 8,
+   "blocks": 9,
+   "texts": 4,
+   "linewidth_mm": 0.25,
+   "objects": 67
+  },
+  {
+   "page": 22,
+   "circles": 15,
+   "arcs": 8,
+   "ellipses": 8,
+   "splines": 5,
+   "blocks": 6,
+   "texts": 5,
+   "linewidth_mm": 0.5,
+   "objects": 47
+  },
+  {
+   "page": 23,
+   "circles": 23,
+   "arcs": 7,
+   "ellipses": 8,
+   "splines": 3,
+   "blocks": 11,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 53
+  },
+  {
+   "page": 24,
+   "circles": 40,
+   "arcs": 5,
+   "ellipses": 6,
+   "splines": 2,
+   "blocks": 4,
+   "texts": 2,
+   "linewidth_mm": 0.25,
+   "objects": 59
+  },
+  {
+   "page": 25,
+   "circles": 15,
+   "arcs": 8,
+   "ellipses": 6,
+   "splines": 5,
+   "blocks": 0,
+   "texts": 4,
+   "linewidth_mm": 0.13,
+   "objects": 38
+  },
+  {
+   "page": 26,
+   "circles": 37,
+   "arcs": 12,
+   "ellipses": 6,
+   "splines": 1,
+   "blocks": 3,
+   "texts": 5,
+   "linewidth_mm": 0.5,
+   "objects": 64
+  },
+  {
+   "page": 27,
+   "circles": 21,
+   "arcs": 7,
+   "ellipses": 3,
+   "splines": 4,
+   "blocks": 10,
+   "texts": 3,
+   "linewidth_mm": 0.13,
+   "objects": 48
+  },
+  {
+   "page": 28,
+   "circles": 23,
+   "arcs": 4,
+   "ellipses": 1,
+   "splines": 2,
+   "blocks": 5,
+   "texts": 2,
+   "linewidth_mm": 0.5,
+   "objects": 37
+  },
+  {
+   "page": 29,
+   "circles": 35,
+   "arcs": 5,
+   "ellipses": 1,
+   "splines": 3,
+   "blocks": 12,
+   "texts": 3,
+   "linewidth_mm": 0.5,
+   "objects": 59
+  },
+  {
+   "page": 30,
+   "circles": 18,
+   "arcs": 7,
+   "ellipses": 3,
+   "splines": 1,
+   "blocks": 11,
+   "texts": 5,
+   "linewidth_mm": 0.25,
+   "objects": 45
+  },
+  {
+   "page": 31,
+   "circles": 32,
+   "arcs": 10,
+   "ellipses": 5,
+   "splines": 4,
+   "blocks": 5,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 57
+  },
+  {
+   "page": 32,
+   "circles": 39,
+   "arcs": 6,
+   "ellipses": 6,
+   "splines": 3,
+   "blocks": 3,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 58
+  },
+  {
+   "page": 33,
+   "circles": 39,
+   "arcs": 12,
+   "ellipses": 3,
+   "splines": 5,
+   "blocks": 7,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 69
+  },
+  {
+   "page": 34,
+   "circles": 38,
+   "arcs": 8,
+   "ellipses": 5,
+   "splines": 4,
+   "blocks": 12,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 70
+  },
+  {
+   "page": 35,
+   "circles": 18,
+   "arcs": 5,
+   "ellipses": 7,
+   "splines": 3,
+   "blocks": 10,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 46
+  },
+  {
+   "page": 36,
+   "circles": 38,
+   "arcs": 11,
+   "ellipses": 5,
+   "splines": 5,
+   "blocks": 9,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 69
+  },
+  {
+   "page": 37,
+   "circles": 34,
+   "arcs": 9,
+   "ellipses": 1,
+   "splines": 3,
+   "blocks": 12,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 60
+  },
+  {
+   "page": 38,
+   "circles": 15,
+   "arcs": 12,
+   "ellipses": 7,
+   "splines": 8,
+   "blocks": 2,
+   "texts": 3,
+   "linewidth_mm": 0.5,
+   "objects": 47
+  },
+  {
+   "page": 39,
+   "circles": 36,
+   "arcs": 9,
+   "ellipses": 2,
+   "splines": 7,
+   "blocks": 12,
+   "texts": 1,
+   "linewidth_mm": 0.25,
+   "objects": 67
+  },
+  {
+   "page": 40,
+   "circles": 33,
+   "arcs": 11,
+   "ellipses": 5,
+   "splines": 3,
+   "blocks": 12,
+   "texts": 5,
+   "linewidth_mm": 0.5,
+   "objects": 69
+  },
+  {
+   "page": 41,
+   "circles": 29,
+   "arcs": 7,
+   "ellipses": 1,
+   "splines": 2,
+   "blocks": 11,
+   "texts": 1,
+   "linewidth_mm": 0.5,
+   "objects": 51
+  },
+  {
+   "page": 42,
+   "circles": 15,
+   "arcs": 8,
+   "ellipses": 5,
+   "splines": 8,
+   "blocks": 7,
+   "texts": 1,
+   "linewidth_mm": 0.13,
+   "objects": 44
+  },
+  {
+   "page": 43,
+   "circles": 31,
+   "arcs": 4,
+   "ellipses": 8,
+   "splines": 2,
+   "blocks": 11,
+   "texts": 5,
+   "linewidth_mm": 0.25,
+   "objects": 61
+  },
+  {
+   "page": 44,
+   "circles": 37,
+   "arcs": 10,
+   "ellipses": 2,
+   "splines": 2,
+   "blocks": 8,
+   "texts": 1,
+   "linewidth_mm": 0.13,
+   "objects": 60
+  },
+  {
+   "page": 45,
+   "circles": 40,
+   "arcs": 12,
+   "ellipses": 7,
+   "splines": 1,
+   "blocks": 5,
+   "texts": 5,
+   "linewidth_mm": 0.13,
+   "objects": 70
+  },
+  {
+   "page": 46,
+   "circles": 18,
+   "arcs": 5,
+   "ellipses": 6,
+   "splines": 7,
+   "blocks": 0,
+   "texts": 3,
+   "linewidth_mm": 0.5,
+   "objects": 39
+  },
+  {
+   "page": 47,
+   "circles": 37,
+   "arcs": 6,
+   "ellipses": 5,
+   "splines": 8,
+   "blocks": 4,
+   "texts": 4,
+   "linewidth_mm": 0.5,
+   "objects": 64
+  },
+  {
+   "page": 48,
+   "circles": 17,
+   "arcs": 12,
+   "ellipses": 6,
+   "splines": 1,
+   "blocks": 10,
+   "texts": 2,
+   "linewidth_mm": 0.5,
+   "objects": 48
+  },
+  {
+   "page": 49,
+   "circles": 17,
+   "arcs": 5,
+   "ellipses": 4,
+   "splines": 7,
+   "blocks": 0,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 36
+  },
+  {
+   "page": 50,
+   "circles": 35,
+   "arcs": 5,
+   "ellipses": 5,
+   "splines": 5,
+   "blocks": 0,
+   "texts": 3,
+   "linewidth_mm": 0.25,
+   "objects": 53
+  }
+ ],
+ "total": {
+  "pages": 45,
+  "circles": 1261,
+  "arcs": 362,
+  "ellipses": 207,
+  "splines": 173,
+  "blocks": 266,
+  "texts": 130,
+  "objects": 2399
+ },
+ "facts": [
+  {
+   "id": "E1X.p6.circles",
+   "value": 30,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p6.arcs",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p6.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p6.splines",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p6.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p6.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p6.objects",
+   "value": 53,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 6 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p7.circles",
+   "value": 36,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p7.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p7.ellipses",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p7.splines",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p7.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p7.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p7.objects",
+   "value": 60,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 7 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p8.circles",
+   "value": 24,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p8.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p8.ellipses",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p8.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p8.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p8.texts",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p8.objects",
+   "value": 46,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 8 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p9.circles",
+   "value": 40,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p9.arcs",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p9.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p9.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p9.blocks",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p9.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p9.objects",
+   "value": 56,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 9 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.circles",
+   "value": 18,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.arcs",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.blocks",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.texts",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p10.objects",
+   "value": 43,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 10 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p11.circles",
+   "value": 22,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p11.arcs",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p11.ellipses",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p11.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p11.blocks",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p11.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p11.objects",
+   "value": 46,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 11 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p12.circles",
+   "value": 16,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p12.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p12.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p12.splines",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p12.blocks",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p12.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p12.objects",
+   "value": 42,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 12 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.circles",
+   "value": 28,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.ellipses",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.blocks",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p13.objects",
+   "value": 50,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 13 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p14.circles",
+   "value": 26,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p14.arcs",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p14.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p14.splines",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p14.blocks",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p14.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p14.objects",
+   "value": 52,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 14 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p15.circles",
+   "value": 32,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p15.arcs",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p15.ellipses",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p15.splines",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p15.blocks",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p15.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p15.objects",
+   "value": 52,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 15 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p16.circles",
+   "value": 34,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p16.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p16.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p16.splines",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p16.blocks",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p16.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p16.objects",
+   "value": 57,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 16 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.circles",
+   "value": 37,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.arcs",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.blocks",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p17.objects",
+   "value": 58,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 17 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p18.circles",
+   "value": 34,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p18.arcs",
+   "value": 9,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p18.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p18.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p18.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p18.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p18.objects",
+   "value": 52,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 18 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.circles",
+   "value": 16,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.arcs",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.ellipses",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.blocks",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p19.objects",
+   "value": 41,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 19 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.circles",
+   "value": 14,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.ellipses",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.blocks",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p20.objects",
+   "value": 36,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 20 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p21.circles",
+   "value": 29,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p21.arcs",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p21.ellipses",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p21.splines",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p21.blocks",
+   "value": 9,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p21.texts",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p21.objects",
+   "value": 67,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 21 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p22.circles",
+   "value": 15,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p22.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p22.ellipses",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p22.splines",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p22.blocks",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p22.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p22.objects",
+   "value": 47,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 22 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.circles",
+   "value": 23,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.arcs",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.ellipses",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.blocks",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p23.objects",
+   "value": 53,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 23 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p24.circles",
+   "value": 40,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p24.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p24.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p24.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p24.blocks",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p24.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p24.objects",
+   "value": 59,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 24 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p25.circles",
+   "value": 15,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p25.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p25.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p25.splines",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p25.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p25.texts",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p25.objects",
+   "value": 38,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 25 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p26.circles",
+   "value": 37,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p26.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p26.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p26.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p26.blocks",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p26.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p26.objects",
+   "value": 64,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 26 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p27.circles",
+   "value": 21,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p27.arcs",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p27.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p27.splines",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p27.blocks",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p27.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p27.objects",
+   "value": 48,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 27 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p28.circles",
+   "value": 23,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p28.arcs",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p28.ellipses",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p28.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p28.blocks",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p28.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p28.objects",
+   "value": 37,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 28 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.circles",
+   "value": 35,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.ellipses",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.blocks",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p29.objects",
+   "value": 59,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 29 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p30.circles",
+   "value": 18,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p30.arcs",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p30.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p30.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p30.blocks",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p30.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p30.objects",
+   "value": 45,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 30 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p31.circles",
+   "value": 32,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p31.arcs",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p31.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p31.splines",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p31.blocks",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p31.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p31.objects",
+   "value": 57,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 31 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.circles",
+   "value": 39,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.arcs",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.blocks",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p32.objects",
+   "value": 58,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 32 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p33.circles",
+   "value": 39,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p33.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p33.ellipses",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p33.splines",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p33.blocks",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p33.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p33.objects",
+   "value": 69,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 33 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.circles",
+   "value": 38,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.splines",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.blocks",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p34.objects",
+   "value": 70,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 34 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.circles",
+   "value": 18,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.ellipses",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.blocks",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p35.objects",
+   "value": 46,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 35 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p36.circles",
+   "value": 38,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p36.arcs",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p36.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p36.splines",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p36.blocks",
+   "value": 9,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p36.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p36.objects",
+   "value": 69,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 36 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.circles",
+   "value": 34,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.arcs",
+   "value": 9,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.ellipses",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.blocks",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p37.objects",
+   "value": 60,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 37 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.circles",
+   "value": 15,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.ellipses",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.splines",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.blocks",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p38.objects",
+   "value": 47,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 38 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p39.circles",
+   "value": 36,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p39.arcs",
+   "value": 9,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p39.ellipses",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p39.splines",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p39.blocks",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p39.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p39.objects",
+   "value": 67,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 39 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p40.circles",
+   "value": 33,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p40.arcs",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p40.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p40.splines",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p40.blocks",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p40.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p40.objects",
+   "value": 69,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 40 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.circles",
+   "value": 29,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.arcs",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.ellipses",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.blocks",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p41.objects",
+   "value": 51,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 41 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p42.circles",
+   "value": 15,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p42.arcs",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p42.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p42.splines",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p42.blocks",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p42.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p42.objects",
+   "value": 44,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 42 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p43.circles",
+   "value": 31,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p43.arcs",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p43.ellipses",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p43.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p43.blocks",
+   "value": 11,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p43.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p43.objects",
+   "value": 61,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 43 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p44.circles",
+   "value": 37,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p44.arcs",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p44.ellipses",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p44.splines",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p44.blocks",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p44.texts",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p44.objects",
+   "value": 60,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 44 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.circles",
+   "value": 40,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.ellipses",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.blocks",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.texts",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p45.objects",
+   "value": 70,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 45 页扩展合成件，线宽 0.13 mm"
+  },
+  {
+   "id": "E1X.p46.circles",
+   "value": 18,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p46.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p46.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p46.splines",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p46.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p46.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p46.objects",
+   "value": 39,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 46 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.circles",
+   "value": 37,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.arcs",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.splines",
+   "value": 8,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.blocks",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.texts",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p47.objects",
+   "value": 64,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 47 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.circles",
+   "value": 17,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.arcs",
+   "value": 12,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.ellipses",
+   "value": 6,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.splines",
+   "value": 1,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.blocks",
+   "value": 10,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.texts",
+   "value": 2,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p48.objects",
+   "value": 48,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 48 页扩展合成件，线宽 0.50 mm"
+  },
+  {
+   "id": "E1X.p49.circles",
+   "value": 17,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p49.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p49.ellipses",
+   "value": 4,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p49.splines",
+   "value": 7,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p49.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p49.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p49.objects",
+   "value": 36,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 49 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.circles",
+   "value": 35,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.arcs",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.ellipses",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.splines",
+   "value": 5,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.blocks",
+   "value": 0,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.texts",
+   "value": 3,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.p50.objects",
+   "value": 53,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "第 50 页扩展合成件，线宽 0.25 mm"
+  },
+  {
+   "id": "E1X.total.pages",
+   "value": 45,
+   "unit": "页",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.circles",
+   "value": 1261,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.arcs",
+   "value": 362,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.ellipses",
+   "value": 207,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.splines",
+   "value": 173,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.blocks",
+   "value": 266,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.texts",
+   "value": 130,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  },
+  {
+   "id": "E1X.total.objects",
+   "value": 2399,
+   "unit": "个",
+   "formula": "",
+   "source": "e1_extend.py",
+   "note": "扩展集合计"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "ours": {
+   "file": "A0ANON_P4(2)_w.dxf",
+   "entities": 6925,
+   "circle": 35,
+   "arc": 107,
+   "dimension": 0,
+   "insert": 1,
+   "lwpolyline": 6782,
+   "text": 0,
+   "circles_r_ge_1mm": 33,
+   "polygonal_circles": 0,
+   "L_page_mm": 53288.1
+  },
+  "pdf2dxf": {
+   "file": "spindle.dxf",
+   "entities": 6417,
+   "circle": 0,
+   "arc": 0,
+   "dimension": 0,
+   "insert": 0,
+   "lwpolyline": 6417,
+   "text": 0,
+   "circles_r_ge_1mm": 0,
+   "polygonal_circles": 21,
+   "L_page_mm": 54749.6
+  }
+ },
+ {
+  "ours": {
+   "file": "A0ANON_P5(1)_w.dxf",
+   "entities": 4294,
+   "circle": 8,
+   "arc": 28,
+   "dimension": 0,
+   "insert": 1,
+   "lwpolyline": 4257,
+   "text": 0,
+   "circles_r_ge_1mm": 8,
+   "polygonal_circles": 1,
+   "L_page_mm": 40838.0
+  },
+  "pdf2dxf": {
+   "file": "combo.dxf",
+   "entities": 4087,
+   "circle": 0,
+   "arc": 0,
+   "dimension": 0,
+   "insert": 0,
+   "lwpolyline": 4087,
+   "text": 0,
+   "circles_r_ge_1mm": 0,
+   "polygonal_circles": 30,
+   "L_page_mm": 43160.9
+  }
+ }
+]

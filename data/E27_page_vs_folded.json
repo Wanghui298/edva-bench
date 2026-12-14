@@ -1,0 +1,116 @@
+{
+ "ppm": 6.0,
+ "w_mm": 0.25,
+ "rows": [
+  {
+   "page": 0,
+   "variant": "poly36",
+   "N": 36,
+   "L_mm": 15457.2,
+   "n_circles": 37,
+   "iou_page": 0.97133,
+   "dIoU_page_pct": 2.8666,
+   "dIoU_folded_pct": 5.8142,
+   "ratio_page_vs_folded": 0.493
+  },
+  {
+   "page": 0,
+   "variant": "poly_half",
+   "N": 36,
+   "L_mm": 15457.2,
+   "n_circles": 18,
+   "iou_page": 0.98505,
+   "dIoU_page_pct": 1.4945,
+   "dIoU_folded_pct": 2.7074,
+   "ratio_page_vs_folded": 0.552
+  },
+  {
+   "page": 1,
+   "variant": "poly36",
+   "N": 36,
+   "L_mm": 15475.1,
+   "n_circles": 38,
+   "iou_page": 0.96875,
+   "dIoU_page_pct": 3.1247,
+   "dIoU_folded_pct": 6.3545,
+   "ratio_page_vs_folded": 0.492
+  },
+  {
+   "page": 1,
+   "variant": "poly_half",
+   "N": 36,
+   "L_mm": 15475.1,
+   "n_circles": 19,
+   "iou_page": 0.9868,
+   "dIoU_page_pct": 1.3204,
+   "dIoU_folded_pct": 3.6922,
+   "ratio_page_vs_folded": 0.358
+  },
+  {
+   "page": 2,
+   "variant": "poly36",
+   "N": 36,
+   "L_mm": 16066.1,
+   "n_circles": 40,
+   "iou_page": 0.95871,
+   "dIoU_page_pct": 4.1289,
+   "dIoU_folded_pct": 8.3463,
+   "ratio_page_vs_folded": 0.495
+  },
+  {
+   "page": 2,
+   "variant": "poly_half",
+   "N": 36,
+   "L_mm": 16066.1,
+   "n_circles": 20,
+   "iou_page": 0.98074,
+   "dIoU_page_pct": 1.926,
+   "dIoU_folded_pct": 4.0938,
+   "ratio_page_vs_folded": 0.47
+  },
+  {
+   "page": 3,
+   "variant": "poly36",
+   "N": 36,
+   "L_mm": 15517.7,
+   "n_circles": 36,
+   "iou_page": 0.96786,
+   "dIoU_page_pct": 3.214,
+   "dIoU_folded_pct": 6.3721,
+   "ratio_page_vs_folded": 0.504
+  },
+  {
+   "page": 3,
+   "variant": "poly_half",
+   "N": 36,
+   "L_mm": 15517.7,
+   "n_circles": 18,
+   "iou_page": 0.98453,
+   "dIoU_page_pct": 1.5471,
+   "dIoU_folded_pct": 3.2983,
+   "ratio_page_vs_folded": 0.469
+  },
+  {
+   "page": 4,
+   "variant": "poly36",
+   "N": 36,
+   "L_mm": 15316.3,
+   "n_circles": 39,
+   "iou_page": 0.97226,
+   "dIoU_page_pct": 2.7742,
+   "dIoU_folded_pct": 5.5586,
+   "ratio_page_vs_folded": 0.499
+  },
+  {
+   "page": 4,
+   "variant": "poly_half",
+   "N": 36,
+   "L_mm": 15316.3,
+   "n_circles": 19,
+   "iou_page": 0.98547,
+   "dIoU_page_pct": 1.4529,
+   "dIoU_folded_pct": 3.9089,
+   "ratio_page_vs_folded": 0.372
+  }
+ ]
+}

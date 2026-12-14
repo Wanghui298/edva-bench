@@ -1,0 +1,1010 @@
+{
+ "internal": {
+  "A": {
+   "counted": 336382.5018153824,
+   "spline": 16595.35008830293,
+   "ellipse": 2138.71223579609,
+   "insert": 0.0,
+   "other_entities": 152,
+   "other_types": {
+    "DIMENSION": 121,
+    "TEXT": 31
+   },
+   "total_est": 355116.5641394814,
+   "coverage": 0.9472453154374947
+  },
+  "B": {
+   "counted": 32693.080786139006,
+   "spline": 711.3259912507428,
+   "ellipse": 19.681840150897173,
+   "insert": 1223.2779105867692,
+   "other_entities": 307,
+   "other_types": {
+    "HATCH": 307
+   },
+   "total_est": 34647.36652812741,
+   "coverage": 0.9435949701862081
+  },
+  "C": {
+   "counted": 69702.90887462301,
+   "spline": 545.2566287329884,
+   "ellipse": 46.89168296071807,
+   "insert": 4795.370217886862,
+   "other_entities": 1774,
+   "other_types": {
+    "HATCH": 1774
+   },
+   "total_est": 75090.42740420357,
+   "coverage": 0.928252924962324
+  },
+  "D": {
+   "counted": 87155.00009043809,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 5846.502048301501,
+   "other_entities": 2012,
+   "other_types": {
+    "HATCH": 2012
+   },
+   "total_est": 93001.50213873958,
+   "coverage": 0.9371354019682425
+  },
+  "E": {
+   "counted": 19204.20034738168,
+   "spline": 871.4501088630092,
+   "ellipse": 20.155678097324277,
+   "insert": 658.3778315257704,
+   "other_entities": 578,
+   "other_types": {
+    "HATCH": 578
+   },
+   "total_est": 20754.183965867785,
+   "coverage": 0.9253170531284102
+  },
+  "F": {
+   "counted": 54727.770732005236,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 1557.9764176504148,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 56285.74714965565,
+   "coverage": 0.9723202320916522
+  },
+  "G": {
+   "counted": 42122.47633964273,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 2162.4597738388607,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 44284.93611348159,
+   "coverage": 0.9511694051381832
+  }
+ },
+ "external": {
+  "librecad__support__library__algoritm__alg30": {
+   "counted": 72.83185307179586,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 72.83185307179586,
+   "coverage": 1.0
+  },
+  "librecad__support__library__algoritm__alg34": {
+   "counted": 31.41592653589793,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 31.41592653589793,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__audio__mik1": {
+   "counted": 43.13274122871836,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 43.13274122871836,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__audio__mik2": {
+   "counted": 50.06074122871834,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 50.06074122871834,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__diode__vd11": {
+   "counted": 79.65054725239591,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 3,
+   "other_types": {
+    "POINT": 3
+   },
+   "total_est": 79.65054725239591,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__diode__vd2": {
+   "counted": 79.61476057460511,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 79.61476057460511,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__fuse__fv10": {
+   "counted": 60.621212362858344,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 4,
+   "other_types": {
+    "HATCH": 1,
+    "POINT": 3
+   },
+   "total_est": 60.621212362858344,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__fuse__fv11": {
+   "counted": 55.12121236285834,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 3,
+   "other_types": {
+    "HATCH": 1,
+    "POINT": 2
+   },
+   "total_est": 55.12121236285834,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__fuse__fv12": {
+   "counted": 60.889436574502255,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 4,
+   "other_types": {
+    "HATCH": 1,
+    "POINT": 3
+   },
+   "total_est": 60.889436574502255,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__fuse__fv13": {
+   "counted": 77.65414151058148,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 4,
+   "other_types": {
+    "HATCH": 1,
+    "POINT": 3
+   },
+   "total_est": 77.65414151058148,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__fuse__fv14": {
+   "counted": 47.91237495918579,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 47.91237495918579,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__fuse__fv9": {
+   "counted": 50.40882338247365,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 2,
+   "other_types": {
+    "POINT": 2
+   },
+   "total_est": 50.40882338247365,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__hl_1": {
+   "counted": 41.61802260295691,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 41.61802260295691,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__hl_2": {
+   "counted": 63.13280344177676,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 63.13280344177676,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__hl_27": {
+   "counted": 44.04128252613301,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 1,
+   "other_types": {
+    "HATCH": 1
+   },
+   "total_est": 44.04128252613301,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__hl_3": {
+   "counted": 52.024876852449296,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 52.024876852449296,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__hl_4": {
+   "counted": 56.274876852449296,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 56.274876852449296,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__l1": {
+   "counted": 46.42897527558266,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 2,
+   "other_types": {
+    "POINT": 2
+   },
+   "total_est": 46.42897527558266,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__ln1": {
+   "counted": 48.141638754781766,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 2,
+   "other_types": {
+    "POINT": 2
+   },
+   "total_est": 48.141638754781766,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__nl": {
+   "counted": 58.553093477052,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 3,
+   "other_types": {
+    "HATCH": 1,
+    "POINT": 2
+   },
+   "total_est": 58.553093477052,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__lamp__sg": {
+   "counted": 51.92500882750653,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 3,
+   "other_types": {
+    "HATCH": 1,
+    "POINT": 2
+   },
+   "total_est": 51.92500882750653,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__motor__gen1": {
+   "counted": 34.41592653589793,
+   "spline": 0.0,
+   "ellipse": 20.065828018330777,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 54.48175455422871,
+   "coverage": 0.6316963691329334
+  },
+  "librecad__support__library__elektro__motor__gen2": {
+   "counted": 292.7664511764408,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 292.7664511764408,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__motor__gen3": {
+   "counted": 191.34246573833548,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 191.34246573833548,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__motor__m1": {
+   "counted": 97.70398677328659,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 3,
+   "other_types": {
+    "POINT": 3
+   },
+   "total_est": 97.70398677328659,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__motor__m2": {
+   "counted": 53.07433388230809,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 2,
+   "other_types": {
+    "POINT": 2
+   },
+   "total_est": 53.07433388230809,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__motor__m3": {
+   "counted": 59.690260418206066,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 59.690260418206066,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__power__pe1": {
+   "counted": 113.55937275199233,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 113.55937275199233,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__power__pe21": {
+   "counted": 189.45859664503172,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 189.45859664503172,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__power__pe23": {
+   "counted": 237.23730514757293,
+   "spline": 0.0,
+   "ellipse": 57.81758517545501,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 295.05489032302796,
+   "coverage": 0.8040446470412472
+  },
+  "librecad__support__library__elektro__power__pe7": {
+   "counted": 184.2478790717959,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 184.2478790717959,
+   "coverage": 1.0
+  },
+  "librecad__support__library__elektro__power__pe8": {
+   "counted": 118.65057569134585,
+   "spline": 0.0,
+   "ellipse": 10.858888172937373,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 129.50946386428322,
+   "coverage": 0.9161537091658667
+  },
+  "librecad__support__library__kinetics__kin100": {
+   "counted": 111.79447880840593,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 111.79447880840593,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin103": {
+   "counted": 103.6228573692279,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 103.6228573692279,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin104": {
+   "counted": 105.63006936600353,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 105.63006936600353,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin105": {
+   "counted": 109.90604267640748,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 109.90604267640748,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin106": {
+   "counted": 114.71347373536511,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 114.71347373536511,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin11": {
+   "counted": 121.21934518151255,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 121.21934518151255,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin122": {
+   "counted": 106.26128098640679,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 106.26128098640679,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin124": {
+   "counted": 204.1542986123317,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 204.1542986123317,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin130": {
+   "counted": 121.55749959345397,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 121.55749959345397,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin131": {
+   "counted": 119.61825244194553,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 119.61825244194553,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin132": {
+   "counted": 115.17728691230064,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 115.17728691230064,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin133": {
+   "counted": 103.6228573692279,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 103.6228573692279,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin45": {
+   "counted": 176.59820488434548,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 176.59820488434548,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin47": {
+   "counted": 137.96568165685866,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 137.96568165685866,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin48": {
+   "counted": 93.26548245743669,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 93.26548245743669,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin49": {
+   "counted": 119.7115312125489,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 119.7115312125489,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin51": {
+   "counted": 150.35386162633165,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 150.35386162633165,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin53": {
+   "counted": 111.6998861616816,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 111.6998861616816,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin71": {
+   "counted": 81.75437343898008,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 81.75437343898008,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin73": {
+   "counted": 102.91440521961285,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 102.91440521961285,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin74": {
+   "counted": 128.26602542757786,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 128.26602542757786,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin76": {
+   "counted": 106.38074405333926,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 106.38074405333926,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin81": {
+   "counted": 109.69026041820607,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 109.69026041820607,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin82": {
+   "counted": 109.83185307179586,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 109.83185307179586,
+   "coverage": 1.0
+  },
+  "librecad__support__library__kinetics__kin96": {
+   "counted": 111.85994108823462,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 111.85994108823462,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed1": {
+   "counted": 73.01184447799791,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 73.01184447799791,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed102": {
+   "counted": 112.06945737883109,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 112.06945737883109,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed103": {
+   "counted": 131.9068078074933,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 131.9068078074933,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed104": {
+   "counted": 263.81361561343095,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 263.81361561343095,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed114": {
+   "counted": 152.64698279207454,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 152.64698279207454,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed116": {
+   "counted": 56.548667764616276,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 56.548667764616276,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed117": {
+   "counted": 233.12979832038542,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 233.12979832038542,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed118": {
+   "counted": 314.8318530807959,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 314.8318530807959,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed119": {
+   "counted": 554.8318530617959,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 554.8318530617959,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed120": {
+   "counted": 394.8318530657958,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 394.8318530657958,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed121": {
+   "counted": 394.8318530717959,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 394.8318530717959,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed122": {
+   "counted": 1194.8318530717959,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 1194.8318530717959,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed123": {
+   "counted": 287.0136733766611,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 287.0136733766611,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed124": {
+   "counted": 737.6966631144091,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 737.6966631144091,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed125": {
+   "counted": 137.48019342615504,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 137.48019342615504,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed129": {
+   "counted": 406.70388637262016,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 406.70388637262016,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed13": {
+   "counted": 115.69147817072938,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 115.69147817072938,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed139": {
+   "counted": 297.41592653203577,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 297.41592653203577,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed42": {
+   "counted": 219.52079606604323,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 219.52079606604323,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed46": {
+   "counted": 120.55853916902639,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 120.55853916902639,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed48": {
+   "counted": 136.23753305153883,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 136.23753305153883,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed59": {
+   "counted": 71.6253508796083,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 71.6253508796083,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed60": {
+   "counted": 76.62535088006621,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 76.62535088006621,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed62": {
+   "counted": 114.35125809029194,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 114.35125809029194,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed63": {
+   "counted": 58.03161379455297,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 58.03161379455297,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed69": {
+   "counted": 65.26548245743669,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 65.26548245743669,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed70": {
+   "counted": 87.2748159127654,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 87.2748159127654,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed83": {
+   "counted": 55.57994169542226,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 55.57994169542226,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed84": {
+   "counted": 95.12667912579651,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 95.12667912579651,
+   "coverage": 1.0
+  },
+  "librecad__support__library__power_station__ed9": {
+   "counted": 93.84955592153875,
+   "spline": 0.0,
+   "ellipse": 0.0,
+   "insert": 0.0,
+   "other_entities": 0,
+   "other_types": {},
+   "total_est": 93.84955592153875,
+   "coverage": 1.0
+  }
+ },
+ "buckets": [
+  {
+   "lo": 0.0,
+   "hi": 0.9,
+   "n": 2,
+   "median_ratio": 0.7344999999999999
+  },
+  {
+   "lo": 0.9,
+   "hi": 0.99,
+   "n": 1,
+   "median_ratio": 0.703
+  },
+  {
+   "lo": 0.99,
+   "hi": 1.01,
+   "n": 84,
+   "median_ratio": 0.7344999999999999
+  }
+ ],
+ "corr": 0.08824439723247561
+}

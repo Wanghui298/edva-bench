@@ -1,0 +1,147 @@
+{
+ "configs": {
+  "strict": {
+   "center": 0.2,
+   "rrel": 0.01,
+   "minv": 12,
+   "stdv": 0.01
+  },
+  "tight": {
+   "center": 0.35,
+   "rrel": 0.015,
+   "minv": 10,
+   "stdv": 0.015
+  },
+  "medium": {
+   "center": 0.5,
+   "rrel": 0.02,
+   "minv": 8,
+   "stdv": 0.02
+  },
+  "loose": {
+   "center": 0.75,
+   "rrel": 0.03,
+   "minv": 7,
+   "stdv": 0.03
+  },
+  "very_loose": {
+   "center": 1.0,
+   "rrel": 0.04,
+   "minv": 6,
+   "stdv": 0.05
+  }
+ },
+ "results": {
+  "strict": {
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40.0,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20.0,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0.0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0.0,
+    "arc": 0.0
+   }
+  },
+  "tight": {
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40.0,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20.0,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0.0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0.0,
+    "arc": 0.0
+   }
+  },
+  "medium": {
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40.0,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20.0,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0.0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0.0,
+    "arc": 0.0
+   }
+  },
+  "loose": {
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40.0,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20.0,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0.0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0.0,
+    "arc": 0.0
+   }
+  },
+  "very_loose": {
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40.0,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20.0,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0.0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0.0,
+    "arc": 0.0
+   }
+  }
+ },
+ "stable": true
+}

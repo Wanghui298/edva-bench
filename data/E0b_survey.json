@@ -1,0 +1,35 @@
+{
+ "ezdxf-matplotlib": {
+  "spline_hit": 1.0,
+  "block_hit": 1.0,
+  "text_hit": 0.247,
+  "ref_hit": 1.0,
+  "thick_px": 2.0,
+  "thin_px": 1.0,
+  "px_per_mm": 13.3,
+  "thick_theory_px": 6.65,
+  "thin_theory_px": 1.73
+ },
+ "ezdxf-pymupdf": {
+  "spline_hit": 0.357,
+  "block_hit": 0.044,
+  "text_hit": 0.333,
+  "ref_hit": 1.0,
+  "thick_px": 0.0,
+  "thin_px": 0.0,
+  "px_per_mm": 4.24,
+  "thick_theory_px": 2.12,
+  "thin_theory_px": 0.55
+ },
+ "ours": {
+  "spline_hit": 0.0,
+  "block_hit": 0.0,
+  "text_hit": 0.0,
+  "ref_hit": 1.0,
+  "thick_px": 3.0,
+  "thin_px": 3.0,
+  "px_per_mm": 12.01,
+  "thick_theory_px": 6.0,
+  "thin_theory_px": 1.56
+ }
+}

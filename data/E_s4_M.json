@@ -1,0 +1,214 @@
+{
+ "per_variant": {
+  "0": {
+   "arc2line": {
+    "gt_circles": 40,
+    "out_circles": 40,
+    "matched_circles": 40,
+    "gt_arcs": 10,
+    "out_arcs": 0,
+    "matched_arcs": 0
+   },
+   "drop": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly36": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly_half": {
+    "gt_circles": 40,
+    "out_circles": 20,
+    "matched_circles": 20,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   }
+  },
+  "1": {
+   "arc2line": {
+    "gt_circles": 40,
+    "out_circles": 40,
+    "matched_circles": 40,
+    "gt_arcs": 10,
+    "out_arcs": 0,
+    "matched_arcs": 0
+   },
+   "drop": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly36": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly_half": {
+    "gt_circles": 40,
+    "out_circles": 20,
+    "matched_circles": 20,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   }
+  },
+  "2": {
+   "arc2line": {
+    "gt_circles": 40,
+    "out_circles": 40,
+    "matched_circles": 40,
+    "gt_arcs": 10,
+    "out_arcs": 0,
+    "matched_arcs": 0
+   },
+   "drop": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly36": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly_half": {
+    "gt_circles": 40,
+    "out_circles": 20,
+    "matched_circles": 20,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   }
+  },
+  "3": {
+   "arc2line": {
+    "gt_circles": 40,
+    "out_circles": 40,
+    "matched_circles": 40,
+    "gt_arcs": 10,
+    "out_arcs": 0,
+    "matched_arcs": 0
+   },
+   "drop": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly36": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly_half": {
+    "gt_circles": 40,
+    "out_circles": 20,
+    "matched_circles": 20,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   }
+  },
+  "4": {
+   "arc2line": {
+    "gt_circles": 40,
+    "out_circles": 40,
+    "matched_circles": 40,
+    "gt_arcs": 10,
+    "out_arcs": 0,
+    "matched_arcs": 0
+   },
+   "drop": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly36": {
+    "gt_circles": 40,
+    "out_circles": 0,
+    "matched_circles": 0,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   },
+   "poly_half": {
+    "gt_circles": 40,
+    "out_circles": 20,
+    "matched_circles": 20,
+    "gt_arcs": 10,
+    "out_arcs": 10,
+    "matched_arcs": 10
+   }
+  }
+ },
+ "aggregate": {
+  "arc2line": {
+   "gt": 250,
+   "out": 200,
+   "matched": 200,
+   "M": 0.8,
+   "precision": 1.0,
+   "extra": 0
+  },
+  "drop": {
+   "gt": 250,
+   "out": 50,
+   "matched": 50,
+   "M": 0.2,
+   "precision": 1.0,
+   "extra": 0
+  },
+  "poly36": {
+   "gt": 250,
+   "out": 50,
+   "matched": 50,
+   "M": 0.2,
+   "precision": 1.0,
+   "extra": 0
+  },
+  "poly_half": {
+   "gt": 250,
+   "out": 150,
+   "matched": 150,
+   "M": 0.6,
+   "precision": 1.0,
+   "extra": 0
+  }
+ },
+ "criteria": {
+  "center_tol_mm": 0.05,
+  "radius_tol_mm": 0.05,
+  "radius_rel": 0.02,
+  "arc_angular_coverage": 0.8
+ }
+}

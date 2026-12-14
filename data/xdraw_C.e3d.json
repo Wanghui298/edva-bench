@@ -1,0 +1,44 @@
+{
+ "dxf": "ANON_B(1-2)-ANON_P2（右）_w.dxf",
+ "n_circles": 23,
+ "ppm": 6.0,
+ "L_page_mm": 68998.9,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 500.9,
+   "delta_analytic": 566.9,
+   "ratio": 0.884,
+   "dIoU_measured_pct": 2.9041,
+   "dIoU_analytic_pct": 3.2862
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 172.8,
+   "delta_analytic": 239.5,
+   "ratio": 0.721,
+   "dIoU_measured_pct": 1.0016,
+   "dIoU_analytic_pct": 1.3884
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 572.5,
+   "delta_analytic": 818.5,
+   "ratio": 0.699,
+   "dIoU_measured_pct": 1.6594,
+   "dIoU_analytic_pct": 2.3724
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 183.5,
+   "delta_analytic": 239.5,
+   "ratio": 0.766,
+   "dIoU_measured_pct": 0.532,
+   "dIoU_analytic_pct": 0.6942
+  }
+ ]
+}

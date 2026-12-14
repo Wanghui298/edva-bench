@@ -1,0 +1,502 @@
+[
+ {
+  "file": "page0_arc2line.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page0_drop.dxf",
+  "ezdxf": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page0_gt.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page0_poly36.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page0_poly_half.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page1_arc2line.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page1_drop.dxf",
+  "ezdxf": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page1_gt.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page1_poly36.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page1_poly_half.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page2_arc2line.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page2_drop.dxf",
+  "ezdxf": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page2_gt.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page2_poly36.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page2_poly_half.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page3_arc2line.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page3_drop.dxf",
+  "ezdxf": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page3_gt.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page3_poly36.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page3_poly_half.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page4_arc2line.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 0,
+   "LINE": 37,
+   "LWPOLYLINE": 10
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page4_drop.dxf",
+  "ezdxf": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 52,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page4_gt.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 40,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 0
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page4_poly36.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 0,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 40
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ },
+ {
+  "file": "page4_poly_half.dxf",
+  "ezdxf": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "own": {
+   "entities": 92,
+   "CIRCLE": 20,
+   "ARC": 10,
+   "LINE": 37,
+   "LWPOLYLINE": 20
+  },
+  "entities_match": true,
+  "circles_match": true,
+  "arcs_match": true
+ }
+]

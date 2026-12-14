@@ -1,0 +1,44 @@
+{
+ "dxf": "DIN-A3-Querformat-Nordpfeile-Muster.dxf",
+ "n_circles": 20,
+ "ppm": 6.0,
+ "L_page_mm": 11420.1,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 142.2,
+   "delta_analytic": 174.1,
+   "ratio": 0.817,
+   "dIoU_measured_pct": 4.9815,
+   "dIoU_analytic_pct": 6.0964
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 33.3,
+   "delta_analytic": 50.9,
+   "ratio": 0.655,
+   "dIoU_measured_pct": 1.1675,
+   "dIoU_analytic_pct": 1.7839
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 106.7,
+   "delta_analytic": 174.1,
+   "ratio": 0.613,
+   "dIoU_measured_pct": 1.8681,
+   "dIoU_analytic_pct": 3.0482
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 35.6,
+   "delta_analytic": 50.9,
+   "ratio": 0.698,
+   "dIoU_measured_pct": 0.6227,
+   "dIoU_analytic_pct": 0.8919
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "checks": [
+  {
+   "drawing": "D",
+   "N": 8,
+   "w": 0.25,
+   "ratio": 0.817,
+   "delta_ana": 487.4,
+   "delta_mea": 398.1
+  },
+  {
+   "drawing": "D",
+   "N": 12,
+   "w": 0.25,
+   "ratio": 0.762,
+   "delta_ana": 284.9,
+   "delta_mea": 217.0
+  },
+  {
+   "drawing": "D",
+   "N": 20,
+   "w": 0.25,
+   "ratio": 0.693,
+   "delta_ana": 140.7,
+   "delta_mea": 97.6
+  },
+  {
+   "drawing": "D",
+   "N": 37,
+   "w": 0.25,
+   "ratio": 0.889,
+   "delta_ana": 41.2,
+   "delta_mea": 36.6
+  },
+  {
+   "drawing": "D",
+   "N": 48,
+   "w": 0.25,
+   "ratio": 1.347,
+   "delta_ana": 24.5,
+   "delta_mea": 33.0
+  },
+  {
+   "drawing": "D",
+   "N": 8,
+   "w": 0.5,
+   "ratio": 0.754,
+   "delta_ana": 620.6,
+   "delta_mea": 467.9
+  },
+  {
+   "drawing": "D",
+   "N": 12,
+   "w": 0.5,
+   "ratio": 0.762,
+   "delta_ana": 346.9,
+   "delta_mea": 264.5
+  },
+  {
+   "drawing": "D",
+   "N": 20,
+   "w": 0.5,
+   "ratio": 0.702,
+   "delta_ana": 140.7,
+   "delta_mea": 98.8
+  },
+  {
+   "drawing": "D",
+   "N": 37,
+   "w": 0.5,
+   "ratio": 1.186,
+   "delta_ana": 41.2,
+   "delta_mea": 48.8
+  },
+  {
+   "drawing": "D",
+   "N": 48,
+   "w": 0.5,
+   "ratio": 1.738,
+   "delta_ana": 24.5,
+   "delta_mea": 42.5
+  },
+  {
+   "drawing": "E",
+   "N": 8,
+   "w": 0.25,
+   "ratio": 1.096,
+   "delta_ana": 298.1,
+   "delta_mea": 326.8
+  },
+  {
+   "drawing": "E",
+   "N": 12,
+   "w": 0.25,
+   "ratio": 0.937,
+   "delta_ana": 252.7,
+   "delta_mea": 236.8
+  },
+  {
+   "drawing": "E",
+   "N": 20,
+   "w": 0.25,
+   "ratio": 0.785,
+   "delta_ana": 183.8,
+   "delta_mea": 144.3
+  },
+  {
+   "drawing": "E",
+   "N": 37,
+   "w": 0.25,
+   "ratio": 0.737,
+   "delta_ana": 59.2,
+   "delta_mea": 43.6
+  },
+  {
+   "drawing": "E",
+   "N": 48,
+   "w": 0.25,
+   "ratio": 0.909,
+   "delta_ana": 35.2,
+   "delta_mea": 32.0
+  },
+  {
+   "drawing": "E",
+   "N": 8,
+   "w": 0.5,
+   "ratio": 0.904,
+   "delta_ana": 525.0,
+   "delta_mea": 474.7
+  },
+  {
+   "drawing": "E",
+   "N": 12,
+   "w": 0.5,
+   "ratio": 0.846,
+   "delta_ana": 398.3,
+   "delta_mea": 337.1
+  },
+  {
+   "drawing": "E",
+   "N": 20,
+   "w": 0.5,
+   "ratio": 0.725,
+   "delta_ana": 202.5,
+   "delta_mea": 146.8
+  },
+  {
+   "drawing": "E",
+   "N": 37,
+   "w": 0.5,
+   "ratio": 0.805,
+   "delta_ana": 59.2,
+   "delta_mea": 47.7
+  },
+  {
+   "drawing": "E",
+   "N": 48,
+   "w": 0.5,
+   "ratio": 0.974,
+   "delta_ana": 35.2,
+   "delta_mea": 34.3
+  }
+ ]
+}

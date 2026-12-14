@@ -1,0 +1,62 @@
+[
+ {
+  "file": "3dface.dxf",
+  "ezdxf": 71,
+  "own": 71,
+  "match": true
+ },
+ {
+  "file": "VP4.dxf",
+  "ezdxf": 6,
+  "own": 6,
+  "match": true
+ },
+ {
+  "file": "acad_table_simple.dxf",
+  "ezdxf": 1,
+  "own": 1,
+  "match": true
+ },
+ {
+  "file": "acad_table_with_blk_ref.dxf",
+  "ezdxf": 1,
+  "own": 1,
+  "match": true
+ },
+ {
+  "file": "caret_encoding.dxf",
+  "ezdxf": 61,
+  "own": 61,
+  "match": true
+ },
+ {
+  "file": "circle_radius_le_0.dxf",
+  "ezdxf": 2,
+  "own": 2,
+  "match": true
+ },
+ {
+  "file": "clockwise_arcs_hatch.dxf",
+  "ezdxf": 1,
+  "own": 1,
+  "match": true
+ },
+ {
+  "file": "colors.dxf",
+  "ezdxf": 28,
+  "own": 28,
+  "match": true
+ },
+ {
+  "file": "columns_R2007.dxf",
+  "ezdxf": 52,
+  "own": 69,
+  "match": false
+ },
+ {
+  "file": "columns_R2018.dxf",
+  "ezdxf": 52,
+  "own": 52,
+  "match": true
+ }
+]

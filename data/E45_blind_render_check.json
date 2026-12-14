@@ -1,0 +1,27 @@
+[
+ {
+  "page": "b000_gt.dxf",
+  "circles": 43,
+  "dIoU_measured_pct": 0.1739
+ },
+ {
+  "page": "b001_gt.dxf",
+  "circles": 54,
+  "dIoU_measured_pct": 0.2219
+ },
+ {
+  "page": "b002_gt.dxf",
+  "circles": 37,
+  "dIoU_measured_pct": 0.1602
+ },
+ {
+  "page": "b003_gt.dxf",
+  "circles": 43,
+  "dIoU_measured_pct": 0.1951
+ },
+ {
+  "page": "b004_gt.dxf",
+  "circles": 39,
+  "dIoU_measured_pct": 0.2123
+ }
+]

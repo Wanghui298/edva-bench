@@ -1,0 +1,51 @@
+{
+ "A": {
+  "L_geom": 336382.5,
+  "L_text": 1681.5,
+  "n_text_items": 152,
+  "text_share_pct": 0.497,
+  "dIoU_overestimate_pct": 0.5
+ },
+ "B": {
+  "L_geom": 32693.1,
+  "L_text": 0.0,
+  "n_text_items": 0,
+  "text_share_pct": 0.0,
+  "dIoU_overestimate_pct": 0.0
+ },
+ "C": {
+  "L_geom": 69702.9,
+  "L_text": 0.0,
+  "n_text_items": 0,
+  "text_share_pct": 0.0,
+  "dIoU_overestimate_pct": 0.0
+ },
+ "D": {
+  "L_geom": 87155.0,
+  "L_text": 0.0,
+  "n_text_items": 0,
+  "text_share_pct": 0.0,
+  "dIoU_overestimate_pct": 0.0
+ },
+ "E": {
+  "L_geom": 19204.2,
+  "L_text": 0.0,
+  "n_text_items": 0,
+  "text_share_pct": 0.0,
+  "dIoU_overestimate_pct": 0.0
+ },
+ "F": {
+  "L_geom": 54727.8,
+  "L_text": 0.0,
+  "n_text_items": 0,
+  "text_share_pct": 0.0,
+  "dIoU_overestimate_pct": 0.0
+ },
+ "G": {
+  "L_geom": 42122.5,
+  "L_text": 0.0,
+  "n_text_items": 0,
+  "text_share_pct": 0.0,
+  "dIoU_overestimate_pct": 0.0
+ }
+}

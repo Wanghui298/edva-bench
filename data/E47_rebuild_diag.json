@@ -1,0 +1,14 @@
+{
+ "e1_pages_scale": {
+  "n": 1500,
+  "size_diff": 753,
+  "geom_diff": 0,
+  "geom_diff_files": []
+ },
+ "e1_pages_blind_scale": {
+  "n": 80,
+  "size_diff": 58,
+  "geom_diff": 0,
+  "geom_diff_files": []
+ }
+}

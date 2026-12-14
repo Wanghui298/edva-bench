@@ -1,0 +1,23 @@
+[
+ {
+  "w": 0.13,
+  "xor_px": 5442,
+  "delta_meas_mm2": 151.2,
+  "delta_analytic_mm2": 225.6,
+  "kappa": 0.67
+ },
+ {
+  "w": 0.25,
+  "xor_px": 5480,
+  "delta_meas_mm2": 152.2,
+  "delta_analytic_mm2": 225.6,
+  "kappa": 0.675
+ },
+ {
+  "w": 0.5,
+  "xor_px": 5341,
+  "delta_meas_mm2": 148.4,
+  "delta_analytic_mm2": 225.6,
+  "kappa": 0.658
+ }
+]

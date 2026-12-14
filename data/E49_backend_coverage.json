@@ -1,0 +1,48 @@
+{
+ "coverage": {
+  "LINE": {
+   "p7": 184,
+   "matplotlib": 1464,
+   "mupdf": 180
+  },
+  "CIRCLE": {
+   "p7": 460,
+   "matplotlib": 1679,
+   "mupdf": 899
+  },
+  "ARC": {
+   "p7": 309,
+   "matplotlib": 1254,
+   "mupdf": 463
+  },
+  "SPLINE": {
+   "p7": 0,
+   "matplotlib": 2630,
+   "mupdf": 490
+  },
+  "ELLIPSE": {
+   "p7": 0,
+   "matplotlib": 3492,
+   "mupdf": 721
+  },
+  "HATCH": {
+   "p7": 720,
+   "matplotlib": 1756,
+   "mupdf": 885
+  },
+  "INSERT": {
+   "p7": 0,
+   "matplotlib": 704,
+   "mupdf": 885
+  }
+ },
+ "lost": {
+  "p7": [
+   "SPLINE",
+   "ELLIPSE",
+   "INSERT"
+  ],
+  "matplotlib": [],
+  "mupdf": []
+ }
+}

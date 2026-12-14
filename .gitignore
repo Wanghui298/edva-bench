@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+out/
+out_check/
+.venv/
+.pytest_cache/
+# 私有数据绝不入库
+*.docx

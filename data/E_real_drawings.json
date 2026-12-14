@@ -1,0 +1,44 @@
+[
+ {
+  "file": "ANON_A_L4.dxf",
+  "entities": 16751,
+  "circles": 43,
+  "arcs": 124,
+  "splines": 653,
+  "ellipses": 54,
+  "hatches": 0,
+  "inserts": 0,
+  "L_ideal_mm": 354231.9,
+  "L_eval_mm": 334602.4,
+  "L_diff_pct": 5.54,
+  "circles_r_ge_1mm": 43
+ },
+ {
+  "file": "A0ANON_P4(2)_w.dxf",
+  "entities": 6925,
+  "circles": 35,
+  "arcs": 107,
+  "splines": 0,
+  "ellipses": 0,
+  "hatches": 0,
+  "inserts": 1,
+  "L_ideal_mm": 53288.1,
+  "L_eval_mm": 53288.1,
+  "L_diff_pct": 0.0,
+  "circles_r_ge_1mm": 33
+ },
+ {
+  "file": "A0ANON_P5(1)_w.dxf",
+  "entities": 4294,
+  "circles": 8,
+  "arcs": 28,
+  "splines": 0,
+  "ellipses": 0,
+  "hatches": 0,
+  "inserts": 1,
+  "L_ideal_mm": 40838.0,
+  "L_eval_mm": 40838.0,
+  "L_diff_pct": 0.0,
+  "circles_r_ge_1mm": 8
+ }
+]

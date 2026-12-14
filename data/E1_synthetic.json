@@ -1,0 +1,222 @@
+{
+ "pages": [
+  {
+   "page": 0,
+   "ground_truth": {
+    "circles": 40,
+    "arcs": 10,
+    "visible": 40,
+    "polygonal": 0,
+    "arc_kept": 10
+   },
+   "variants": {
+    "poly36": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 40,
+     "arc_kept": 10
+    },
+    "poly_half": {
+     "converted": 20,
+     "visible_circles": 20,
+     "visible_cov_pct": 50.0,
+     "polygonal_circles": 20,
+     "arc_kept": 10
+    },
+    "drop": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 0,
+     "arc_kept": 10
+    },
+    "arc2line": {
+     "converted": 10,
+     "visible_circles": 40,
+     "visible_cov_pct": 100.0,
+     "polygonal_circles": 0,
+     "arc_kept": 0
+    }
+   }
+  },
+  {
+   "page": 1,
+   "ground_truth": {
+    "circles": 40,
+    "arcs": 10,
+    "visible": 40,
+    "polygonal": 0,
+    "arc_kept": 10
+   },
+   "variants": {
+    "poly36": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 40,
+     "arc_kept": 10
+    },
+    "poly_half": {
+     "converted": 20,
+     "visible_circles": 20,
+     "visible_cov_pct": 50.0,
+     "polygonal_circles": 20,
+     "arc_kept": 10
+    },
+    "drop": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 0,
+     "arc_kept": 10
+    },
+    "arc2line": {
+     "converted": 10,
+     "visible_circles": 40,
+     "visible_cov_pct": 100.0,
+     "polygonal_circles": 0,
+     "arc_kept": 0
+    }
+   }
+  },
+  {
+   "page": 2,
+   "ground_truth": {
+    "circles": 40,
+    "arcs": 10,
+    "visible": 40,
+    "polygonal": 0,
+    "arc_kept": 10
+   },
+   "variants": {
+    "poly36": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 40,
+     "arc_kept": 10
+    },
+    "poly_half": {
+     "converted": 20,
+     "visible_circles": 20,
+     "visible_cov_pct": 50.0,
+     "polygonal_circles": 20,
+     "arc_kept": 10
+    },
+    "drop": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 0,
+     "arc_kept": 10
+    },
+    "arc2line": {
+     "converted": 10,
+     "visible_circles": 40,
+     "visible_cov_pct": 100.0,
+     "polygonal_circles": 0,
+     "arc_kept": 0
+    }
+   }
+  },
+  {
+   "page": 3,
+   "ground_truth": {
+    "circles": 40,
+    "arcs": 10,
+    "visible": 40,
+    "polygonal": 0,
+    "arc_kept": 10
+   },
+   "variants": {
+    "poly36": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 40,
+     "arc_kept": 10
+    },
+    "poly_half": {
+     "converted": 20,
+     "visible_circles": 20,
+     "visible_cov_pct": 50.0,
+     "polygonal_circles": 20,
+     "arc_kept": 10
+    },
+    "drop": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 0,
+     "arc_kept": 10
+    },
+    "arc2line": {
+     "converted": 10,
+     "visible_circles": 40,
+     "visible_cov_pct": 100.0,
+     "polygonal_circles": 0,
+     "arc_kept": 0
+    }
+   }
+  },
+  {
+   "page": 4,
+   "ground_truth": {
+    "circles": 40,
+    "arcs": 10,
+    "visible": 40,
+    "polygonal": 0,
+    "arc_kept": 10
+   },
+   "variants": {
+    "poly36": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 40,
+     "arc_kept": 10
+    },
+    "poly_half": {
+     "converted": 20,
+     "visible_circles": 20,
+     "visible_cov_pct": 50.0,
+     "polygonal_circles": 20,
+     "arc_kept": 10
+    },
+    "drop": {
+     "converted": 40,
+     "visible_circles": 0,
+     "visible_cov_pct": 0.0,
+     "polygonal_circles": 0,
+     "arc_kept": 10
+    },
+    "arc2line": {
+     "converted": 10,
+     "visible_circles": 40,
+     "visible_cov_pct": 100.0,
+     "polygonal_circles": 0,
+     "arc_kept": 0
+    }
+   }
+  }
+ ],
+ "aggregate": {
+  "poly36": {
+   "visible_cov_pct_mean": 0.0,
+   "polygonal_mean": 40.0
+  },
+  "poly_half": {
+   "visible_cov_pct_mean": 50.0,
+   "polygonal_mean": 20.0
+  },
+  "drop": {
+   "visible_cov_pct_mean": 0.0,
+   "polygonal_mean": 0.0
+  },
+  "arc2line": {
+   "visible_cov_pct_mean": 100.0,
+   "polygonal_mean": 0.0
+  }
+ }
+}

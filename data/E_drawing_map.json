@@ -1,0 +1,51 @@
+[
+ {
+  "id": "工业图A",
+  "dxf": "out_check\\交付_L4\\ANON_A_L4.dxf",
+  "entities": 16751,
+  "circles": 43,
+  "arcs": 124
+ },
+ {
+  "id": "工业图B",
+  "dxf": "out_check\\RL_ANON_P1\\ANON_ORGANON_P1_w.dxf",
+  "entities": 10823,
+  "circles": 64,
+  "arcs": 270
+ },
+ {
+  "id": "工业图C",
+  "dxf": "out_check\\RL_ANON_P2\\ANON_B(1-2)-ANON_P2（右）_w.dxf",
+  "entities": 10413,
+  "circles": 200,
+  "arcs": 302
+ },
+ {
+  "id": "工业图D",
+  "dxf": "out_check\\RL_ANON_P3\\ANON_C.02-1 KNIFE TABLE unFIX 移动侧下ANON_P3_w.dxf",
+  "entities": 25291,
+  "circles": 192,
+  "arcs": 471
+ },
+ {
+  "id": "工业图E",
+  "dxf": "out_check\\RL_ANON_E\\ANON_D--ANON_E_w.dxf",
+  "entities": 5816,
+  "circles": 16,
+  "arcs": 159
+ },
+ {
+  "id": "练习图F",
+  "dxf": "out_check\\REAL_spindle\\A0ANON_P4(2)_w.dxf",
+  "entities": 6925,
+  "circles": 35,
+  "arcs": 107
+ },
+ {
+  "id": "练习图G",
+  "dxf": "out_check\\REAL_combo\\A0ANON_P5(1)_w.dxf",
+  "entities": 4294,
+  "circles": 8,
+  "arcs": 28
+ }
+]

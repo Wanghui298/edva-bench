@@ -1,0 +1,7846 @@
+{
+ "pages": 300,
+ "seg": 36,
+ "total_gt_objects": 16420,
+ "summary": {
+  "poly36": {
+   "pages": 300,
+   "cov_mean": 0.0,
+   "cov_max": 0.0,
+   "poly_mean": 44.69,
+   "poly_max": 60,
+   "arc_mean": 100.0,
+   "arc_min": 100.0
+  },
+  "poly_half": {
+   "pages": 300,
+   "cov_mean": 49.43,
+   "cov_max": 50.0,
+   "poly_mean": 22.59,
+   "poly_max": 30,
+   "arc_mean": 100.0,
+   "arc_min": 100.0
+  },
+  "drop": {
+   "pages": 300,
+   "cov_mean": 0.0,
+   "cov_max": 0.0,
+   "poly_mean": 0.0,
+   "poly_max": 0,
+   "arc_mean": 100.0,
+   "arc_min": 100.0
+  },
+  "arc2line": {
+   "pages": 300,
+   "cov_mean": 100.0,
+   "cov_max": 100.0,
+   "poly_mean": 0.0,
+   "poly_max": 0,
+   "arc_mean": 0.0,
+   "arc_min": 0.0
+  }
+ },
+ "separation_holds": true,
+ "rows": [
+  {
+   "page": 0,
+   "band": "small",
+   "gt_circles": 39,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 1,
+   "band": "mid",
+   "gt_circles": 36,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 2,
+   "band": "large",
+   "gt_circles": 48,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 3,
+   "band": "mid",
+   "gt_circles": 54,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 54,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 4,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 5,
+   "band": "small",
+   "gt_circles": 58,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 6,
+   "band": "small",
+   "gt_circles": 50,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 7,
+   "band": "large",
+   "gt_circles": 52,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 8,
+   "band": "small",
+   "gt_circles": 59,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 59,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.2,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 9,
+   "band": "small",
+   "gt_circles": 53,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 10,
+   "band": "small",
+   "gt_circles": 60,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 11,
+   "band": "large",
+   "gt_circles": 36,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 12,
+   "band": "mid",
+   "gt_circles": 53,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 13,
+   "band": "small",
+   "gt_circles": 37,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 14,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 15,
+   "band": "large",
+   "gt_circles": 34,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 16,
+   "band": "mid",
+   "gt_circles": 48,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 17,
+   "band": "large",
+   "gt_circles": 57,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 57,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 18,
+   "band": "small",
+   "gt_circles": 48,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 19,
+   "band": "large",
+   "gt_circles": 45,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 20,
+   "band": "small",
+   "gt_circles": 59,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 59,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.2,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 21,
+   "band": "mid",
+   "gt_circles": 45,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 22,
+   "band": "mid",
+   "gt_circles": 35,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 23,
+   "band": "mid",
+   "gt_circles": 34,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 24,
+   "band": "small",
+   "gt_circles": 36,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 25,
+   "band": "mid",
+   "gt_circles": 32,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 26,
+   "band": "mid",
+   "gt_circles": 47,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 27,
+   "band": "mid",
+   "gt_circles": 35,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 28,
+   "band": "large",
+   "gt_circles": 33,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 33,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.5,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 29,
+   "band": "large",
+   "gt_circles": 32,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 30,
+   "band": "small",
+   "gt_circles": 46,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 31,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 32,
+   "band": "small",
+   "gt_circles": 43,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 33,
+   "band": "large",
+   "gt_circles": 58,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 34,
+   "band": "large",
+   "gt_circles": 45,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 35,
+   "band": "small",
+   "gt_circles": 36,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 36,
+   "band": "mid",
+   "gt_circles": 36,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 37,
+   "band": "small",
+   "gt_circles": 30,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 38,
+   "band": "small",
+   "gt_circles": 35,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 39,
+   "band": "mid",
+   "gt_circles": 44,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 40,
+   "band": "small",
+   "gt_circles": 56,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 41,
+   "band": "large",
+   "gt_circles": 57,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 57,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 42,
+   "band": "small",
+   "gt_circles": 55,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 43,
+   "band": "mid",
+   "gt_circles": 53,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 44,
+   "band": "small",
+   "gt_circles": 44,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 45,
+   "band": "small",
+   "gt_circles": 40,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 46,
+   "band": "mid",
+   "gt_circles": 40,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 47,
+   "band": "mid",
+   "gt_circles": 58,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 48,
+   "band": "large",
+   "gt_circles": 34,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 49,
+   "band": "large",
+   "gt_circles": 45,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 50,
+   "band": "mid",
+   "gt_circles": 42,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 42,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 51,
+   "band": "mid",
+   "gt_circles": 43,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 52,
+   "band": "mid",
+   "gt_circles": 37,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 53,
+   "band": "small",
+   "gt_circles": 34,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 54,
+   "band": "small",
+   "gt_circles": 56,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 55,
+   "band": "large",
+   "gt_circles": 56,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 56,
+   "band": "large",
+   "gt_circles": 51,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 57,
+   "band": "mid",
+   "gt_circles": 41,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 58,
+   "band": "large",
+   "gt_circles": 50,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 59,
+   "band": "mid",
+   "gt_circles": 36,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 60,
+   "band": "mid",
+   "gt_circles": 40,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 61,
+   "band": "large",
+   "gt_circles": 34,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 62,
+   "band": "large",
+   "gt_circles": 41,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 63,
+   "band": "large",
+   "gt_circles": 41,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 64,
+   "band": "mid",
+   "gt_circles": 42,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 42,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 65,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 66,
+   "band": "small",
+   "gt_circles": 39,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 67,
+   "band": "large",
+   "gt_circles": 38,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 68,
+   "band": "mid",
+   "gt_circles": 57,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 57,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 69,
+   "band": "large",
+   "gt_circles": 32,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 70,
+   "band": "small",
+   "gt_circles": 42,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 42,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 71,
+   "band": "mid",
+   "gt_circles": 40,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 72,
+   "band": "large",
+   "gt_circles": 46,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 73,
+   "band": "large",
+   "gt_circles": 55,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 74,
+   "band": "small",
+   "gt_circles": 48,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 75,
+   "band": "small",
+   "gt_circles": 48,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 76,
+   "band": "large",
+   "gt_circles": 58,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 77,
+   "band": "large",
+   "gt_circles": 50,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 78,
+   "band": "mid",
+   "gt_circles": 33,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 33,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.5,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 79,
+   "band": "mid",
+   "gt_circles": 43,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 80,
+   "band": "small",
+   "gt_circles": 41,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 81,
+   "band": "mid",
+   "gt_circles": 56,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 82,
+   "band": "large",
+   "gt_circles": 56,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 83,
+   "band": "small",
+   "gt_circles": 44,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 84,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 85,
+   "band": "small",
+   "gt_circles": 37,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 86,
+   "band": "small",
+   "gt_circles": 52,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 87,
+   "band": "mid",
+   "gt_circles": 53,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 88,
+   "band": "small",
+   "gt_circles": 60,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 89,
+   "band": "mid",
+   "gt_circles": 38,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 90,
+   "band": "large",
+   "gt_circles": 49,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 91,
+   "band": "small",
+   "gt_circles": 60,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 92,
+   "band": "mid",
+   "gt_circles": 39,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 93,
+   "band": "mid",
+   "gt_circles": 54,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 54,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 94,
+   "band": "large",
+   "gt_circles": 48,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 95,
+   "band": "mid",
+   "gt_circles": 50,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 96,
+   "band": "mid",
+   "gt_circles": 58,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 97,
+   "band": "small",
+   "gt_circles": 37,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 98,
+   "band": "mid",
+   "gt_circles": 35,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 99,
+   "band": "mid",
+   "gt_circles": 30,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 100,
+   "band": "large",
+   "gt_circles": 52,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 101,
+   "band": "small",
+   "gt_circles": 58,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 102,
+   "band": "large",
+   "gt_circles": 60,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 103,
+   "band": "large",
+   "gt_circles": 37,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 104,
+   "band": "large",
+   "gt_circles": 54,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 54,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 105,
+   "band": "mid",
+   "gt_circles": 53,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 106,
+   "band": "large",
+   "gt_circles": 48,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 107,
+   "band": "mid",
+   "gt_circles": 52,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 108,
+   "band": "small",
+   "gt_circles": 43,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 109,
+   "band": "mid",
+   "gt_circles": 55,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 110,
+   "band": "small",
+   "gt_circles": 50,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 111,
+   "band": "small",
+   "gt_circles": 39,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 112,
+   "band": "large",
+   "gt_circles": 41,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 113,
+   "band": "large",
+   "gt_circles": 52,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 114,
+   "band": "small",
+   "gt_circles": 31,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 115,
+   "band": "mid",
+   "gt_circles": 46,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 116,
+   "band": "small",
+   "gt_circles": 50,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 117,
+   "band": "small",
+   "gt_circles": 50,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 118,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 119,
+   "band": "large",
+   "gt_circles": 31,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 120,
+   "band": "mid",
+   "gt_circles": 47,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 121,
+   "band": "mid",
+   "gt_circles": 45,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 122,
+   "band": "mid",
+   "gt_circles": 50,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 123,
+   "band": "mid",
+   "gt_circles": 40,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 124,
+   "band": "mid",
+   "gt_circles": 31,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 125,
+   "band": "large",
+   "gt_circles": 56,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 126,
+   "band": "mid",
+   "gt_circles": 49,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 127,
+   "band": "mid",
+   "gt_circles": 59,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 59,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.2,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 128,
+   "band": "large",
+   "gt_circles": 46,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 129,
+   "band": "mid",
+   "gt_circles": 41,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 130,
+   "band": "large",
+   "gt_circles": 41,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 131,
+   "band": "mid",
+   "gt_circles": 39,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 132,
+   "band": "small",
+   "gt_circles": 42,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 42,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 133,
+   "band": "small",
+   "gt_circles": 49,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 134,
+   "band": "mid",
+   "gt_circles": 34,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 135,
+   "band": "large",
+   "gt_circles": 38,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 136,
+   "band": "large",
+   "gt_circles": 38,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 137,
+   "band": "large",
+   "gt_circles": 31,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 138,
+   "band": "large",
+   "gt_circles": 33,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 33,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.5,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 139,
+   "band": "mid",
+   "gt_circles": 53,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 140,
+   "band": "large",
+   "gt_circles": 49,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 141,
+   "band": "mid",
+   "gt_circles": 47,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 142,
+   "band": "large",
+   "gt_circles": 30,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 143,
+   "band": "small",
+   "gt_circles": 55,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 144,
+   "band": "large",
+   "gt_circles": 53,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 145,
+   "band": "large",
+   "gt_circles": 56,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 146,
+   "band": "mid",
+   "gt_circles": 47,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 147,
+   "band": "mid",
+   "gt_circles": 47,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 148,
+   "band": "mid",
+   "gt_circles": 44,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 149,
+   "band": "small",
+   "gt_circles": 30,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 150,
+   "band": "large",
+   "gt_circles": 43,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 151,
+   "band": "mid",
+   "gt_circles": 48,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 152,
+   "band": "small",
+   "gt_circles": 41,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 153,
+   "band": "small",
+   "gt_circles": 34,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 154,
+   "band": "large",
+   "gt_circles": 60,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 155,
+   "band": "large",
+   "gt_circles": 47,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 156,
+   "band": "large",
+   "gt_circles": 60,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 157,
+   "band": "large",
+   "gt_circles": 60,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 158,
+   "band": "large",
+   "gt_circles": 31,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 159,
+   "band": "mid",
+   "gt_circles": 57,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 57,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 160,
+   "band": "large",
+   "gt_circles": 55,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 161,
+   "band": "large",
+   "gt_circles": 43,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 162,
+   "band": "mid",
+   "gt_circles": 52,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 163,
+   "band": "small",
+   "gt_circles": 60,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 164,
+   "band": "large",
+   "gt_circles": 56,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 165,
+   "band": "small",
+   "gt_circles": 47,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 166,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 167,
+   "band": "large",
+   "gt_circles": 46,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 168,
+   "band": "mid",
+   "gt_circles": 35,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 169,
+   "band": "mid",
+   "gt_circles": 39,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 170,
+   "band": "mid",
+   "gt_circles": 41,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 171,
+   "band": "large",
+   "gt_circles": 40,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 172,
+   "band": "mid",
+   "gt_circles": 48,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 173,
+   "band": "mid",
+   "gt_circles": 56,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 174,
+   "band": "small",
+   "gt_circles": 44,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 175,
+   "band": "mid",
+   "gt_circles": 31,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 176,
+   "band": "large",
+   "gt_circles": 58,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 177,
+   "band": "small",
+   "gt_circles": 35,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 178,
+   "band": "small",
+   "gt_circles": 45,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 179,
+   "band": "small",
+   "gt_circles": 40,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 180,
+   "band": "mid",
+   "gt_circles": 55,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 181,
+   "band": "small",
+   "gt_circles": 49,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 182,
+   "band": "mid",
+   "gt_circles": 52,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 183,
+   "band": "mid",
+   "gt_circles": 43,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 184,
+   "band": "mid",
+   "gt_circles": 41,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 185,
+   "band": "small",
+   "gt_circles": 44,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 186,
+   "band": "large",
+   "gt_circles": 30,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 187,
+   "band": "large",
+   "gt_circles": 39,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 188,
+   "band": "mid",
+   "gt_circles": 49,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 189,
+   "band": "large",
+   "gt_circles": 38,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 190,
+   "band": "mid",
+   "gt_circles": 46,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 191,
+   "band": "mid",
+   "gt_circles": 36,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 192,
+   "band": "mid",
+   "gt_circles": 60,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 193,
+   "band": "large",
+   "gt_circles": 53,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 194,
+   "band": "large",
+   "gt_circles": 37,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 195,
+   "band": "large",
+   "gt_circles": 49,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 196,
+   "band": "mid",
+   "gt_circles": 33,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 33,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.5,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 197,
+   "band": "small",
+   "gt_circles": 45,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 198,
+   "band": "large",
+   "gt_circles": 32,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 199,
+   "band": "large",
+   "gt_circles": 45,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 200,
+   "band": "large",
+   "gt_circles": 45,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 201,
+   "band": "mid",
+   "gt_circles": 37,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 202,
+   "band": "small",
+   "gt_circles": 41,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 203,
+   "band": "small",
+   "gt_circles": 46,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 204,
+   "band": "mid",
+   "gt_circles": 43,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 205,
+   "band": "small",
+   "gt_circles": 39,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 206,
+   "band": "mid",
+   "gt_circles": 37,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 207,
+   "band": "large",
+   "gt_circles": 41,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 208,
+   "band": "small",
+   "gt_circles": 35,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 209,
+   "band": "mid",
+   "gt_circles": 34,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 210,
+   "band": "mid",
+   "gt_circles": 39,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 211,
+   "band": "large",
+   "gt_circles": 54,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 54,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 212,
+   "band": "mid",
+   "gt_circles": 54,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 54,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 213,
+   "band": "small",
+   "gt_circles": 44,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 214,
+   "band": "large",
+   "gt_circles": 51,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 215,
+   "band": "mid",
+   "gt_circles": 57,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 57,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 216,
+   "band": "large",
+   "gt_circles": 44,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 217,
+   "band": "large",
+   "gt_circles": 35,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 218,
+   "band": "small",
+   "gt_circles": 58,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 219,
+   "band": "large",
+   "gt_circles": 46,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 220,
+   "band": "small",
+   "gt_circles": 49,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 221,
+   "band": "small",
+   "gt_circles": 35,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 222,
+   "band": "small",
+   "gt_circles": 38,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 223,
+   "band": "large",
+   "gt_circles": 49,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 224,
+   "band": "large",
+   "gt_circles": 51,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 225,
+   "band": "small",
+   "gt_circles": 36,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 226,
+   "band": "mid",
+   "gt_circles": 35,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 227,
+   "band": "mid",
+   "gt_circles": 48,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 228,
+   "band": "large",
+   "gt_circles": 48,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 229,
+   "band": "large",
+   "gt_circles": 33,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 33,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.5,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 230,
+   "band": "small",
+   "gt_circles": 53,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 231,
+   "band": "large",
+   "gt_circles": 41,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 41,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 232,
+   "band": "large",
+   "gt_circles": 40,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 233,
+   "band": "large",
+   "gt_circles": 30,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 234,
+   "band": "small",
+   "gt_circles": 59,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 59,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.2,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 235,
+   "band": "small",
+   "gt_circles": 35,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 236,
+   "band": "large",
+   "gt_circles": 43,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 237,
+   "band": "large",
+   "gt_circles": 39,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 39,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.7,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 238,
+   "band": "large",
+   "gt_circles": 31,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 239,
+   "band": "large",
+   "gt_circles": 58,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 240,
+   "band": "large",
+   "gt_circles": 52,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 241,
+   "band": "large",
+   "gt_circles": 58,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 242,
+   "band": "small",
+   "gt_circles": 51,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 243,
+   "band": "mid",
+   "gt_circles": 55,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 244,
+   "band": "mid",
+   "gt_circles": 55,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 245,
+   "band": "small",
+   "gt_circles": 38,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 246,
+   "band": "small",
+   "gt_circles": 36,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 247,
+   "band": "mid",
+   "gt_circles": 32,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 248,
+   "band": "mid",
+   "gt_circles": 35,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 35,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 249,
+   "band": "small",
+   "gt_circles": 48,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 250,
+   "band": "large",
+   "gt_circles": 51,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 251,
+   "band": "mid",
+   "gt_circles": 49,
+   "gt_arcs": 6,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 252,
+   "band": "mid",
+   "gt_circles": 37,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 253,
+   "band": "mid",
+   "gt_circles": 55,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 254,
+   "band": "mid",
+   "gt_circles": 50,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 255,
+   "band": "large",
+   "gt_circles": 49,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 49,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 256,
+   "band": "small",
+   "gt_circles": 37,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 257,
+   "band": "small",
+   "gt_circles": 47,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 258,
+   "band": "small",
+   "gt_circles": 50,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 259,
+   "band": "mid",
+   "gt_circles": 30,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 260,
+   "band": "mid",
+   "gt_circles": 52,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 261,
+   "band": "large",
+   "gt_circles": 50,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 262,
+   "band": "small",
+   "gt_circles": 58,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 58,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 29,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 263,
+   "band": "mid",
+   "gt_circles": 46,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 264,
+   "band": "small",
+   "gt_circles": 50,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 50,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 25,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 265,
+   "band": "small",
+   "gt_circles": 45,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 266,
+   "band": "mid",
+   "gt_circles": 55,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 55,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 267,
+   "band": "mid",
+   "gt_circles": 42,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 42,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 21,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 268,
+   "band": "large",
+   "gt_circles": 30,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 15,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 269,
+   "band": "small",
+   "gt_circles": 36,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 270,
+   "band": "small",
+   "gt_circles": 32,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 271,
+   "band": "mid",
+   "gt_circles": 38,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 272,
+   "band": "mid",
+   "gt_circles": 46,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 46,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 273,
+   "band": "mid",
+   "gt_circles": 54,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 54,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 274,
+   "band": "small",
+   "gt_circles": 32,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 32,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 275,
+   "band": "large",
+   "gt_circles": 34,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 276,
+   "band": "small",
+   "gt_circles": 51,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 277,
+   "band": "large",
+   "gt_circles": 34,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 278,
+   "band": "small",
+   "gt_circles": 37,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 37,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.6,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 279,
+   "band": "large",
+   "gt_circles": 60,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 280,
+   "band": "small",
+   "gt_circles": 52,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 281,
+   "band": "large",
+   "gt_circles": 43,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 282,
+   "band": "small",
+   "gt_circles": 38,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 283,
+   "band": "small",
+   "gt_circles": 52,
+   "gt_arcs": 11,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 52,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 284,
+   "band": "mid",
+   "gt_circles": 47,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 47,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 285,
+   "band": "large",
+   "gt_circles": 45,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 45,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.9,
+    "poly": 23,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 286,
+   "band": "mid",
+   "gt_circles": 56,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 56,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 28,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 287,
+   "band": "large",
+   "gt_circles": 59,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 59,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.2,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 288,
+   "band": "small",
+   "gt_circles": 36,
+   "gt_arcs": 7,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 36,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 18,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 289,
+   "band": "small",
+   "gt_circles": 44,
+   "gt_arcs": 12,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 44,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 290,
+   "band": "mid",
+   "gt_circles": 40,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 40,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 20,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 291,
+   "band": "large",
+   "gt_circles": 51,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 51,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.0,
+    "poly": 26,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 292,
+   "band": "small",
+   "gt_circles": 34,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 34,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 293,
+   "band": "mid",
+   "gt_circles": 33,
+   "gt_arcs": 13,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 33,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.5,
+    "poly": 17,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 294,
+   "band": "small",
+   "gt_circles": 31,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 31,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.4,
+    "poly": 16,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 295,
+   "band": "small",
+   "gt_circles": 38,
+   "gt_arcs": 8,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 38,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 19,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 296,
+   "band": "large",
+   "gt_circles": 48,
+   "gt_arcs": 9,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 48,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 24,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 297,
+   "band": "small",
+   "gt_circles": 60,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 60,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 50.0,
+    "poly": 30,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 298,
+   "band": "mid",
+   "gt_circles": 43,
+   "gt_arcs": 14,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 43,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 48.8,
+    "poly": 22,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  },
+  {
+   "page": 299,
+   "band": "mid",
+   "gt_circles": 53,
+   "gt_arcs": 10,
+   "poly36": {
+    "cov": 0.0,
+    "poly": 53,
+    "arc": 100.0
+   },
+   "poly_half": {
+    "cov": 49.1,
+    "poly": 27,
+    "arc": 100.0
+   },
+   "drop": {
+    "cov": 0.0,
+    "poly": 0,
+    "arc": 100.0
+   },
+   "arc2line": {
+    "cov": 100.0,
+    "poly": 0,
+    "arc": 0.0
+   }
+  }
+ ]
+}

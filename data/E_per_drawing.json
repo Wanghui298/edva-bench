@@ -1,0 +1,112 @@
+[
+ {
+  "id": "工业图A",
+  "dxf": "out_check\\交付_L4\\ANON_A_L4.dxf",
+  "src_circles": 43,
+  "src_arcs": 124,
+  "src_splines": 653,
+  "out_circles": 43,
+  "out_arcs": 124,
+  "poly_circles": 3,
+  "poly_examples": [
+   [
+    3201.2,
+    1693.23,
+    16,
+    0.0118
+   ],
+   [
+    3164.69,
+    1693.21,
+    16,
+    0.0194
+   ],
+   [
+    3164.68,
+    1693.23,
+    16,
+    0.0118
+   ]
+  ]
+ },
+ {
+  "id": "工业图B",
+  "dxf": "out_check\\RL_ANON_P1\\ANON_ORGANON_P1_w.dxf",
+  "src_circles": 64,
+  "src_arcs": 270,
+  "src_splines": 47,
+  "out_circles": 64,
+  "out_arcs": 270,
+  "poly_circles": 1,
+  "poly_examples": [
+   [
+    372.34,
+    244.1,
+    20,
+    0.0065
+   ]
+  ]
+ },
+ {
+  "id": "工业图C",
+  "dxf": "out_check\\RL_ANON_P2\\ANON_B(1-2)-ANON_P2（右）_w.dxf",
+  "src_circles": 200,
+  "src_arcs": 302,
+  "src_splines": 4,
+  "out_circles": 200,
+  "out_arcs": 302,
+  "poly_circles": 0,
+  "poly_examples": []
+ },
+ {
+  "id": "工业图D",
+  "dxf": "out_check\\RL_ANON_P3\\ANON_C.02-1 KNIFE TABLE unFIX 移动侧下ANON_P3_w.dxf",
+  "src_circles": 192,
+  "src_arcs": 471,
+  "src_splines": 0,
+  "out_circles": 192,
+  "out_arcs": 471,
+  "poly_circles": 0,
+  "poly_examples": []
+ },
+ {
+  "id": "工业图E",
+  "dxf": "out_check\\RL_ANON_E\\ANON_D--ANON_E_w.dxf",
+  "src_circles": 16,
+  "src_arcs": 159,
+  "src_splines": 155,
+  "out_circles": 16,
+  "out_arcs": 159,
+  "poly_circles": 0,
+  "poly_examples": []
+ },
+ {
+  "id": "练习图F",
+  "dxf": "out_check\\REAL_spindle\\A0ANON_P4(2)_w.dxf",
+  "src_circles": 35,
+  "src_arcs": 107,
+  "src_splines": 0,
+  "out_circles": 35,
+  "out_arcs": 107,
+  "poly_circles": 0,
+  "poly_examples": []
+ },
+ {
+  "id": "练习图G",
+  "dxf": "out_check\\REAL_combo\\A0ANON_P5(1)_w.dxf",
+  "src_circles": 8,
+  "src_arcs": 28,
+  "src_splines": 0,
+  "out_circles": 8,
+  "out_arcs": 28,
+  "poly_circles": 1,
+  "poly_examples": [
+   [
+    222.38,
+    466.92,
+    16,
+    0.0116
+   ]
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "dxf": "flange.dxf",
+ "n_circles": 5,
+ "ppm": 6.0,
+ "L_page_mm": 2349.4,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 165.4,
+   "delta_analytic": 240.4,
+   "ratio": 0.688,
+   "dIoU_measured_pct": 28.159,
+   "dIoU_analytic_pct": 40.9258
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 50.4,
+   "delta_analytic": 71.0,
+   "ratio": 0.71,
+   "dIoU_measured_pct": 8.5792,
+   "dIoU_analytic_pct": 12.0876
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 164.4,
+   "delta_analytic": 242.6,
+   "ratio": 0.677,
+   "dIoU_measured_pct": 13.992,
+   "dIoU_analytic_pct": 20.6549
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 52.0,
+   "delta_analytic": 71.0,
+   "ratio": 0.732,
+   "dIoU_measured_pct": 4.4267,
+   "dIoU_analytic_pct": 6.0438
+  }
+ ]
+}

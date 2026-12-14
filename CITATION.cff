@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite both the preprint and the dataset."
+title: "工程图矢量化验收 Benchmark：评价器标定与检出下限 / Benchmark for Engineering-Drawing Vectorization Acceptance: Evaluator Calibration and Detection Limit"
+version: v1.2
+date-released: 2026-12-14
+license: Apache-2.0
+type: software
+
+authors:
+  - family-names: 王
+    given-names: 晖
+    affiliation: "石嘴山工贸职业技术学院 / Shizuishan Vocational College of Industry and Trade"
+    email: wh2980460933@163.com
+  - family-names: 赵
+    given-names: 志成
+    affiliation: "石嘴山工贸职业技术学院 / Shizuishan Vocational College of Industry and Trade"
+  - family-names: 张
+    given-names: 翠莲
+    affiliation: "石嘴山工贸职业技术学院 / Shizuishan Vocational College of Industry and Trade"
+
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25172915
+    description: "Preprint (concept DOI 10.5281/zenodo.25158355)"
+  - type: doi
+    value: 10.57760/sciencedb.01dtj
+    description: "Dataset on Science Data Bank (CSTR 31253.11.sciencedb.01dtj)"
+
+keywords:
+  - engineering drawing vectorization
+  - benchmark
+  - evaluator calibration
+  - detection limit
+  - object-level indicator
+  - 工程图矢量化
+  - 评价器标定
+  - 检出下限
+
+references:
+  - type: software
+    title: "EDVA-Bench: evaluation scripts and synthetic test set"
+    notes: "Contains scripts that reproduce every quantitative result in the paper."

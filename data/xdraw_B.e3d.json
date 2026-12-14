@@ -1,0 +1,44 @@
+{
+ "dxf": "ANON_ORGANON_P1_w.dxf",
+ "n_circles": 11,
+ "ppm": 6.0,
+ "L_page_mm": 33353.3,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 470.4,
+   "delta_analytic": 554.6,
+   "ratio": 0.848,
+   "dIoU_measured_pct": 5.641,
+   "dIoU_analytic_pct": 6.6512
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 146.3,
+   "delta_analytic": 209.3,
+   "ratio": 0.699,
+   "dIoU_measured_pct": 1.755,
+   "dIoU_analytic_pct": 2.5101
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 485.1,
+   "delta_analytic": 715.3,
+   "ratio": 0.678,
+   "dIoU_measured_pct": 2.9091,
+   "dIoU_analytic_pct": 4.2891
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 153.1,
+   "delta_analytic": 209.3,
+   "ratio": 0.732,
+   "dIoU_measured_pct": 0.9183,
+   "dIoU_analytic_pct": 1.255
+  }
+ ]
+}

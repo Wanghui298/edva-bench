@@ -1,0 +1,138 @@
+[
+ {
+  "page": 1,
+  "variant": "poly36",
+  "page_iou": 0.9719,
+  "psnr_db": 36.17,
+  "ink_a": 174057,
+  "ink_b": 174122,
+  "instance_iou": 0.9899
+ },
+ {
+  "page": 1,
+  "variant": "poly_half",
+  "page_iou": 0.9883,
+  "psnr_db": 40.32,
+  "ink_a": 174057,
+  "ink_b": 174107,
+  "instance_iou": 0.495
+ },
+ {
+  "page": 1,
+  "variant": "drop",
+  "page_iou": 0.8263,
+  "psnr_db": 24.06,
+  "ink_a": 174057,
+  "ink_b": 143830
+ },
+ {
+  "page": 1,
+  "variant": "arc2line",
+  "page_iou": 0.9986,
+  "psnr_db": 49.55,
+  "ink_a": 174057,
+  "ink_b": 174111
+ },
+ {
+  "page": 2,
+  "variant": "poly36",
+  "page_iou": 0.9632,
+  "psnr_db": 34.71,
+  "ink_a": 180994,
+  "ink_b": 180896,
+  "instance_iou": 0.9899
+ },
+ {
+  "page": 2,
+  "variant": "poly_half",
+  "page_iou": 0.9826,
+  "psnr_db": 38.23,
+  "ink_a": 180994,
+  "ink_b": 180951,
+  "instance_iou": 0.495
+ },
+ {
+  "page": 2,
+  "variant": "drop",
+  "page_iou": 0.7951,
+  "psnr_db": 23.17,
+  "ink_a": 180994,
+  "ink_b": 143913
+ },
+ {
+  "page": 2,
+  "variant": "arc2line",
+  "page_iou": 0.9988,
+  "psnr_db": 51.01,
+  "ink_a": 180994,
+  "ink_b": 181009
+ },
+ {
+  "page": 3,
+  "variant": "poly36",
+  "page_iou": 0.9715,
+  "psnr_db": 36.24,
+  "ink_a": 174582,
+  "ink_b": 174577,
+  "instance_iou": 0.9899
+ },
+ {
+  "page": 3,
+  "variant": "poly_half",
+  "page_iou": 0.9862,
+  "psnr_db": 39.47,
+  "ink_a": 174582,
+  "ink_b": 174606,
+  "instance_iou": 0.495
+ },
+ {
+  "page": 3,
+  "variant": "drop",
+  "page_iou": 0.8262,
+  "psnr_db": 24.05,
+  "ink_a": 174582,
+  "ink_b": 144243
+ },
+ {
+  "page": 3,
+  "variant": "arc2line",
+  "page_iou": 0.9981,
+  "psnr_db": 48.53,
+  "ink_a": 174582,
+  "ink_b": 174582
+ },
+ {
+  "page": 4,
+  "variant": "poly36",
+  "page_iou": 0.9756,
+  "psnr_db": 37.14,
+  "ink_a": 172213,
+  "ink_b": 172162,
+  "instance_iou": 0.9899
+ },
+ {
+  "page": 4,
+  "variant": "poly_half",
+  "page_iou": 0.9875,
+  "psnr_db": 39.88,
+  "ink_a": 172213,
+  "ink_b": 172174,
+  "instance_iou": 0.495
+ },
+ {
+  "page": 4,
+  "variant": "drop",
+  "page_iou": 0.8365,
+  "psnr_db": 24.37,
+  "ink_a": 172213,
+  "ink_b": 144053
+ },
+ {
+  "page": 4,
+  "variant": "arc2line",
+  "page_iou": 0.9982,
+  "psnr_db": 48.61,
+  "ink_a": 172213,
+  "ink_b": 172246
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "P6_external_full": {
+  "files": 45,
+  "groups": 180,
+  "median": 0.883,
+  "p5": 0.665,
+  "p95": 1.534,
+  "ci_lo": 0.883,
+  "ci_hi": 0.901,
+  "min": 0.549,
+  "max": 1.611
+ },
+ "P7_coverage": {
+  "librecad": {
+   "files": 380,
+   "files_with_circles": 116,
+   "circles": 295,
+   "in_band": 33,
+   "pct_in_band": 11.2
+  },
+  "qcad": {
+   "files": 92,
+   "files_with_circles": 21,
+   "circles": 378,
+   "in_band": 284,
+   "pct_in_band": 75.1
+  }
+ },
+ "P7_sweep_ranges": {
+  "r_mm": [
+   3,
+   50
+  ],
+  "N": [
+   8,
+   96
+  ],
+  "w_mm": [
+   0.13,
+   0.25,
+   0.5
+  ],
+  "note": "扫描区间与参数取值（用于与真实图纸参数对照）"
+ }
+}

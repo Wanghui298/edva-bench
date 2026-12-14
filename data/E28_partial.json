@@ -1,0 +1,45 @@
+{
+ "w_mm": 0.5,
+ "N": 37,
+ "ppm": 6.0,
+ "rows": [
+  {
+   "frac": 1.0,
+   "k_circles": 32,
+   "L_mm": 336379.7,
+   "dIoU_page_pct": 0.2848,
+   "dIoU_folded_pct": 0.2138,
+   "ratio": 1.332
+  },
+  {
+   "frac": 0.5,
+   "k_circles": 16,
+   "L_mm": 336380.3,
+   "dIoU_page_pct": 0.2721,
+   "dIoU_folded_pct": 0.2029,
+   "ratio": 1.341
+  },
+  {
+   "frac": 0.25,
+   "k_circles": 8,
+   "L_mm": 336380.9,
+   "dIoU_page_pct": 0.2491,
+   "dIoU_folded_pct": 0.1836,
+   "ratio": 1.356
+  }
+ ],
+ "additivity": [
+  {
+   "frac": 1.0,
+   "share_of_full": 1.0
+  },
+  {
+   "frac": 0.5,
+   "share_of_full": 0.955
+  },
+  {
+   "frac": 0.25,
+   "share_of_full": 0.875
+  }
+ ]
+}

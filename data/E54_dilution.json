@@ -1,0 +1,102 @@
+{
+ "w_mm": 0.25,
+ "r_mm": 10.0,
+ "n_circles": 20,
+ "pages": {
+  "isolated(孤立页)": 1256.6370614359173,
+  "synthetic(合成页)": 15457.0,
+  "industrial_A(工业图)": 354231.9
+ },
+ "rows": [
+  {
+   "n": 8,
+   "page": "isolated(孤立页)",
+   "sagitta_mm": 0.7612,
+   "delta_mm2": 628.32,
+   "L_mm": 1256.6,
+   "circle_ink_share": 1.0,
+   "dIoU_pct": 200.0,
+   "below_thr": false
+  },
+  {
+   "n": 8,
+   "page": "synthetic(合成页)",
+   "sagitta_mm": 0.7612,
+   "delta_mm2": 628.32,
+   "L_mm": 15457.0,
+   "circle_ink_share": 0.0813,
+   "dIoU_pct": 16.2598,
+   "below_thr": false
+  },
+  {
+   "n": 8,
+   "page": "industrial_A(工业图)",
+   "sagitta_mm": 0.7612,
+   "delta_mm2": 628.32,
+   "L_mm": 354231.9,
+   "circle_ink_share": 0.00355,
+   "dIoU_pct": 0.7095,
+   "below_thr": false
+  },
+  {
+   "n": 36,
+   "page": "isolated(孤立页)",
+   "sagitta_mm": 0.03805,
+   "delta_mm2": 95.64,
+   "L_mm": 1256.6,
+   "circle_ink_share": 1.0,
+   "dIoU_pct": 30.4424,
+   "below_thr": false
+  },
+  {
+   "n": 36,
+   "page": "synthetic(合成页)",
+   "sagitta_mm": 0.03805,
+   "delta_mm2": 95.64,
+   "L_mm": 15457.0,
+   "circle_ink_share": 0.0813,
+   "dIoU_pct": 2.4749,
+   "below_thr": false
+  },
+  {
+   "n": 36,
+   "page": "industrial_A(工业图)",
+   "sagitta_mm": 0.03805,
+   "delta_mm2": 95.64,
+   "L_mm": 354231.9,
+   "circle_ink_share": 0.00355,
+   "dIoU_pct": 0.108,
+   "below_thr": true
+  },
+  {
+   "n": 48,
+   "page": "isolated(孤立页)",
+   "sagitta_mm": 0.02141,
+   "delta_mm2": 53.81,
+   "L_mm": 1256.6,
+   "circle_ink_share": 1.0,
+   "dIoU_pct": 17.1286,
+   "below_thr": false
+  },
+  {
+   "n": 48,
+   "page": "synthetic(合成页)",
+   "sagitta_mm": 0.02141,
+   "delta_mm2": 53.81,
+   "L_mm": 15457.0,
+   "circle_ink_share": 0.0813,
+   "dIoU_pct": 1.3925,
+   "below_thr": false
+  },
+  {
+   "n": 48,
+   "page": "industrial_A(工业图)",
+   "sagitta_mm": 0.02141,
+   "delta_mm2": 53.81,
+   "L_mm": 354231.9,
+   "circle_ink_share": 0.00355,
+   "dIoU_pct": 0.0608,
+   "below_thr": true
+  }
+ ]
+}

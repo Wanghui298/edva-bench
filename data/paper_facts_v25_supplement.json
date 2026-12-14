@@ -1,0 +1,167 @@
+{
+ "version": "v25-supplement",
+ "note": "v25 强化证据的补充账本；主账本仍为 491 条（paper_facts.json），本文件不改动主账本。",
+ "n": 20,
+ "facts": [
+  {
+   "id": "V25.scan.n",
+   "value": 1000000,
+   "unit": "组",
+   "source": "E20_p1_strengthen.json#P1_scan.n",
+   "formula": "随机抽样组合数",
+   "note": ""
+  },
+  {
+   "id": "V25.scan.taylor_max_pct",
+   "value": 1.2951,
+   "unit": "%",
+   "source": "E20_p1_strengthen.json#P1_scan.taylor_rel_max",
+   "formula": "max|s_approx-s|/s，s=r(1-cos(π/N))",
+   "note": ""
+  },
+  {
+   "id": "V25.scan.clamp_pct",
+   "value": 26.48,
+   "unit": "%",
+   "source": "E20_p1_strengthen.json#P1_scan.clamp_pct",
+   "formula": "min(s,w) 触发比例",
+   "note": ""
+  },
+  {
+   "id": "V25.scan.monotonic_violations",
+   "value": 0,
+   "unit": "次",
+   "source": "E20_p1_strengthen.json#P1_scan.monotonic_violations",
+   "formula": "δ 随 N 不降的次数",
+   "note": ""
+  },
+  {
+   "id": "V25.kappa_cut.all.median",
+   "value": 0.844045624659318,
+   "unit": "-",
+   "source": "E20_p1_strengthen.json#P1_kappa_cutoff.all.median",
+   "formula": "十万组 κ 中位数（all）",
+   "note": ""
+  },
+  {
+   "id": "V25.kappa_cut.lt3.median",
+   "value": 0.8323399016960591,
+   "unit": "-",
+   "source": "E20_p1_strengthen.json#P1_kappa_cutoff.lt3.median",
+   "formula": "十万组 κ 中位数（lt3）",
+   "note": ""
+  },
+  {
+   "id": "V25.kappa_cut.lt5.median",
+   "value": 0.841177432539485,
+   "unit": "-",
+   "source": "E20_p1_strengthen.json#P1_kappa_cutoff.lt5.median",
+   "formula": "十万组 κ 中位数（lt5）",
+   "note": ""
+  },
+  {
+   "id": "V25.ci.drawing.median",
+   "value": 0.8374999999999999,
+   "unit": "-",
+   "source": "E20_p1_strengthen.json#P1_ci.drawing_level.median",
+   "formula": "112 组图级比值中位数",
+   "note": ""
+  },
+  {
+   "id": "V25.ci.drawing.ci_lo",
+   "value": 0.7835000000000001,
+   "unit": "-",
+   "source": "E20_p1_strengthen.json#P1_ci.drawing_level.ci_lo",
+   "formula": "自助法 2.5% 分位",
+   "note": ""
+  },
+  {
+   "id": "V25.ci.drawing.ci_hi",
+   "value": 0.869,
+   "unit": "-",
+   "source": "E20_p1_strengthen.json#P1_ci.drawing_level.ci_hi",
+   "formula": "自助法 97.5% 分位",
+   "note": ""
+  },
+  {
+   "id": "V25.loo.median_of_medians",
+   "value": 0.0269,
+   "unit": "-",
+   "source": "E21_p2p3_strengthen.json#P2b_summary_excluding_K.median_of_medians",
+   "formula": "留一图交叉验证：7 图误差中位数的中位数",
+   "note": ""
+  },
+  {
+   "id": "V25.loo.max_of_medians",
+   "value": 0.0537,
+   "unit": "-",
+   "source": "E21_p2p3_strengthen.json#P2b_summary_excluding_K.max_of_medians",
+   "formula": "最差留出图误差中位数",
+   "note": ""
+  },
+  {
+   "id": "V25.ext.files",
+   "value": 45,
+   "unit": "个",
+   "source": "E22_p6p7_strengthen.json#P6_external_full.files",
+   "formula": "外部成功复核文件数",
+   "note": ""
+  },
+  {
+   "id": "V25.ext.groups",
+   "value": 180,
+   "unit": "组",
+   "source": "E22_p6p7_strengthen.json#P6_external_full.groups",
+   "formula": "外部比值组数",
+   "note": ""
+  },
+  {
+   "id": "V25.ext.median",
+   "value": 0.883,
+   "unit": "-",
+   "source": "E22_p6p7_strengthen.json#P6_external_full.median",
+   "formula": "外部比值中位数",
+   "note": ""
+  },
+  {
+   "id": "V25.sens.n",
+   "value": 432,
+   "unit": "组",
+   "source": "E23_p5_sensitivity.json#summary.overall.n",
+   "formula": "敏感性网格有效组数",
+   "note": ""
+  },
+  {
+   "id": "V25.sens.median",
+   "value": 0.9113,
+   "unit": "-",
+   "source": "E23_p5_sensitivity.json#summary.overall.median",
+   "formula": "网格总体比值中位数",
+   "note": ""
+  },
+  {
+   "id": "V25.arc.groups",
+   "value": 18,
+   "unit": "组",
+   "source": "E24_arc_restricted.json#by_threshold",
+   "formula": "弧复验分组数（N×w×阈值）",
+   "note": ""
+  },
+  {
+   "id": "V25.arc.ratio_min",
+   "value": 0.673,
+   "unit": "-",
+   "source": "E24_arc_restricted.json#by_threshold",
+   "formula": "弧复验比值下界",
+   "note": ""
+  },
+  {
+   "id": "V25.arc.ratio_max",
+   "value": 0.725,
+   "unit": "-",
+   "source": "E24_arc_restricted.json#by_threshold",
+   "formula": "弧复验比值上界",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "note": "按现有指标族公开定义复算，未运行他方代码",
+ "rows": [
+  {
+   "variant": "poly36",
+   "instance_iou": 0.9899,
+   "mask_only": 1.0,
+   "vector_iou_strict": 0.2,
+   "object_level_cov": 0.2
+  },
+  {
+   "variant": "poly_half",
+   "instance_iou": 0.495,
+   "mask_only": 0.6,
+   "vector_iou_strict": 0.6,
+   "object_level_cov": 0.6
+  },
+  {
+   "variant": "drop",
+   "instance_iou": null,
+   "mask_only": 0.2,
+   "vector_iou_strict": 0.2,
+   "object_level_cov": 0.2
+  },
+  {
+   "variant": "arc2line",
+   "instance_iou": null,
+   "mask_only": 0.8,
+   "vector_iou_strict": 0.8,
+   "object_level_cov": 0.8
+  }
+ ]
+}

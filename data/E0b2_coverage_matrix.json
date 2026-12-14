@@ -1,0 +1,50 @@
+{
+ "ezdxf-matplotlib": {
+  "spline": 1.0,
+  "ellipse": 1.0,
+  "hatch": 1.0,
+  "nested_block": 0.639,
+  "mtext": 0.033,
+  "w013_px": 1.0,
+  "w025_px": 1.0,
+  "w050_px": 2.0,
+  "px_per_mm": 8.31,
+  "theory": {
+   "w013": 1.08,
+   "w025": 2.08,
+   "w050": 4.16
+  }
+ },
+ "ezdxf-pymupdf": {
+  "spline": 0.0,
+  "ellipse": 0.033,
+  "hatch": 0.6,
+  "nested_block": 0.194,
+  "mtext": 0.0,
+  "w013_px": 0.0,
+  "w025_px": 0.0,
+  "w050_px": 0.0,
+  "px_per_mm": 4.23,
+  "theory": {
+   "w013": 0.55,
+   "w025": 1.06,
+   "w050": 2.12
+  }
+ },
+ "ours": {
+  "spline": 0.0,
+  "ellipse": 0.0,
+  "hatch": 0.0,
+  "nested_block": 0.0,
+  "mtext": 0.06,
+  "w013_px": 3.0,
+  "w025_px": 3.0,
+  "w050_px": 3.0,
+  "px_per_mm": 12.01,
+  "theory": {
+   "w013": 1.56,
+   "w025": 3.0,
+   "w050": 6.0
+  }
+ }
+}

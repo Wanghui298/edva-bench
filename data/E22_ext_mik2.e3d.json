@@ -1,0 +1,44 @@
+{
+ "dxf": "mik2.dxf",
+ "n_circles": 1,
+ "ppm": 6.0,
+ "L_page_mm": 50.1,
+ "rows": [
+  {
+   "w": 0.25,
+   "N": 20,
+   "delta_measured": 2.0,
+   "delta_analytic": 2.5,
+   "ratio": 0.819,
+   "dIoU_measured_pct": 16.2025,
+   "dIoU_analytic_pct": 19.7792
+  },
+  {
+   "w": 0.25,
+   "N": 37,
+   "delta_measured": 1.2,
+   "delta_analytic": 0.7,
+   "ratio": 1.611,
+   "dIoU_measured_pct": 9.322,
+   "dIoU_analytic_pct": 5.7876
+  },
+  {
+   "w": 0.5,
+   "N": 20,
+   "delta_measured": 1.8,
+   "delta_analytic": 2.5,
+   "ratio": 0.729,
+   "dIoU_measured_pct": 7.2135,
+   "dIoU_analytic_pct": 9.8896
+  },
+  {
+   "w": 0.5,
+   "N": 37,
+   "delta_measured": 1.1,
+   "delta_analytic": 0.7,
+   "ratio": 1.534,
+   "dIoU_measured_pct": 4.4391,
+   "dIoU_analytic_pct": 2.8938
+  }
+ ]
+}
