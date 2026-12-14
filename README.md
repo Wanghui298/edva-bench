@@ -104,6 +104,7 @@ edva-bench/
 ├── LICENSE                   # 代码 Apache-2.0 + 数据 CC BY 4.0
 ├── NOTICE                    # 版权与"想追根究底？论文在此"的说明（随副本保留）
 ├── CITATION.cff              # 引用元数据（GitHub 右侧 "Cite this repository"）
+├── CONTRIBUTING.md           # 参与与反馈（邮箱、Issue 规范、拒收内容）
 ├── requirements.txt
 ├── data/
 │   ├── e1_pages/             # 合成真值集 25 个 DXF + 4 个 text_drop 变体
@@ -146,6 +147,30 @@ edva-bench/
 
 > 许可方面只有两条是**条款本身**的要求（不是我们的额外条件）：
 > 数据用 CC BY 4.0，署名是该许可的条款；代码用 Apache-2.0，分发时保留 `NOTICE` 即可。
+
+---
+
+## 联系与反馈
+
+先看 [CONTRIBUTING.md](CONTRIBUTING.md)：里面有 Issue 模板、需要附上的信息、以及**不能发的内容**。
+
+**邮箱：`wh2980460933@163.com`**（通信作者：王晖）
+
+欢迎来信的几类内容：
+
+| 类型 | 说明 |
+|---|---|
+| **学术交流** | 想用这套判据量自己的渲染器 / 想问某个公式的推导 / 想讨论"怎么把 N\* 用到自己的图纸上" |
+| **Bug 与复现问题** | 脚本跑不通、`verify_facts.py` 结果与 440 不一致、某条账本对不上——**请附上命令、环境（Python 版本/依赖版本）与完整报错** |
+| **数据与口径提问** | 某个数字在论文哪一节、为什么这个口径、为什么这 13 张图纸不能给 |
+| **勘误** | 发现论文或仓库里的错误，非常欢迎；会记在仓库的更正说明里 |
+
+**请勿通过邮件或 Issue 发送**：客户图纸、涉密数据、任何含有客户单位名称或图号的截图/文件。
+这类材料一律不要外传，**这既是法律要求，也是我们对授权方的承诺**。
+
+> 邮件不保证即时回复（学生团队、无专职维护），但**每一个可复现的问题都会看**。
+> 提 Issue 更好：`verify_facts.py` 的输出贴上去，别人也能对照。
+
 
 ---
 
@@ -255,6 +280,28 @@ only 13 ledger entries that read client-drawing pixels cannot be reproduced by p
 
 > Only two things are **licence terms** (not extra demands from us): CC BY 4.0 asks for attribution of the data,
 > and Apache-2.0 asks that the `NOTICE` be kept when redistributing the code.
+
+
+## Contact and feedback
+
+**Email: `wh2980460933@163.com`** (corresponding author: WANG Hui)
+
+What we are glad to receive:
+
+| Kind | What it covers |
+|---|---|
+| **Academic exchange** | applying these criteria to your own renderer; asking about a derivation; discussing how to use N\* on your drawings |
+| **Bug reports / reproduction issues** | a script failing, `verify_facts.py` not returning 440, a ledger entry that does not match — **please include the command, your environment (Python and dependency versions) and the full traceback** |
+| **Questions about data or conventions** | which section a number comes from, why a convention was chosen, why 13 drawings cannot be released |
+| **Errata** | any error found in the paper or the repository is very welcome; it will be recorded in the repository's correction notes |
+
+**Please do NOT send** client drawings, confidential data, or any screenshot/file containing a client
+organisation name or drawing number — by email or by issue. Such material must never leave your machine:
+this is both a legal requirement and our commitment to the licence holders.
+
+> Replies are not guaranteed to be immediate (a student team, no dedicated maintainer), but **every
+> reproducible problem is read**. Opening an issue is better: paste the `verify_facts.py` output and
+> others can cross-check it.
 
 ## Known limitations (Section 5.12 of the paper)
 
