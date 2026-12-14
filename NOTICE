@@ -1,0 +1,43 @@
+EDVA-Bench
+Copyright 2026 WANG Hui, ZHAO Zhicheng, ZHANG Cuilian
+
+本产品包含由以下人员开发的软件与数据：
+This product includes software and data developed by the above authors.
+
+================================================================
+请引用论文 / Please cite the paper
+================================================================
+
+本仓库的判据、推导与边界均来自下面这篇论文。**在论文中被引用的每一条数字，
+都可以在本仓库中找到对应的脚本与产物**（对照表见 docs/复现指南.md）。
+
+   王晖, 赵志成, 张翠莲. 工程图矢量化验收 Benchmark：评价器标定与检出下限.
+   Zenodo, 2026. DOI: 10.5281/zenodo.25172915
+   （概念 DOI：10.5281/zenodo.25158355）
+
+   English full text: paper/EDVA-Bench_paper_EN.pdf
+   中文全文：paper/EDVA-Bench_paper_CN.pdf
+
+数据集 / Dataset:
+   EDVA-Bench v1.0/v1.1, Science Data Bank (ScienceDB)
+   DOI: 10.57760/sciencedb.01dtj ｜ CSTR: 31253.11.sciencedb.01dtj
+
+引用格式见 CITATION.cff（GitHub 仓库页右侧的 "Cite this repository" 会自动读取）。
+
+================================================================
+许可摘要 / Licence summary
+================================================================
+
+· 代码（scripts/、tests/）：Apache License 2.0（全文见 LICENSE）
+  —— 含明示专利授权；修改过的文件须注明已修改；须保留本 NOTICE 的内容。
+· 数据与文档（data/、docs/、paper/、figures/、README 等）：CC BY 4.0
+  —— 允许复制、传播、改编与商用，**条件是注明出处与作者**。
+· 客户图纸 13 张（工业图 A–E、H–J、K–O）**未随本仓库发布**（商业授权限制）；
+  仅提供匿名聚合统计 data/A_aggregates.json，使用者不得据此反推原始图纸。
+
+================================================================
+一句话 / In one sentence
+================================================================
+
+**如果你用它做了验收或评测，请把结论所依据的那篇论文一起引上——**
+**因为本仓库只提供"怎么量"，"为什么这样量、量到哪里就失效"写在论文里。**

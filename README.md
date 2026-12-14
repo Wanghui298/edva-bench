@@ -1,5 +1,12 @@
 # EDVA-Bench · 工程图矢量化验收基准 / Engineering-Drawing Vectorization Acceptance Benchmark
 
+> **📄 先读论文，再看代码。**
+> 本仓库只负责「怎么量」；「为什么这样量、量到哪里就失效」写在论文里，含完整推导与边界。
+> 中文全文 [paper/EDVA-Bench_paper_CN.pdf](paper/EDVA-Bench_paper_CN.pdf) ｜
+> 英文全文 [paper/EDVA-Bench_paper_EN.pdf](paper/EDVA-Bench_paper_EN.pdf) ｜
+> 一页导读 [docs/论文要点与边界.md](docs/论文要点与边界.md)（含推导链索引与七条边界）
+> 预印本 DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)
+
 > 本仓库是与论文《工程图矢量化验收 Benchmark：评价器标定与检出下限》配套的**评价器标定工具 + 测试集 + 全部可复算脚本**。
 > This repository ships the **evaluator-calibration tooling, the test set, and every recomputable script** behind the paper
 > *Benchmark for Engineering-Drawing Vectorization Acceptance: Evaluator Calibration and Detection Limit*.
@@ -100,8 +107,10 @@ python scripts/e_s4_M.py --dir data/e1_pages --out out/s4.json
 edva-bench/
 ├── README.md                 # 本文件（中英）
 ├── LICENSE                   # 代码 Apache-2.0 + 数据 CC BY 4.0（分界见文件内说明）
+├── NOTICE                    # 引用要求（Apache-2.0 §4(d)：随副本保留）
 ├── CITATION.cff              # 引用元数据
 ├── requirements.txt
+├── paper/                    # ★ 论文原文（中/英两份 PDF）
 ├── data/
 │   ├── e1_pages/             # 合成真值集 25 个 DXF + 4 个 text_drop 补充变体
 │   ├── fixture.dxf           # 40 实例横评 fixture（5 类图元 × 5 + 3 档线宽 × 5）
@@ -125,6 +134,12 @@ edva-bench/
 ```
 
 ---
+
+## 引用（请论文与数据集一起引）
+
+论文全文已随仓库提供：`paper/EDVA-Bench_paper_CN.pdf`、`paper/EDVA-Bench_paper_EN.pdf`；
+`NOTICE` 文件里同样写了引用要求——按 Apache-2.0 第 4(d) 条，**分发本仓库时必须保留 NOTICE 内容**，
+所以「请引用论文」这句话会随代码一起传播。
 
 ## 引用
 
