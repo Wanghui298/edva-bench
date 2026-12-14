@@ -9,25 +9,37 @@ developed by the authors above.
 ================================================================
 
 这个仓库负责「怎么量」；「为什么这样量、量到哪儿就不准了」写在论文里。
+This repository does the measuring; the why — the full derivation and the boundaries — is in the paper.
 
    王晖, 赵志成, 张翠莲. 工程图矢量化验收 Benchmark：评价器标定与检出下限.
    Zenodo, 2026. DOI: 10.5281/zenodo.25172915（概念 DOI 10.5281/zenodo.25158355）
 
-   论文（中/英全文）在：https://doi.org/10.5281/zenodo.25172915
-   一页导读（推导链索引 + 七条边界）：docs/论文要点与边界.md
+   WANG H, ZHAO Z C, ZHANG C L. Benchmark for Engineering-Drawing Vectorization
+   Acceptance: Evaluator Calibration and Detection Limit. Zenodo, 2026.
+   DOI: 10.5281/zenodo.25172915（concept DOI 10.5281/zenodo.25158355）
 
-论文里有三条东西是代码本身表达不出来的：
+   论文（中/英全文）在 / Full texts (Chinese and English):
+     https://doi.org/10.5281/zenodo.25172915
+   一页导读 / One-page guide:
+     docs/论文要点与边界.md ｜ docs/paper-notes-en.md
 
-   1. 一个闭式的检出不限：δ(N) = Σ 2πr·2·min(s,w)，ΔIoU ≈ δ/(L·w)，
-      以及临界边数 N*(δ_thr, w) —— 告诉你像素指标从哪个尺度开始"看不见"；
-   2. 一条可操作的稀释律：同一退化从孤立页 30.4% 被稀释到工业图量级 0.108%，
+论文里有三样东西是代码本身表达不出来的 / Three things the code cannot express:
+
+   1. 闭式的检出不限 / a closed-form detection limit
+      δ(N) = Σ 2πr·2·min(s,w)，ΔIoU ≈ δ/(L·w)，N*(δ_thr, w)
+      —— 告诉你像素指标从哪个尺度开始"看不见" / the scale at which pixel metrics go blind;
+   2. 一条可操作的稀释律 / an operable dilution law
+      同一退化：孤立页 30.44% → 合成真值页 2.47% → 工业图量级 0.108%；
       临界页墨 L* ≈ 76 510 mm；
-   3. 一个安慰剂校准：把圆换成 360 边形（几何上等于没改），像素口径读出 1.24%，
-      而真实退化 arc2line 只有 0.18% —— 该退化在像素口径下与"零改动"无法区分。
+   3. 一个安慰剂校准 / a placebo calibration
+      圆换成 360 边形（几何上等于没改）读数 1.24%，真实退化 arc2line 只有 0.18%
+      —— 该退化在像素口径下与"零改动"无法区分 /
+      circles → 360-gons (a geometric no-op) read 1.24% while the real arc2line reads 0.18%.
 
 引用与否完全由你决定，与使用本仓库无关。
 Whether you cite the paper is entirely your call — using this code does not depend on it.
 （数据部分采用 CC BY 4.0，署名要求是该许可自身的条款；代码部分采用 Apache-2.0。）
+(CC BY 4.0 requires attribution for the data; Apache-2.0 applies to the code.)
 
 ================================================================
 许可摘要 / Licence summary
@@ -35,7 +47,16 @@ Whether you cite the paper is entirely your call — using this code does not de
 
 · 代码（scripts/、tests/）：Apache License 2.0（全文见 LICENSE）
   —— 含明示专利授权；修改过的文件请注明已修改；分发时请保留本 NOTICE 的内容。
+  Code (scripts/, tests/): Apache License 2.0 — explicit patent grant; please state your
+  changes in modified files; keep this NOTICE when redistributing.
+
 · 数据与文档（data/、docs/、figures/、README 等）：CC BY 4.0
   —— 允许复制、传播、改编与商用；该许可要求注明出处与作者。
+  Data and docs (data/, docs/, figures/, README): CC BY 4.0 — copying, redistribution,
+  adaptation and commercial use are permitted provided the source and authors are credited.
+
 · 客户图纸 13 张（工业图 A–E、H–J、K–O）未随本仓库发布（商业授权限制）；
   仅提供匿名聚合统计 data/A_aggregates.json，请勿据此反推原始图纸。
+  The 13 client drawings are NOT distributed (commercial licence). Only anonymised
+  aggregates (data/A_aggregates.json) are provided; do not attempt to reconstruct the
+  original drawings from them.

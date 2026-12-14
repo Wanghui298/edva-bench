@@ -2,6 +2,16 @@
 # -*- coding: utf-8 -*-
 """s5_calibrate.py —— 五步协议（S1–S5）标定驱动。
 
+English summary
+---------------
+Five-step protocol (S1–S5) calibration driver. Default mode `--recorded` prints Table 30 of the
+paper verbatim (transcribed into data/table30_verdicts.json); `--derive` recomputes S1/S2 from the
+shipped JSON (different convention, cross-check only); `--renderer` runs the live calibration
+(S1 inventory + S2 three-level separability) against any renderer command you supply.
+
+Bottom line this repository wants to be seen: NO open-source renderer passes the five-step
+protocol — including ours. See docs/five-step-protocol-en.md.
+
 设计原则
 --------
 1. **与论文一致**：默认 `--recorded` 模式打印的表来自 `data/table30_verdicts.json`，

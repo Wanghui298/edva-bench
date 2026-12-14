@@ -1,24 +1,22 @@
-# EDVA-Bench · 工程图矢量化验收基准 / Engineering-Drawing Vectorization Acceptance Benchmark
+# EDVA-Bench · 工程图矢量化验收基准
 
 > **📄 想追根究底的话，论文在这里。**
 > 本仓库负责「怎么量」；「为什么这样量、量到哪儿就不准了」写在论文里，含完整推导与边界。
 > **引用与否完全由你决定，与使用本仓库无关。**
 >
-> 论文 / Preprint：**DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)**
+> 论文 DOI：[10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)
 > （概念 DOI [10.5281/zenodo.25158355](https://doi.org/10.5281/zenodo.25158355)，中/英全文都在该记录下）
 > 一页导读：[docs/论文要点与边界.md](docs/论文要点与边界.md)（推导链索引 + 七条边界）
-
-> 本仓库是与论文《工程图矢量化验收 Benchmark：评价器标定与检出下限》配套的**评价器标定工具 + 测试集 + 全部可复算脚本**。
-> This repository ships the **evaluator-calibration tooling, the test set, and every recomputable script** behind the paper
-> *Benchmark for Engineering-Drawing Vectorization Acceptance: Evaluator Calibration and Detection Limit*.
+>
+> English version: [scroll down ↓](#english) ｜ 英文文档见下方或 `docs/*-en.md`
 
 | 项 | 内容 |
 |---|---|
-| 预印本 / Preprint | DOI [10.5281/zenodo.25172915](http.//10.5281/zenodo.25172915)（概念 DOI 10.5281/zenodo.25158355） |
-| 数据集 / Dataset | ScienceDB DOI [10.57760/sciencedb.01dtj](http.//10.57760/sciencedb.01dtj) ｜ CSTR 31253.11.sciencedb.01dtj |
-| 代码许可 / Code licence | **Apache-2.0**（含明示专利授权与“改动须声明”；见 `LICENSE`） |
-| 数据许可 / Data licence | CC BY 4.0 |
-| 运行环境 / Runtime | Python 3.12 + numpy / scipy / Pillow / ezdxf / matplotlib / PyMuPDF |
+| 预印本 | DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915) |
+| 数据集 | ScienceDB DOI [10.57760/sciencedb.01dtj](https://doi.org/10.57760/sciencedb.01dtj) ｜ CSTR 31253.11.sciencedb.01dtj |
+| 代码许可 | **Apache-2.0**（含明示专利授权与"改动须声明"；见 `LICENSE`） |
+| 数据许可 | CC BY 4.0 |
+| 运行环境 | Python 3.12 + numpy / scipy / Pillow / ezdxf / matplotlib / PyMuPDF |
 
 ---
 
@@ -27,10 +25,7 @@
 这不是谦辞，是本仓库最希望被看到的一条事实。我们用同一套五步协议（S1–S5）跑了四个实现，
 **没有一个五步全过**；我们自己的渲染器在 6 px/mm 主口径下 **S1、S2 就不过**。
 
-> **Nothing here "passes".** Running the same five-step protocol (S1–S5) on four implementations,
-> **not one passes all five**; our own renderer fails **S1 and S2** already at the 6 px/mm main convention.
-
-### 四个实现 × 五步（数字取自论文 Table 30，6 px/mm，w = 0.25 mm，墨迹阈值灰度 < 200）
+### 四个实现 × 五步（数字取自论文表 30，6 px/mm，w = 0.25 mm，墨迹阈值灰度 < 200）
 
 | 实现 | S1 覆盖 | S2 三档（6 / 12 px/mm） | S3 嵌套块 | S4 poly36 | S4 arc2line（6 / 12 px/mm） | S5 波动 |
 |---|---|---|---|---|---|---|
@@ -39,23 +34,9 @@
 | ezdxf + matplotlib | 7/7 | **1 档 ✗ / 2 档 ✗** | IoU 1.00 | 4.70% | 0.27% ✗ / 0.52% | 75.8% |
 | ezdxf + PyMuPDF | 7/7 | 3 档 ✓ / 3 档 ✓ | IoU 1.00 | 4.44% | 0.27% ✗ / 0.32% ✗ | 41.4% |
 
-**怎么读这张表（论文 4.21 节的口径）**
-
-- **S1 列清单**：文件里有几类实体，渲染器实际画得出几类。旧版丢 SPLINE / ELLIPSE / INSERT，只到 4/7。
-- **S2 断言线宽**：三档名义线宽（0.13 / 0.25 / 0.50 mm）在渲染结果上**能否被区分**。6 px/mm 下 0.13 mm 只有 0.78 像素，
-  四个实现里只有 PyMuPDF 靠「按最近像素取整」分成三档；换到 12 px/mm，本文两版与 PyMuPDF 都能分开，matplotlib 仍只有两档。
-- **S3 拆到底**：块展开到第几层。旧版在该 fixture 上墨迹为 0，修复版展开到第 3 层、整页 IoU = 1.0000。
-- **S4 先量已知答案**：合成真值页 250 个对象必须判对（M ≥ 0.99 且 P ≥ 0.99），**同时**四个退化变体必须判错（M < 0.99）。
-  `poly36` 一列是「32 个圆改画成 36 边形」的页级 ΔIoU，四家都能看见（3.12%–4.70%）；
-  `arc2line` 一列是「弧改成两段折线」，四家**全部低于 0.5% 阈值**，即看不见。
-- **S5 报敏感度**：3 → 12 px/mm 的 ΔIoU 波动，四家分别 48.8% / 49.2% / 75.8% / 41.4%，没有谁能免掉「声明分辨率」这一步。
-
-**为什么修复版仍被判「没过」**：在 12 px/mm 下它通过 S1、S2、S3、S5 四步，S4 只差 `arc2line` 一项；
-而该项经 6 → 12 → 24 → 36 px/mm 扫描（0.182% → 0.196% → 0.251% → 0.233%）**始终不到阈值的一半**，
-属于**原理性不可测**，不是实现缺陷。所以「四步通过 + 一项不可测」是**忠实渲染器的能力上限**。
-
-> 换句话说：这不是「谁家代码写得差」的排行榜，而是**像素口径本身的天花板**。
-> 想越过它，只有两条路：换到对象级指标，或换分辨率并如实标注检出下限。
+**为什么修复版也没过**：12 px/mm 下它通过 S1、S2、S3、S5 四步，S4 只差 `arc2line`；
+而该项经 6 → 12 → 24 → 36 px/mm 扫描（0.182% → 0.196% → 0.251% → 0.233%）
+**始终不到 0.5% 阈值的一半**，属**原理性不可测**。所以「四步通过 + 一项不可测」是**忠实渲染器的能力上限**。
 
 ---
 
@@ -69,7 +50,9 @@
 | **稀释律** | 同一退化：孤立页 30.44% → 合成真值页 2.47% → 工业图量级 **0.108%**；临界页墨 **L\* ≈ 76 510 mm** |
 | **安慰剂校准** | 圆改成 360 边形（几何上等于没改）读数 **1.24%**，真实退化 `arc2line` 只有 **0.18%** —— 该退化与「零改动」无法区分 |
 | **五步协议** | S1 列清单 / S2 断言线宽 / S3 拆到底 / S4 先量已知答案 / S5 报敏感度，每步都有可判定的通过条件 |
-| **诚实的自评** | 用这套协议查自己：**四个实现没有一个五步全过**（本文渲染器 6 px/mm 下 S1、S2 就不过） |
+| **诚实的自评** | 用这套协议查自己：**四个实现没有一个五步全过** |
+
+---
 
 ## 这个仓库能干什么
 
@@ -83,7 +66,7 @@ pip install -r requirements.txt
 # 1) 复算账本（论文 4.17 节承诺：公开环境 440 条可复现）
 python scripts/verify_facts.py            # 期望：PASS 440 ｜ FAIL 0 ｜ 覆盖 440/491
 
-# 2a) 用仓库自带的参考渲染器跑一遍（开箱即用，不依赖任何私有代码）
+# 2a) 用仓库自带的参考渲染器跑一遍五步协议（开箱即用）
 python scripts/s5_calibrate.py \
     --renderer "python scripts/render_reference.py --dxf {dxf} --out {png} --ppm {ppm} --lw {lw}" \
     --ppm 6
@@ -92,7 +75,7 @@ python scripts/s5_calibrate.py \
 # 2b) 标定你自己的渲染器
 python scripts/s5_calibrate.py --renderer "python my_render.py {dxf} {png} --ppm {ppm} --lw {lw}" --ppm 6
 
-# 3) 只跑合成集上的对象级匹配（S4 的真值侧）
+# 3) 合成集上的对象级匹配（S4 真值侧）
 python scripts/e_s4_M.py --dir data/e1_pages --out out/s4.json
 ```
 
@@ -102,15 +85,14 @@ python scripts/e_s4_M.py --dir data/e1_pages --out out/s4.json
 
 | 未发布 | 原因 |
 |---|---|
-| 客户图纸 13 张（A–E、H–J、K–O） | 商业授权限制，**不提供图面、图名与坐标**，只提供匿名聚合统计（`data/A_aggregates.json`：页墨长度、圆半径多重集、丢失实体数） |
+| 客户图纸 13 张（工业图 A–E、H–J、K–O） | 商业授权限制，**不提供图面、图名与坐标**，只提供匿名聚合统计（`data/A_aggregates.json`） |
 | 位图 PDF 与超大图（页面 5 m 宽） | 超出本文方法与链路覆盖范围 |
-| 300 页扩展集与 40 页大图幅集（约 86 MB） | 体积过大，由固定随机种子的脚本重建（`scripts/e1_extend.py`、`strengthen_e26.py`） |
+| 300 页扩展集与 40 页大图幅集（约 86 MB） | 体积过大，由固定随机种子的脚本重建 |
 
-**因此**：凡是**由聚合量派生**的检查（ΔIoU、N\*、弦高范围、E3d 派生量等）在公开环境**都可以复算**；
-只有 13 条直接读客户图纸像素的量**无法由公开用户独立重现**，它们被明确列为 MANUAL（见 `docs/复现指南.md`
-与论文附录 A 的 45 条清单）。
+**因此**：凡**由聚合量派生**的检查（ΔIoU、N\*、弦高范围、E3d 派生量等）在公开环境**都可以复算**；
+只有 13 条直接读客户图纸像素的量**无法由公开用户独立重现**，它们被明确列为 MANUAL（论文附录 A）。
 
-> 一句话：**能给的都给，不能给的说清楚为什么不能给。** 我们不拿"涉密"当挡箭牌，也不假装全都开源了。
+> 一句话：**能给的都给，不能给的说清楚为什么不能给。**
 
 ---
 
@@ -119,29 +101,26 @@ python scripts/e_s4_M.py --dir data/e1_pages --out out/s4.json
 ```
 edva-bench/
 ├── README.md                 # 本文件（中英）
-├── LICENSE                   # 代码 Apache-2.0 + 数据 CC BY 4.0（分界见文件内说明）
-├── NOTICE                    # 引用要求（Apache-2.0 §4(d)：随副本保留）
-├── CITATION.cff              # 引用元数据
+├── LICENSE                   # 代码 Apache-2.0 + 数据 CC BY 4.0
+├── NOTICE                    # 版权与"想追根究底？论文在此"的说明（随副本保留）
+├── CITATION.cff              # 引用元数据（GitHub 右侧 "Cite this repository"）
 ├── requirements.txt
 ├── data/
-│   ├── e1_pages/             # 合成真值集 25 个 DXF + 4 个 text_drop 补充变体
-│   ├── fixture.dxf           # 40 实例横评 fixture（5 类图元 × 5 + 3 档线宽 × 5）
+│   ├── e1_pages/             # 合成真值集 25 个 DXF + 4 个 text_drop 变体
+│   ├── fixture.dxf           # 40 实例横评 fixture
 │   ├── A_aggregates.json     # 客户图纸 A 的聚合统计（替代私有 DXF）
 │   └── E*.json               # 论文全部统计产物（E0b…E64）
 ├── scripts/
 │   ├── s5_calibrate.py       # ★ 五步协议标定驱动（详见 docs/五步协议.md）
 │   ├── render_reference.py   # 参考渲染器（ezdxf+matplotlib），让标定开箱即用
 │   ├── verify_facts.py       # 491 条账本逐条复算
-│   ├── check_docs.py         # 正文数字 ↔ 账本对账
-│   ├── e0b_survey4.py        # 五台实现横评（表 11/12）
-│   ├── e3d_measure.py        # 单圆退化对称差实测（表 5/14/15）
-│   ├── e1_synthetic.py       # 合成真值集生成
-│   ├── e52–e64.py            # κ 标定、阈值稳健性、指标族、安慰剂等
-│   └── draw_figures.py / e12_fig_vars.py / analyze_mass2.py   # 论文配图
+│   └── …（共 97 个脚本）
 ├── docs/
-│   ├── 五步协议.md            # ★ 重点：S1–S5 判据、怎么跑、失败了长什么样
-│   ├── 复现指南.md            # 论文每个数对应哪条命令
-│   └── 数据边界.md            # 授权与红线
+│   ├── 五步协议.md / five-step-protocol-en.md   # ★ S1–S5 判据与失败形态
+│   ├── 复现指南.md / reproduce-en.md            # 论文每个数对应哪条命令
+│   ├── 数据边界.md / data-boundary-en.md        # 授权与红线
+│   ├── 论文要点与边界.md / paper-notes-en.md     # 一页导读
+│   └── 发布检查单.md / release-checklist-en.md   # 发布前实跑记录
 └── tests/smoke.py            # 一条命令自检
 ```
 
@@ -152,8 +131,7 @@ edva-bench/
 论文全文见 **DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)**（中/英文两份 PDF 都在该记录下）。
 `docs/论文要点与边界.md` 是**一页导读**，把每个公式对到论文节号与对应脚本——不下载论文也能先看结构。
 
-**引不引、怎么引，由你自己判断，与使用本仓库无关。**
-如果你愿意引，格式如下（`CITATION.cff` 已备好，GitHub 页面右侧有 “Cite this repository” 按钮）：
+**引不引、怎么引，由你自己判断，与使用本仓库无关。** 如果你愿意引：
 
 ```bibtex
 @misc{wang2026edva,
@@ -169,12 +147,122 @@ edva-bench/
 > 许可方面只有两条是**条款本身**的要求（不是我们的额外条件）：
 > 数据用 CC BY 4.0，署名是该许可的条款；代码用 Apache-2.0，分发时保留 `NOTICE` 即可。
 
-## 已知限制（照论文 4.12 节原样列出）
+---
 
-1. 不报告页级 IoU 的绝对值（跨渲染器不可比，只报相对正确输出的 ΔIoU）；
+## 已知限制（论文 5.12 节，七条原样）
+
+1. 不报告页级 IoU 的绝对值（跨渲染器不可比，只报 ΔIoU）；
 2. 七张交付件里只有一张到 L4 完成度，其余停在几何级；
 3. 未与商业软件做定量比较；
 4. 位图 PDF 与超大图不在覆盖范围内；
 5. S4 的 M 只能在合成集上算（真实图纸无对象级真值）；
 6. MTEXT 命中率因采样点落不到字上而空缺；
-7. **生态效度**：本文的受控退化是「整圈均匀多边形化」，真实退化多为局部非均匀，分类与定位不在本文能力范围内。
+7. **生态效度**：受控退化是「整圈均匀多边形化」，真实退化多为局部非均匀，分类与定位不在本文能力范围内。
+
+---
+
+<a id="english"></a>
+
+# EDVA-Bench · Engineering-Drawing Vectorization Acceptance Benchmark
+
+> **📄 Want the reasoning behind the numbers? The paper is one DOI away.**
+> This repository does the *measuring*; the paper does the *why* — the full derivation and the boundaries.
+> **Citing it is entirely your call; using this code does not depend on it.**
+>
+> Paper DOI: [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915)
+> (concept DOI [10.5281/zenodo.25158355](https://doi.org/10.5281/zenodo.25158355); both Chinese and English full texts live under that record)
+> One-page guide: [docs/paper-notes-en.md](docs/paper-notes-en.md) (derivation index + seven boundaries)
+
+| Item | Value |
+|---|---|
+| Preprint | DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915) |
+| Dataset | ScienceDB DOI [10.57760/sciencedb.01dtj](https://doi.org/10.57760/sciencedb.01dtj) ｜ CSTR 31253.11.sciencedb.01dtj |
+| Code licence | **Apache-2.0** (explicit patent grant + "state your changes"; see `LICENSE`) |
+| Data licence | CC BY 4.0 |
+| Runtime | Python 3.12 + numpy / scipy / Pillow / ezdxf / matplotlib / PyMuPDF |
+
+## ⚠️ Headline: **no open-source renderer passes the five-step protocol — including ours**
+
+Running the same five-step protocol (S1–S5) on four implementations, **not one passes all five**;
+our own renderer fails **S1 and S2** already at the 6 px/mm main convention.
+
+### Four implementations × five steps (numbers from Table 30 of the paper; 6 px/mm; w = 0.25 mm; ink = grey < 200)
+
+| Implementation | S1 coverage | S2 three levels (6 / 12 px/mm) | S3 nested block | S4 poly36 | S4 arc2line (6 / 12 px/mm) | S5 fluctuation |
+|---|---|---|---|---|---|---|
+| Renderer here (old, frozen) | **4/7 ✗** | 2 levels ✗ / 3 levels ✓ | **zero ink ✗** | 3.12% | 0.18% ✗ / 0.19% ✗ | 48.8% |
+| Renderer here (fixed) | 7/7 | **2 levels ✗** / 3 levels ✓ | IoU 1.00 | 3.19% | 0.18% ✗ / 0.20% ✗ | 49.2% |
+| ezdxf + matplotlib | 7/7 | **1 level ✗ / 2 levels ✗** | IoU 1.00 | 4.70% | 0.27% ✗ / 0.52% | 75.8% |
+| ezdxf + PyMuPDF | 7/7 | 3 levels ✓ / 3 levels ✓ | IoU 1.00 | 4.44% | 0.27% ✗ / 0.32% ✗ | 41.4% |
+
+**Why the fixed version still fails**: at 12 px/mm it passes S1, S2, S3 and S5, falling short on S4 only in the
+`arc2line` item; sweeping 6 → 12 → 24 → 36 px/mm gives 0.182% → 0.196% → 0.251% → 0.233%,
+**never reaching half of the 0.5% threshold** — the item is **untestable in principle**.
+"Four steps passed plus one untestable item" is therefore **the capability ceiling of a faithful renderer**.
+
+## What the paper adds (30-second version)
+
+| Contribution | One line |
+|---|---|
+| **Closed-form detection limit** | `δ(N)=Σ2πr·2·min(s,w)`, `ΔIoU≈δ/(L·w)`, `N*=max{N:ΔIoU≥δ_thr}` — the scale below which pixel metrics go blind can be *computed* |
+| **Dilution law** | Same degradation: isolated page 30.44% → synthetic ground-truth page 2.47% → industrial-drawing magnitude **0.108%**; critical page ink **L\* ≈ 76 510 mm** |
+| **Placebo calibration** | Circles → 360-gons (geometrically a no-op) read **1.24%**, while the real degradation `arc2line` reads only **0.18%** — indistinguishable from "changing nothing" |
+| **Five-step protocol** | S1 list the inventory / S2 assert the line width / S3 flatten to the bottom / S4 measure a known answer first / S5 report the sensitivity |
+| **Honest self-assessment** | Applied to ourselves: **no implementation passes all five** |
+
+## What you can do here
+
+```bash
+pip install -r requirements.txt
+python scripts/verify_facts.py        # expect PASS 440 | FAIL 0 | coverage 440/491
+python scripts/s5_calibrate.py --recorded     # reproduces Table 30; 0 of 4 pass
+python scripts/s5_calibrate.py \
+    --renderer "python scripts/render_reference.py --dxf {dxf} --out {png} --ppm {ppm} --lw {lw}" --ppm 6
+python tests/smoke.py                 # one-command self-check
+```
+
+## Data boundaries (what is *not* shipped)
+
+| Not shipped | Why |
+|---|---|
+| 13 client drawings (industrial A–E, H–J, K–O) | commercial licence; only **anonymised aggregates** (`data/A_aggregates.json`) are provided — no images, no names, no coordinates |
+| Bitmap PDFs and the oversized drawing (5 m page width) | outside the scope of the method |
+| 300-page and 40-page extension sets (~86 MB) | too large; rebuilt by scripts with fixed random seeds |
+
+Everything derived from **aggregate quantities** is therefore recomputable in a public environment;
+only 13 ledger entries that read client-drawing pixels cannot be reproduced by public users
+(they are listed as MANUAL in Appendix A of the paper).
+
+## Documentation
+
+- `docs/five-step-protocol-en.md` — S1–S5: criteria, how to run, what failure looks like
+- `docs/reproduce-en.md` — which command reproduces which number
+- `docs/data-boundary-en.md` — licensing and red lines
+- `docs/paper-notes-en.md` — one-page guide: derivation index + seven boundaries
+- `docs/release-checklist-en.md` — the release gate that was actually executed
+
+## Citation (entirely optional)
+
+```bibtex
+@misc{wang2026edva,
+  title  = {Benchmark for Engineering-Drawing Vectorization Acceptance:
+            Evaluator Calibration and Detection Limit},
+  author = {Wang, Hui and Zhao, Zhicheng and Zhang, Cuilian},
+  year   = {2026},
+  doi    = {10.5281/zenodo.25172915}
+}
+```
+
+> Only two things are **licence terms** (not extra demands from us): CC BY 4.0 asks for attribution of the data,
+> and Apache-2.0 asks that the `NOTICE` be kept when redistributing the code.
+
+## Known limitations (Section 5.12 of the paper)
+
+1. Absolute page-level IoU is not reported (not comparable across renderers; only ΔIoU is used);
+2. Only one of the seven deliverables reaches L4 completeness;
+3. No quantitative comparison with commercial software;
+4. Bitmap PDFs and the oversized drawing are out of scope;
+5. The M of S4 can only be computed on the synthetic set;
+6. The MTEXT hit rate is left blank (sample points do not land on glyphs);
+7. **Ecological validity**: the controlled degradation is uniform polygonisation of the whole circle,
+   whereas real degradation is local and non-uniform; classifying and localising it is beyond this paper.
