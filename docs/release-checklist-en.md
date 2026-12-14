@@ -79,6 +79,12 @@ python tests/smoke.py
 - the 300-page and 40-page extension sets (~86 MB; rebuildable by script);
 - bitmap PDFs and the oversized drawing.
 
+## 7. AI involvement
+
+The text and code were prepared with AI assistance; the division of work is in the README
+section *AI assistance disclosure*. Key points: **conclusions are the authors'; all 491 ledger entries were
+re-checked by the authors; every number is recomputable by the scripts.**
+
 ## 6. Decisions taken before release
 
 1. Platform: **GitHub**;

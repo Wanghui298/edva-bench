@@ -10,6 +10,8 @@
 >
 > English version: [scroll down ↓](#english) ｜ 英文文档见下方或 `docs/*-en.md`
 
+> **AI 辅助说明**：本仓库的文本与代码有 AI 助手参与，分工与核对方式见文末「AI 辅助声明」/ [AI assistance disclosure](#ai-disclosure)。
+
 | 项 | 内容 |
 |---|---|
 | 预印本 | DOI [10.5281/zenodo.25172915](https://doi.org/10.5281/zenodo.25172915) |
@@ -166,6 +168,31 @@ edva-bench/
 
 ---
 
+## AI 辅助声明
+
+本仓库的**文本与代码在撰写过程中使用了 AI 助手**（DeepSeek 系列模型，经 DeepSeek Harness 环境调用）。
+分工如下，写在这里是为了让读者知道**哪些东西该被信任到什么程度**：
+
+| 环节 | 谁做 |
+|---|---|
+| 研究问题、判据设计（S1–S5、N\*、κ）、公式推导、实验方案 | **作者** |
+| 数据采集、实验执行、结果判定、结论 | **作者** |
+| 中文表述打磨、英文全文翻译与润色 | AI 辅助，**作者逐段核对** |
+| 脚本草稿、重构、注释、文档初稿、配图与标定工具代码 | AI 辅助，**作者运行并核对输出** |
+| 491 条账本的每一条数值 | **作者逐条复核**；AI 生成的内容一律以脚本输出为准 |
+
+**三条原则**：
+
+1. **AI 不参与"结论"的形成**——所有判断、口径选择与边界声明由作者负责；
+2. **凡是仓库与论文里出现的数字，都能由本仓库脚本重新算出**
+   （`verify_facts.py` → **PASS 440 ｜ FAIL 0**，公开环境可独立复现）；
+3. **发现的任何错误都归作者**——若你发现 AI 引入的疏漏，请通过下面的联系方式告知，
+   我们会在仓库的更正说明里记录。
+
+> 论文正文另有 AIGC 合规声明（由第三作者把关），与本仓库此处说明一致。
+
+---
+
 ## 联系与反馈
 
 先看 [CONTRIBUTING.md](CONTRIBUTING.md)：里面有 Issue 模板、需要附上的信息、以及**不能发的内容**。
@@ -314,6 +341,33 @@ only 13 ledger entries that read client-drawing pixels cannot be reproduced by p
 > Only two things are **licence terms** (not extra demands from us): CC BY 4.0 asks for attribution of the data,
 > and Apache-2.0 asks that the `NOTICE` be kept when redistributing the code.
 
+
+<a id="ai-disclosure"></a>
+
+## AI assistance disclosure
+
+The **text and code in this repository were prepared with the help of an AI assistant**
+(DeepSeek family models, accessed through the DeepSeek Harness environment). The division of work is
+stated so that readers know **how far each part should be trusted**:
+
+| Part | Who did it |
+|---|---|
+| Research question, criteria design (S1–S5, N\*, κ), derivations, experiment plan | **the authors** |
+| Data collection, experiment execution, verdicts, conclusions | **the authors** |
+| Chinese wording, English full-text translation and polishing | AI-assisted, **checked paragraph by paragraph by the authors** |
+| Script drafts, refactoring, comments, documentation drafts, plotting and calibration tooling | AI-assisted, **run and checked by the authors** |
+| Every one of the 491 ledger entries | **re-checked entry by entry by the authors**; AI output is only ever accepted when the script reproduces it |
+
+**Three rules**:
+
+1. **The AI took no part in forming the conclusions** — every judgement, convention and boundary statement is the authors';
+2. **Every number in this repository and in the paper can be recomputed by the scripts here**
+   (`verify_facts.py` → **PASS 440 | FAIL 0**, independently reproducible in a public environment);
+3. **Any remaining error is the authors'** — if you find something the AI introduced,
+   please tell us via the contact section; it will be recorded in the repository's corrections note.
+
+> The manuscript itself carries an AIGC-compliance statement (overseen by the third author),
+> consistent with what is said here.
 
 ## Contact and feedback
 
